@@ -1010,13 +1010,41 @@ const mzY=Promise.all(['mezhep.json?s=457976a8','harita.json','ek.json?s=766dbf5
 /* ---- ana sayfa akışı ---- */
 const OKS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>';
 const ARM={'ehli-sunnet':'أهل السنة','hanefi-maturidi':'الحنفية','safiilik':'الشافعية','malikilik':'المالكية','hanbelilik':'الحنابلة','esarilik':'الأشعرية','selefilik-vehhabilik':'السلفية','zahirilik':'الظاهرية','mutezile':'المعتزلة','murcie-kerramiyye':'المرجئة','ibazilik':'الإباضية','imamiyye':'الإمامية','zeydilik':'الزيدية','ismaililik':'الإسماعيلية','durzilik':'الدروز','nusayrilik':'النصيرية','alevilik-bektasilik':'البكتاشية','bahailik':'البهائية','kadiyanilik':'القاديانية','yezidilik':'اليزيدية'};
-const SLY=[
+/* ilk görsel sabit; ardından gelen beş görsel her pazartesi (İstanbul) havuzdan sırayla değişir */
+const SLH=[
  ['cle169939','Kütüphane','Mezhepler Tarihi Kütüphanesi',[['Kütüphaneye gir','id="gir0"'],['Mezhepler','data-oz="mezhepler"']],'40% 55%'],
  ['loc2018680221','Mâtürîdîlik','Semerkant’ın kelâm okulu',[['Hanefîlik ve Mâtürîdîlik','data-sf="hanefi-maturidi"'],['İmam Mâtürîdî','data-sh="maturidi"']],'50% 72%'],
  ['cle170030','Gazzâlî','Gazzâlî’nin hayatı ve eserleri',[['Hayatını okuyun','data-sh="gazzali"'],['Eş‘arîlik','data-sf="esarilik"']],'50% 62%'],
  ['loc2019702794','Kerbelâ','Kerbelâ ve İmâmiyye',[['İmâmiyye','data-sf="imamiyye"'],['Şeyh Müfîd','data-sh="seyh-mufid"']],'50% 52%'],
  ['loc2004668145','Ezher','Ezher’i kuran mezhep',[['İsmâilîlik','data-sf="ismaililik"'],['Kādî Nu‘mân','data-sh="kadi-numan"']],'50% 62%'],
- ['loc2019694493','Gazze ve Kudüs','Gazze ve Kudüs',[['Gazze sayfasını aç','data-gz="1"']],'50% 60%']];
+ ['loc2019694493','Gazze ve Kudüs','Gazze ve Kudüs',[['Gazze sayfasını aç','data-gz="1"']],'50% 60%'],
+ ['loc2017660381','Kurtuba','İbn Hazm’ın Kurtuba’sı',[['Hayatını okuyun','data-sh="ibn-hazm"'],['Zâhirîlik','data-sf="zahirilik"']],'50% 50%'],
+ ['loc2019698816','Şam','İbn Teymiyye’nin Şam’ı',[['Hayatını okuyun','data-sh="ibn-teymiyye"'],['Hanbelîlik','data-sf="hanbelilik"']],'48% 50%'],
+ ['loc2014707677','Basra','Mu‘tezile’nin doğduğu şehir',[['Mu‘tezile','data-sf="mutezile"'],['Vâsıl b. Atâ','data-sh="vasil"']],'50% 55%'],
+ ['loc2019706938','Necef','Necef’in ilim geleneği',[['İmâmiyye','data-sf="imamiyye"'],['Şeyh Tûsî','data-sh="seyh-tusi"']],'25% 40%'],
+ ['loc2025716229','Edirne','Osmanlı’da Hanefîlik',[['Hanefîlik','data-sf="hanefi-maturidi"'],['Ebüssuûd Efendi','data-sh="ebussuud-efendi"']],'50% 40%'],
+ ['loc2004665007','Kayrevan','Mâlikîliğin Kayrevan’ı',[['Mâlikîlik','data-sf="malikilik"'],['Sahnûn','data-sh="sahnun"']],'66% 50%'],
+ ['cle170001','Fâtımî Kahire’si','Fâtımîlerin Kahire’si',[['İsmâilîlik','data-sf="ismaililik"'],['Kirmânî','data-sh="kirmani-hamiduddin"']],'56% 50%'],
+ ['loc2019694536','Kerrâmîler','Kudüs’te Kerrâmîler',[['Mürcie ve Kerrâmiyye','data-sf="murcie-kerramiyye"'],['İbn Kerrâm','data-sh="ibn-kerram"']],'50% 40%'],
+ ['loc2019692006','Zengibar','Uman’dan Zengibar’a İbâzîlik',[['İbâzîlik','data-sf="ibazilik"'],['Câbir b. Zeyd','data-sh="cabir"']],'58% 50%'],
+ ['cle169924','Şâfiî','İmam Şâfiî ve Kahire',[['Hayatını okuyun','data-sh="safii"'],['Şâfiîlik','data-sf="safiilik"']],'80% 60%'],
+ ['loc2019702727','Bağdat','Ahmed b. Hanbel’in Bağdat’ı',[['Hayatını okuyun','data-sh="ahmed-b-hanbel"'],['Hanbelîlik','data-sf="hanbelilik"']],'32% 40%'],
+ ['loc2017657610','Delhi','Şah Veliyyullah’ın Delhi’si',[['Hayatını okuyun','data-sh="veliyyullah"'],['Hanefîlik','data-sf="hanefi-maturidi"']],'52% 50%'],
+ ['loc2025716397','Yemen','Yemen’de Zeydîlik',[['Zeydîlik','data-sf="zeydilik"'],['Hâdî-İlelhak','data-sh="hadi"']],'60% 50%'],
+ ['loc2009632278','Alevîlik','Anadolu’da Alevîlik ve Bektaşîlik',[['Alevîlik ve Bektaşîlik','data-sf="alevilik-bektasilik"'],['Hacı Bektâş-ı Velî','data-sh="haci-bektas"']],'60% 50%'],
+ ['loc2002714731','Mekke','Selefîlik ve Vehhâbîlik',[['Selefîlik ve Vehhâbîlik','data-sf="selefilik-vehhabilik"'],['İbn Abdülvehhâb','data-sh="ibn-abdulvehhab"']],'62% 50%'],
+ ['loc2004665070','Tilimsan','Tilimsanlı Senûsî’nin akaidi',[['Hayatını okuyun','data-sh="senusi-muhammed-b-yusuf"'],['Eş‘arîlik','data-sf="esarilik"']],'70% 50%'],
+ ['loc2019706239','Dürzîlik','Dürzîlerin inancı ve tarihi',[['Dürzîlik','data-sf="durzilik"'],['Hamza b. Ali','data-sh="hamza"']],'38% 50%'],
+ ['loc2018680138','Semerkant','Semerkant’ta medrese hayatı',[['Hanefîlik ve Mâtürîdîlik','data-sf="hanefi-maturidi"'],['Ebü’l-Muîn en-Nesefî','data-sh="nesefi"']],'55% 60%'],
+ ['cle668073','Lahor','Pencap’ta Kādiyânîlik',[['Kādiyânîlik','data-sf="kadiyanilik"'],['Mirza Gulâm Ahmed','data-sh="gulam-ahmed"']],'70% 50%'],
+ ['loc2019692326','İbn Asâkir','İbn Asâkir’in Şam’ı',[['Hayatını okuyun','data-sh="ibn-asakir-ebul-kasim"'],['Eş‘arîlik','data-sf="esarilik"']],'30% 50%'],
+ ['cle169946','Dört mezhep','Dört mezhep, tek avlu',[['Ehl-i Sünnet','data-sf="ehli-sunnet"'],['Mezhepler','data-oz="mezhepler"']],'50% 50%'],
+ ['loc2019707464','Lazkiye','Lazkiye ve Nusayrîlik',[['Nusayrîlik','data-sf="nusayrilik"'],['Hasîbî','data-sh="hasibi"']],'38% 50%'],
+ ['loc2014648720','Selâhaddin','Selâhaddin’in minberi',[['Eş‘arîlik','data-sf="esarilik"'],['Cüveynî','data-sh="cuveyni"']],'45% 50%'],
+ ['loc2008676364','Hayfa','Bahâîlik ve Hayfa',[['Bahâîlik','data-sf="bahailik"'],['Bahâullah','data-sh="bahaullah"']],'56% 50%'],
+ ['loc2003688296','Ehl-i Sünnet','Ehl-i Sünnet’in oluşumu',[['Ehl-i Sünnet','data-sf="ehli-sunnet"'],['Tahâvî','data-sh="tahavi"']],'45% 50%'],
+ ['loc2019706989','Yezidîlik','Yezidîlerin inancı ve tarihi',[['Yezidîlik','data-sf="yezidilik"'],['Adî b. Müsâfir','data-sh="adi"']],'78% 50%']];
+const SLW=Math.max(0,Math.floor((Date.now()-Date.UTC(2026,11,27,21))/6048e5)),SLY=[SLH[0],...[0,1,2,3,4].map(i=>SLH[1+(SLW*5+i)%(SLH.length-1)])];
 const nokt=(l,ad)=>`<div class="sln"><button class="yv" data-mn="-1" aria-label="Önceki ${ad}">${OKS}</button><div>${l.map((x,i)=>`<button class="nkt" data-mi="${i}"${Array.isArray(x)?`>${x[1]}`:` aria-label="${i+1}. ${ad}">`}</button>`).join('')}</div><button class="yv sg" data-mn="1" aria-label="Sonraki ${ad}">${OKS}</button></div>`;
 const res2=(b,o='')=>`<img src="img/b_${b}.webp" srcset="img/o_${b}.webp 1000w, img/b_${b}.webp 2200w" alt="" decoding="async" ${o}>`;
 $('hero').innerHTML=`<div class="mnt">${SLY.map(([g,,b,c,p],i)=>`<article aria-label="${i+1} / ${SLY.length}" style="--p:${p}">${res2(g,`sizes="100vw"${i?' loading="lazy"':' fetchpriority="high"'}`)}<div>${i?'<h2>':'<h1>'}${b}${i?'</h2>':'</h1>'}<div class="hap">${c.map(([t,d],k)=>`<button class="pl ${k?'cz':'bz'}" ${d}>${t}</button>`).join('')}</div></div></article>`).join('')}</div>${nokt(SLY,'görsel').replace(/(class="nkt" data-mi="\d")>([^<]+)/g,'$1 aria-label="$2">')}<button id="dur" aria-label="Kendiliğinden geçişi durdur"></button>`;
