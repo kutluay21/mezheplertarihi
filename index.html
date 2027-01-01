@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mezhepler Tarihi Kütüphanesi</title>
+<meta name="description" content="15 dilde 14.247 makale, mezhep sayfaları, şahsiyetler haritası, Gazze ve Kudüs sayfası.">
+<meta property="og:title" content="Mezhepler Tarihi Kütüphanesi"><meta property="og:description" content="15 dilde 14.247 makale, mezhep sayfaları, şahsiyetler haritası, Gazze ve Kudüs sayfası."><meta property="og:type" content="website"><meta property="og:image" content="https://kutluay21.github.io/mezheplertarihi/img/loc2003653113.jpg"><meta name="theme-color" content="#2a0a12"><meta property="og:url" content="https://kutluay21.github.io/mezheplertarihi/"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://kutluay21.github.io/mezheplertarihi/">
+<link rel="icon" href="simge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500&family=Alegreya+Sans:wght@400;500;700;800&family=Noto+Naskh+Arabic:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170a0d);--side:light-dark(#faf7f7,#1f0f13);--ink:light-dark(#1f1012,#f4eae8);--dim:light-dark(#695355,#bca7a6);--line:light-dark(#e9e0e1,#38222a);--cilt:#6e1423;--vur:light-dark(#8a1a2e,#efc979);--sec:light-dark(#f6e8eb,#3b1b24);--mark:light-dark(#f6dc9a,#6b5313);--altin:#ecc878;--gece:#14060a;--ser:"Alegreya","Noto Naskh Arabic",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 "Alegreya Sans","Noto Naskh Arabic",Calibri,sans-serif;display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden;position:relative}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:start}
+:focus-visible{outline:3px solid var(--vur);outline-offset:-3px}
+[hidden]{display:none!important}
+[dir=auto]{unicode-bidi:plaintext}
+mark{background:var(--mark);color:inherit;border-radius:2px}
+a{color:var(--vur)}
+.gz{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* üst şerit */
+header{background:#2a0a12;color:#fff;padding:10px 20px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 24px;align-items:center;z-index:4}
+header :focus-visible,#ev :focus-visible{outline-color:var(--altin);outline-offset:2px}
+#evd{font:700 23px/1.1 var(--ser);min-height:44px}
+#ara{display:flex;background:var(--bg);color:var(--ink);border-radius:4px;max-width:760px;width:100%;transition:box-shadow .25s}
+#ara:focus-within{box-shadow:0 0 0 2px var(--altin)}
+#q{flex:1;border:0;background:none;padding:0 14px;height:46px;font-size:18px}
+#q:focus-visible,#q0:focus-visible{outline:0}
+#alan{border:0;border-left:1px solid var(--line);background:var(--bg);height:46px;padding:0 8px;border-radius:0 4px 4px 0;font-size:16px}
+.ust{display:flex;gap:4px}
+.ust button{height:44px;padding:0 14px;border-radius:4px;font-weight:700;white-space:nowrap;transition:background-color .2s,color .2s}
+.ust button:hover,.ust button[aria-pressed=true]{color:var(--altin)}
+#menu,#ktg{display:none}
+body.ev #ktg{display:block}
+body.ev header{position:absolute;inset:0 0 auto 0;background:linear-gradient(#14060ae6,#14060a00);padding:14px 32px;grid-template-columns:1fr auto;transition:background-color .3s}
+body.ev #ara,body.ev #menu{display:none}
+body.ev header.kay{background:#14060af2}
+body.ev #evd{opacity:0;visibility:hidden;transition:opacity .3s}body.ev .kay #evd{opacity:1;visibility:visible}
+body.ev{grid-template-rows:minmax(0,1fr)}
+body.ev main,body.kt #ev{display:none}
+/* giriş */
+#ev{overflow:auto;background:var(--gece);color:#fbf3f0;color-scheme:dark}
+.kahr{min-height:100dvh;display:grid;grid-template-columns:minmax(0,1fr) min(52vw,calc(100dvh - 150px));align-items:center;gap:24px;padding:56px 40px 24px 64px;background:radial-gradient(circle at 73% 50%,#5e1322 0,#330b14 34%,#14060a 66%);position:relative;overflow:hidden}
+.kahr h1{font:800 clamp(46px,6.1vw,112px)/.93 var(--ser);margin:0 0 26px;letter-spacing:-.018em}
+.kahr h1 span{display:block}
+.kahr .oz1{font-size:clamp(18px,1.45vw,23px);line-height:1.45;max-width:31em;margin:0 0 30px;color:#ead9d5}
+#f0{display:flex;max-width:520px;border-bottom:2px solid var(--altin)}
+#q0{flex:1;height:58px;background:none;border:0;font:500 22px/1 var(--ser);padding:0 4px;color:#fff}
+#q0::placeholder{color:#c9b0ac;opacity:1}
+#f0 button{font-weight:700;padding:0 6px 0 16px;color:var(--altin);font-size:18px;min-height:44px}
+#sahne{position:relative;aspect-ratio:1;width:100%;justify-self:center;touch-action:manipulation;cursor:crosshair}
+#sahne canvas{position:absolute;inset:0;width:100%;height:100%;transition:opacity .7s}
+#yil{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:700 clamp(17px,2.5vw,36px)/1 var(--ser);color:var(--altin);font-variant-numeric:lining-nums tabular-nums;text-align:center;pointer-events:none}
+#halka{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:var(--altin);stroke-width:.35;stroke-dasharray:100;stroke-dashoffset:calc(100 - var(--p,0));transform:rotate(-90deg);transition:stroke-dashoffset .25s linear,opacity 1s}
+#etiket{position:absolute;width:min(330px,82vw);background:#14060af0;border:1px solid #ecc87866;border-radius:4px;padding:13px 16px 14px;color:#fff;box-shadow:0 18px 50px #000a;transition:left .5s cubic-bezier(.2,.8,.2,1),top .5s cubic-bezier(.2,.8,.2,1),opacity .4s;opacity:0;visibility:hidden}
+#etiket.ac{opacity:1;visibility:visible}
+#etiket.hiz{transition-duration:.12s}
+#etiket b{display:block;font:700 19px/1.24 var(--ser)}
+#etiket i{display:block;font-style:normal;font-size:15px;color:#dcc6c1;margin-top:6px;line-height:1.35}
+#rast{min-height:44px;font-weight:700;color:var(--altin);padding:0 8px}
+#rast:hover,#f0 button:hover{color:#fff}
+.bol{padding:clamp(64px,10vh,120px) 64px;position:relative}
+.bol h2{font:700 clamp(26px,2.5vw,38px)/1.12 var(--ser);margin:0 0 10px}
+.bol>p{margin:0 0 34px;max-width:38em;color:#dcc6c1;font-size:18px}
+#soru{background:#6e1423;min-height:88dvh;display:grid;grid-template-rows:auto 1fr auto;gap:30px}
+#soru h2{font-size:24px;font-weight:500;color:#f3d3c9;margin:0}
+#sm{align-self:center;font:700 clamp(36px,6vw,104px)/1.03 var(--ser);letter-spacing:-.015em;margin:0;max-width:16em;text-wrap:balance;color:#fff}
+#sm.uz{font-size:clamp(32px,4.6vw,80px)}
+#sm span{display:inline-block;animation:kel .7s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i)*55ms)}
+@keyframes kel{from{opacity:0;transform:translateY(.45em) rotate(1.5deg);filter:blur(6px)}}
+.salt{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;justify-content:space-between}
+#sk{margin:0;max-width:36em;color:#f6dfd8;font-size:18px}
+.dgm{display:flex;flex-wrap:wrap;gap:10px}
+.dgm button{min-height:52px;padding:0 24px;border-radius:4px;font-weight:700;font-size:18px;border:1.5px solid #fff9;transition:background-color .2s,color .2s}
+.dgm button:first-child{background:#fff;color:#6e1423;border-color:#fff}
+.dgm button:hover{background:var(--altin);border-color:var(--altin);color:#2a0a12}
+#rafb{background:linear-gradient(#1b0a0e,#10050a)}
+.ciltler{display:flex;flex-wrap:wrap;gap:0 4px;align-items:flex-end;padding:0 16px;background:radial-gradient(ellipse 60% 100% at 50% 0,#8a4b2a40,#0000),repeating-linear-gradient(#0000 0 296px,#93603a 296px 298px,#5c3820 298px 312px,#0009 312px 330px,#0000 330px 346px)}
+.cilt{flex:1 0 var(--w);max-width:calc(var(--w)*1.4);height:346px;padding-bottom:50px;display:flex;align-items:flex-end}
+#ev .cilt:focus-visible{outline:0}
+.sirt{width:100%;height:var(--h);border-radius:4px 4px 1px 1px;background:linear-gradient(90deg,#000a,#ffffff2e 20%,#fff0 46%,#0008),repeating-linear-gradient(#0000 0 2px,#00000012 2px 3px),var(--r);color:#f7dc9c;display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;padding:34px 3px 20px;gap:10px;position:relative;transition:transform .4s cubic-bezier(.2,.9,.3,1.15),box-shadow .4s}
+.sirt::before,.sirt::after{content:"";position:absolute;left:0;right:0;height:12px;background:linear-gradient(#ecc878 0 1.5px,#0000 1.5px 3px,#ffffff30 4px,#0004 8px,#0000 9px 10.5px,#ecc878 10.5px)}
+.sirt::before{top:14px}.sirt::after{bottom:46px}
+.sirt span{writing-mode:vertical-rl;text-orientation:sideways;font:700 19px/1.08 var(--ser);max-height:100%;overflow:hidden;display:flex;align-items:center;text-shadow:0 -1px 0 #0008}
+.sirt small{font-size:15px;font-weight:700;font-variant-numeric:lining-nums tabular-nums;padding-top:16px}
+.cilt:hover .sirt,.cilt:focus-visible .sirt{transform:translateY(-20px);box-shadow:0 26px 28px -8px #000c,0 0 40px #ecc87830}
+.cilt:focus-visible .sirt{outline:3px solid var(--altin);outline-offset:3px}
+.bek .cilt{opacity:0}.gor .cilt{animation:dus .7s cubic-bezier(.2,.8,.3,1) backwards;animation-delay:calc(var(--i)*32ms)}
+@keyframes dus{from{opacity:0;transform:translateY(-40px)}}
+#eskib{background:#f7f3f2;color:#1f1012;color-scheme:light}
+#eskib>p{color:#695355}
+#eskib :focus-visible{outline-color:#8a1a2e}
+.esk{display:grid;grid-template-columns:210px minmax(0,1fr) 180px;gap:6px 28px;width:100%;padding:20px 0;border-top:1px solid #d9cccc;align-items:baseline;transition:padding .35s cubic-bezier(.2,.8,.2,1),color .2s}
+.esk:last-child{border-bottom:1px solid #d9cccc}
+.esk:hover{padding-left:18px;color:#8a1a2e}
+.esk strong{font:700 clamp(40px,4.6vw,72px)/.9 var(--ser);font-variant-numeric:lining-nums}
+.esk b{font:700 clamp(20px,1.8vw,27px)/1.2 var(--ser);display:block}
+.esk i{font:italic 500 17px/1.4 var(--ser);color:#695355;display:block;margin-top:4px}
+.esk span{color:#695355}
+.son{padding:56px 64px 48px;display:flex;flex-wrap:wrap;gap:24px 60px;align-items:center;justify-content:space-between}
+.son p{margin:0;max-width:44em;color:#dcc6c1}.son p b{color:#fff;display:block;font:700 22px/1.3 var(--ser);margin-bottom:6px}
+/* kütüphane */
+main{display:grid;grid-template-columns:300px minmax(0,1fr) minmax(330px,430px);min-height:0}
+#yan{background:var(--side);border-right:1px solid var(--line);display:grid;grid-template-rows:auto auto minmax(0,1fr);min-height:0}
+.sek{display:flex;border-bottom:1px solid var(--line)}
+.sek button{flex:1;height:48px;text-align:center;font-weight:700;color:var(--dim)}
+.sek button[aria-selected=true]{color:var(--ink);box-shadow:inset 0 -2px var(--vur)}
+#arac{padding:12px}
+#arac select,#arac input,#sir,.yil input{width:100%;height:44px;border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:0 10px;font-size:16px}
+#agac{overflow:auto;padding:0 8px 30px;overscroll-behavior:contain}
+.d{display:flex;align-items:center;border-radius:4px}
+.d:not(.tek)>button:first-child:not(:last-child){width:34px;height:44px;flex:none;text-align:center;color:var(--dim)}
+.d>button:first-child svg{width:11px;vertical-align:middle;transition:transform .2s}
+.d>button:first-child[aria-expanded=true] svg{transform:rotate(90deg)}
+.d>button:last-child{flex:1;display:flex;gap:8px;align-items:center;min-height:44px;padding:4px 10px 4px 2px;line-height:1.2}
+.d span{flex:1}.d small,.say{color:var(--dim);font-size:14px;font-variant-numeric:lining-nums tabular-nums}
+.d:hover{background:color-mix(in srgb,var(--sec) 55%,transparent)}
+.d.sec{background:var(--sec);font-weight:700}
+.d.s1{margin-left:16px}.d.s2{margin-left:50px}.d.s2>button:last-child,.d.tek>button:last-child{padding-left:12px}
+.d.s0>button:last-child{font-weight:700}
+#orta{display:grid;grid-template-rows:auto minmax(0,1fr);min-height:0}
+#bar{padding:10px 24px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+#say{font:700 23px/1.2 var(--ser);font-variant-numeric:lining-nums;flex:1 1 150px}
+.yil{display:flex;gap:6px;align-items:center}.yil input{width:76px}
+#sir{width:auto}
+#cip{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px}#cip:empty{display:none}
+#cip button,.dug{min-height:44px;padding:4px 14px;border-radius:4px;background:var(--sec);font-weight:500;line-height:1.2}
+#cip button[data-x]::after{content:" ×";font-weight:800}
+#liste{overflow:auto;overscroll-behavior:contain}
+#afis{background:linear-gradient(100deg,#0000 40%,#0005),repeating-linear-gradient(#0000 0 2px,#00000012 2px 3px),var(--r);color:#fff;padding:34px 24px 24px;display:flex;flex-wrap:wrap;gap:22px 48px;align-items:flex-end;justify-content:space-between}
+#afis h2{font:800 clamp(34px,4.2vw,64px)/.98 var(--ser);margin:0 0 10px;letter-spacing:-.01em;text-wrap:balance}
+#afis p{margin:0;color:#f3e3df}#afis>div:first-child{flex:1 1 320px}
+#afis .lnk{color:var(--altin)}
+.cub{flex:0 1 300px}.cub>div{display:flex;align-items:flex-end;gap:2px;height:84px;border-bottom:1px solid #fff6}
+.cub>div span{flex:1;height:100%;display:flex;align-items:flex-end}
+.cub>div span::after{content:"";width:100%;height:var(--y);background:#f7dc9c;border-radius:2px 2px 0 0;transform-origin:bottom;animation:uza .7s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i)*22ms)}
+.cub span:hover::after{background:#fff}@keyframes uza{from{transform:scaleY(0)}}
+.cub p{font-size:14px;display:flex;justify-content:space-between;padding-top:5px;font-variant-numeric:lining-nums}
+.m{display:block;width:100%;padding:16px 24px 17px;border-bottom:1px solid var(--line);transition:background-color .18s}
+.m:hover{background:var(--side)}.m.sec{background:var(--sec)}
+.m b{display:block;font:700 20px/1.26 var(--ser);max-width:46em;transition:transform .25s}
+.m:hover b{transform:translateX(5px)}
+.m i{display:block;font-style:normal;margin-top:4px;color:var(--dim);line-height:1.45;max-width:52em}
+.ar{font-family:"Noto Naskh Arabic","Alegreya",serif!important;line-height:1.75!important}
+.m p{margin:6px 0 0;font-size:15px;color:var(--dim)}.m p em{font-style:normal;color:var(--ink);font-weight:500}
+.bos{padding:40px 24px;max-width:52ch}
+#fazla{display:block;margin:18px auto 40px;background:var(--cilt);color:#fff;padding:0 22px;text-align:center}
+#kart{border-left:1px solid var(--line);overflow:hidden auto;padding:22px 28px 48px;overscroll-behavior:contain}
+#kart h2{margin:6px 0 12px;font:800 31px/1.14 var(--ser);letter-spacing:-.005em;overflow-wrap:break-word}
+#kart h3{font:700 21px/1.2 var(--ser);margin:30px 0 4px}
+#kart .oz{font-size:19px;margin:0 0 6px;color:var(--dim)}
+#kart .not{font-size:15px;color:var(--dim);margin:0 0 16px}
+.yk{display:block;width:100%;padding:12px 0;border-bottom:1px solid var(--line);font:500 18px/1.28 var(--ser)}
+.yk:hover{color:var(--vur)}.yk small{display:block;font:15px/1.35 "Alegreya Sans",sans-serif;color:var(--dim);margin-top:3px}
+dl{margin:18px 0;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--dim)}dd{margin:0;overflow-wrap:anywhere}
+.lnk{color:var(--vur);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;padding:3px 0}
+.eyl{display:flex;flex-wrap:wrap;gap:8px}
+.eyl a,.eyl button{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border-radius:4px;font-weight:700;text-decoration:none;background:var(--sec);color:var(--ink);transition:transform .12s,filter .18s}
+.eyl a{background:var(--cilt);color:#fff}
+.eyl a:hover,.eyl button:hover,.dug:hover,#cip button:hover{filter:brightness(.93)}
+.eyl a:active,.eyl button:active{transform:scale(.97)}
+#geri{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--vur);margin:-8px 0 4px}
+.kunye{background:var(--side);padding:14px 16px;border-radius:4px;font-size:16px;overflow-wrap:anywhere;margin:18px 0 0}
+.ic{position:relative}
+.kurdele{position:absolute;right:4px;top:-22px;width:26px;height:58px;background:linear-gradient(90deg,#c99a35,#f0d07f 45%,#c99a35);clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%);transform:translateY(-62px);transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+.kyt .kurdele{transform:none}
+.gel{animation:gel .4s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(var(--i)*26ms)}
+@keyframes gel{from{opacity:0;transform:translateY(16px)}}
+.dal{animation:dal .24s ease-out backwards;animation-delay:calc(var(--i)*12ms)}
+@keyframes dal{from{opacity:0;transform:translateX(-12px)}}
+#yuk{position:fixed;inset:0;background:var(--gece);color:#fff;display:grid;place-content:center;z-index:9;font:500 22px var(--ser)}
+body.ev #yuk{display:none}
+dialog{border:0;border-radius:6px;padding:30px;max-width:640px;width:calc(100% - 32px);max-height:85dvh;overflow:auto;background:var(--bg);color:var(--ink);box-shadow:0 30px 90px #000a}
+dialog::backdrop{background:#14060ac9}dialog h2{margin:0 0 8px;font:800 30px/1.15 var(--ser)}dialog ul{padding-left:20px}dialog li{margin:7px 0}
+dialog[open]{animation:gel .3s both}#perde{animation:sol .25s}@keyframes sol{from{opacity:0}}
+#bild{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:11px 20px;border-radius:4px;font-weight:700;z-index:8;animation:gelb .3s cubic-bezier(.2,1.3,.4,1)}@keyframes gelb{from{opacity:0;translate:0 20px}}
+::view-transition-group(cilt){animation-duration:.65s;animation-timing-function:cubic-bezier(.3,.8,.2,1)}
+::view-transition-old(cilt),::view-transition-new(cilt){height:100%;object-fit:cover}
+#zmn{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 16px;align-items:center;width:100%;max-width:760px;justify-self:center;color:#dcc6c1;font-variant-numeric:lining-nums}
+#zmn label{font-weight:700;color:var(--altin)}
+#ys{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:0;cursor:grab}
+#ys::-webkit-slider-runnable-track{height:2px;background:linear-gradient(90deg,var(--altin) var(--o,100%),#ffffff40 0)}
+#ys::-moz-range-track{height:2px;background:linear-gradient(90deg,var(--altin) var(--o,100%),#ffffff40 0)}
+#ys::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-10px;border-radius:50%;background:#fff3d6;box-shadow:0 0 0 5px #ecc87840,0 0 22px #ecc878}
+#ys::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;background:#fff3d6;box-shadow:0 0 0 5px #ecc87840,0 0 22px #ecc878}
+#ys:focus-visible{outline:0}#ys:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 3px #14060a,0 0 0 6px #fff}#ys:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px #14060a,0 0 0 6px #fff}
+#ev .kahr{overflow:visible;z-index:2}.kahr .oz1{max-width:29em}
+#rast{position:static;white-space:nowrap}
+.sag{display:grid;gap:4px;justify-items:center;width:100%}
+#oner{position:absolute;left:0;right:0;top:100%;z-index:3;background:#1f0a10;border:1px solid #ecc87855;border-top:0;box-shadow:0 24px 60px #000c}
+#oner button{display:flex;width:100%;justify-content:space-between;gap:16px;align-items:center;min-height:46px;padding:6px 14px;font:500 19px/1.2 var(--ser);color:#fff}
+#oner button small{font:15px "Alegreya Sans",sans-serif;color:#dcc6c1;flex:none}
+#oner button:hover,#oner button:focus{background:#6e1423}
+#f0{position:relative}
+.acik{background:#f7f3f2;color:#1f1012;color-scheme:light}.acik>p{color:#695355!important}.acik :focus-visible{outline-color:#8a1a2e!important}
+#kisiler{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px clamp(18px,2.4vw,38px)}
+#kisiler button{font:700 var(--b)/1.12 var(--ser);min-height:44px;transition:color .25s,opacity .25s;letter-spacing:-.01em}
+#kisiler small{font:500 15px "Alegreya Sans",sans-serif;color:#695355;margin-left:5px;font-variant-numeric:lining-nums;letter-spacing:0}
+#kisiler button:hover{color:#8a1a2e}#kisiler:hover button:not(:hover){opacity:.42}
+.hrt{overflow-x:auto;margin:0 -8px;padding:0 8px 6px}
+.hrt table{border-collapse:separate;border-spacing:3px;width:100%;min-width:860px;table-layout:fixed}
+.hrt th{font-weight:700;font-size:16px;line-height:1.15;text-align:center;padding:4px 4px 8px;vertical-align:bottom}
+.hrt th[scope=row]{text-align:right;font:700 18px/1.1 var(--ser);padding:0 12px 0 0;vertical-align:middle}
+.hrt th:first-child{width:235px}
+.hrt td{padding:0;height:44px}
+.hrt td button,.hrt td span{display:grid;place-items:center;width:100%;height:44px;border-radius:3px;background:var(--z);color:var(--y);font-weight:700;font-variant-numeric:lining-nums tabular-nums;transition:transform .15s}
+.hrt td button:hover{transform:scale(1.09);outline:2px solid #1f1012}
+.hrt td span{color:#695355;font-weight:500;border:1px dashed #cbbaba}
+.hrt tr:hover th[scope=row]{color:#8a1a2e}
+#eskib{background:#2a0a12;color:#fbf3f0;color-scheme:dark}#eskib>p,.esk i,.esk span{color:#dcc6c1}#eskib :focus-visible{outline-color:var(--altin)}
+.esk,.esk:last-child{border-color:#ffffff30}.esk:hover{color:var(--altin)}
+.bic{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:20px}.bic select{height:44px;border:1px solid var(--line);background:var(--bg);border-radius:4px;padding:0 10px;font-size:16px}
+.kunye{white-space:pre-wrap;margin-top:10px}.kunye em{font-style:italic}
+#bar .bic{margin:0}
+@media(min-width:1081px){main:not(:has(#kart.ac)){grid-template-columns:300px minmax(0,1fr)}#kart:not(.ac){display:none}}
+@media(max-width:1080px){main{grid-template-columns:290px minmax(0,1fr)}
+#kart{position:fixed;inset:0 0 0 auto;width:min(540px,100%);background:var(--bg);z-index:5;box-shadow:-12px 0 40px #0006;visibility:hidden;transform:translateX(102%);transition:transform .34s cubic-bezier(.2,.8,.2,1),visibility .34s}#kart.ac{visibility:visible;transform:none}}
+@media(max-width:900px),(max-aspect-ratio:1/1){.kahr{grid-template-columns:minmax(0,1fr);padding:78px 20px 40px;gap:14px;background:radial-gradient(circle at 50% 56%,#5e1322 0,#330b14 40%,#14060a 74%)}.kahr .metin{display:contents}.sag{order:2}.kahr #sahne{order:0}#zmn{grid-template-columns:auto minmax(0,1fr)}#rast{grid-column:1/-1;justify-self:end}.kahr h1{order:0;font-size:clamp(46px,12.5vw,92px);margin:0}.kahr .oz1{order:1;margin:0}#sahne{order:2;max-width:640px}#f0{order:3;width:100%}
+.bol{padding:64px 20px}.son{padding:44px 20px}.esk{grid-template-columns:minmax(0,1fr);padding:16px 0}body.ev header{padding:8px 12px}}
+@media(max-width:780px){
+body.kt header{grid-template-columns:auto minmax(0,1fr);gap:2px 10px;padding:6px 12px 12px}
+#mrk{grid-column:1/-1;order:-1}#ara{grid-column:1/-1;order:3}body.kt #menu{display:block;margin-left:-8px}body.kt .ust:not(#menu){justify-content:flex-end;margin-right:-8px}
+body.ev #evd{display:none}body.ev header{grid-template-columns:1fr}body.ev .ust:not(#menu){justify-content:space-between}
+.ust button{padding:0 8px}#alan{max-width:112px}
+main{grid-template-columns:minmax(0,1fr)}
+#yan{position:fixed;inset:0 auto 0 0;width:min(340px,88vw);z-index:6;box-shadow:12px 0 40px #0006;visibility:hidden;transform:translateX(-102%);transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
+#yan.ac{visibility:visible;transform:none}#perde{position:fixed;inset:0;background:#1a0509a8;z-index:5}
+#bar{padding:8px 14px}#say{flex-basis:100%}.m{padding:14px}#sir{flex:1}#kart{padding:20px 18px 40px}#afis{padding:26px 14px 18px}.ciltler{padding:0 4px;margin:0 -8px}.dgm button{flex:1 1 auto}.hrt table{min-width:760px}.hrt th:first-child{width:128px}.hrt th[scope=row]{font-size:16px;padding-right:8px}.hrt th{font-size:15px}}
+/* mezhep sayfaları ve harita */
+#mz{overflow:auto;background:#10050a;color:#fbf3f0;color-scheme:dark}
+body.ev #mz,body.kt #mz,body.mz main,body.mz #ev,body.mz #ara,body.mz #menu,body.mz #yuk{display:none}
+body.mz header{grid-template-columns:minmax(0,1fr) auto}body.mz #ktg{display:block}
+#mz:focus{outline:0}#mz :focus-visible,.hk :focus-visible{outline-color:var(--altin);outline-offset:2px}
+.mbas{position:relative;min-height:min(74dvh,720px);display:flex;align-items:flex-end;padding:72px 64px 44px;background:repeating-linear-gradient(#0000 0 2px,#00000014 2px 3px),var(--r);overflow:hidden;isolation:isolate}
+.mbas>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;animation:yakl 14s ease-out both}
+@keyframes yakl{from{transform:scale(1.09)}}
+.mbas.rs::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#10050af5 0,#10050ab8 34%,#10050a30 70%,#10050a73)}
+.mbas h1{font:800 clamp(42px,6.6vw,108px)/.95 var(--ser);letter-spacing:-.018em;margin:0 0 18px;text-wrap:balance;max-width:13em}
+.mbas p{font-size:clamp(19px,1.7vw,25px);line-height:1.4;max-width:34em;margin:0 0 24px;color:#fbeee9}
+.mbas small{position:absolute;right:16px;top:14px;font-size:13px;color:#fff;background:#10050a99;padding:4px 8px;border-radius:3px;max-width:70%}.mbas small a{color:inherit}
+.atla{position:sticky;top:0;z-index:3;display:flex;overflow-x:auto;background:#10050af5;padding:0 56px;border-bottom:1px solid #ffffff26;scrollbar-width:none}
+.atla button{min-height:52px;padding:0 14px;font-weight:700;white-space:nowrap;color:#e9d8d3}.atla button:hover{color:var(--altin)}
+#mz .bol{padding-block:clamp(48px,8vh,88px);scroll-margin-top:52px}
+.tani{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px clamp(32px,6vw,96px)}
+.tani h2{margin-bottom:12px}.tani p{font-size:20px;line-height:1.55;margin:0 0 30px;max-width:34em}
+.tani ul{list-style:none;margin:0;padding:0}.tani li{padding:14px 0;border-top:1px solid #d9cccc;font:500 21px/1.35 var(--ser)}.tani li:last-child{border-bottom:1px solid #d9cccc}
+.tani dl{border-color:#d9cccc;margin:0}.tani dl div{border-color:#d9cccc;grid-template-columns:120px minmax(0,1fr);padding:12px 0;font-size:18px}
+#mz .kay2{font-size:15px;color:#695355;margin:26px 0 0;max-width:60em}#mz .kay2 a{color:#8a1a2e}
+.cizgi{display:grid;grid-template-columns:repeat(var(--n),minmax(150px,1fr));overflow-x:auto;gap:0;margin:0;padding:0;list-style:none}
+.cizgi li{border-top:2px solid var(--altin);padding:18px 20px 0 0;position:relative;font-size:17px;line-height:1.35;color:#ead9d5}
+.cizgi li::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:#fff3d6}
+.cizgi b{display:block;font:700 clamp(24px,2.2vw,34px)/1.1 var(--ser);color:#fff;font-variant-numeric:lining-nums;margin-bottom:6px}
+.hk{background:#1b0a0e}
+.hduz{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:28px;align-items:start}
+.hal{position:relative;background:#10050a;border-radius:6px;overflow:hidden}
+.hal svg{display:block;width:100%;height:min(66dvh,620px);cursor:grab;touch-action:pan-y;user-select:none}
+.hal svg.yk2{touch-action:none}.hal svg:active{cursor:grabbing}
+.hal path,.hal circle{stroke:#10050a;stroke-width:.7;vector-effect:non-scaling-stroke;fill:#35191f;cursor:pointer;transition:fill .3s}
+.hal path:hover{stroke:#fff;stroke-width:1.4}.hal .sc{stroke:#fff!important;stroke-width:2!important}
+.hal circle{stroke:#10050a;stroke-width:1.2}
+.hdu{position:absolute;right:10px;top:10px;display:grid;gap:6px}.hdu button{width:44px;height:44px;border-radius:4px;background:#2a0a12e6;border:1px solid #ffffff40;font:700 24px/1 var(--ser);text-align:center}.hdu button:hover{background:#6e1423}
+.hip{position:absolute;pointer-events:none;background:#fffaf0;color:#1f1012;padding:7px 11px;border-radius:4px;font-size:15px;line-height:1.3;max-width:230px;z-index:2;box-shadow:0 8px 24px #000a}.hip b{display:block}
+.hust{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}.hust select{height:48px;border:1px solid #ffffff55;border-radius:4px;background:#2a0a12;color:#fff;padding:0 12px;font-size:17px;max-width:100%}
+.hust label{display:grid;gap:4px;font-size:15px;color:#dcc6c1;flex:0 1 330px}
+.lej{display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px 2px 0;font-size:15px;color:#dcc6c1}.lej span{display:flex;gap:7px;align-items:center}.lej i{width:20px;height:14px;border-radius:2px;background:var(--z)}
+.lej .tar,.tarl{background:repeating-linear-gradient(135deg,#e0b157 0 2px,#4a2a20 2px 5px)!important}
+.hp{border-top:2px solid var(--altin);padding-top:16px;max-height:min(66dvh,620px);overflow:auto;overscroll-behavior:contain}
+.hp h3{font:700 30px/1.1 var(--ser);margin:0 0 6px}.hp>p{margin:0 0 12px;color:#dcc6c1;font-size:16px}
+.hs{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:11px 4px 11px 0;border-bottom:1px solid #ffffff24;width:100%;min-height:48px;align-items:baseline}
+.hs b{font:700 19px/1.2 var(--ser)}button.hs:hover b{color:var(--altin)}.hs em{font-style:normal;font-weight:700;color:var(--altin);font-variant-numeric:lining-nums;text-align:right}
+.hs small{grid-column:1/-1;font-size:14px;color:#cdb5b0;line-height:1.35}
+.hs i{grid-column:1/-1;height:4px;border-radius:2px;background:#e0b157;width:var(--g)}
+.hnot{font-size:15px;color:#cdb5b0;max-width:66em;margin:18px 0 0}.hnot a{color:#f1dca8}
+.gal{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.gal button{position:relative;grid-column:span 2;aspect-ratio:4/3;overflow:hidden;border-radius:4px;background:#2a0a12}.gal button:nth-child(5n+1),.gal button:nth-child(5n+2){grid-column:span 3;aspect-ratio:16/10}
+.gal.g4 button{grid-column:span 3;aspect-ratio:16/10}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.gal button:hover img{transform:scale(1.05)}
+.gal span{position:absolute;inset:auto 0 0;padding:44px 16px 12px;background:linear-gradient(#0000,#10050ae6);font:700 19px/1.2 var(--ser);color:#fff}
+#gor{max-width:min(1180px,96vw);width:auto;padding:0;background:#10050a;color:#fbf3f0;color-scheme:dark}#gor img{display:block;max-width:100%;max-height:68dvh;margin:auto}
+#gor div{padding:16px 22px 20px}#gor h2{font-size:25px}#gor p{margin:0 0 8px;font-size:16px;color:#dcc6c1}#gor a{color:#f1dca8}#gor .eyl button{background:#3b1b24;color:#fff}
+.vid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.vid a{display:grid;grid-template-columns:58px minmax(0,1fr);gap:4px 16px;padding:20px;border-radius:6px;background:#2a0a12;color:#fff;text-decoration:none;transition:background-color .2s;align-content:start}
+.vid a:hover{background:#6e1423}.vid svg{width:58px;height:58px;grid-row:span 2}.vid b{font:700 21px/1.22 var(--ser)}.vid small{font-size:15px;color:#dcc6c1;line-height:1.35}
+.hab{display:block;padding:18px 0;border-top:1px solid #d9cccc;color:#1f1012;text-decoration:none;transition:padding .3s cubic-bezier(.2,.8,.2,1),color .2s}.hab:last-of-type{border-bottom:1px solid #d9cccc}
+.hab:hover{padding-left:14px;color:#8a1a2e}.hab b{display:block;font:700 clamp(20px,1.9vw,27px)/1.2 var(--ser)}.hab small{font-size:16px;color:#695355}
+#mz .m{border-color:#ffffff24;padding-inline:0}#mz .m:hover{background:none;color:var(--altin)}#mz .m p,#mz .m i{color:#dcc6c1}#mz .m p em{color:#fff}
+.yan2{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #ffffff2e}.yan2 button{padding:30px 64px;min-height:96px;font:700 clamp(20px,2vw,30px)/1.1 var(--ser)}.yan2 button:last-child{text-align:right;border-left:1px solid #ffffff2e}.yan2 small{display:block;font:15px "Alegreya Sans",sans-serif;color:#dcc6c1;margin-bottom:6px}.yan2 button:hover{background:#6e1423}
+.sfl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr));gap:12px}
+.sfl button{position:relative;min-height:230px;border-radius:4px;overflow:hidden;background:repeating-linear-gradient(#0000 0 2px,#00000014 2px 3px),var(--r);display:flex;align-items:flex-end;isolation:isolate}
+.sfl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.sfl button:hover img{transform:scale(1.06)}
+.sfl span{width:100%;padding:60px 16px 14px;background:linear-gradient(#0000,#10050af0);font:700 24px/1.08 var(--ser);color:#fff}.sfl button:hover span{color:var(--altin)}
+#afis .tny{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}#afis .tny button{min-height:44px;padding:0 16px;border-radius:4px;background:#fff;color:#1f1012;font-weight:700}#afis .tny button:hover{background:var(--altin)}
+@media(max-width:1080px){.hduz{grid-template-columns:minmax(0,1fr)}.hp{max-height:none}}
+@media(max-width:900px){.mbas{padding:60px 20px 30px;min-height:64dvh}.atla{padding:0 8px}.tani{grid-template-columns:minmax(0,1fr)}.hal svg{height:min(58dvh,440px)}.gal button,.gal.g4 button{grid-column:span 3!important;aspect-ratio:1!important}.gal span{font-size:16px;padding:30px 10px 9px}.yan2 button{padding:22px 20px}.tani dl div{grid-template-columns:92px minmax(0,1fr)}.sfl{grid-template-columns:1fr 1fr}.sfl button{min-height:180px}.sfl span{font-size:19px;padding:40px 11px 11px}.hust label{flex:1 1 40%}.hust label:has(.hm){flex-basis:100%}}
+@media(max-width:780px){body.mz header{grid-template-columns:minmax(0,1fr);padding:4px 12px}body.mz .ust:not(#menu),body.ev .ust:not(#menu){justify-content:space-between}body.mz #evd{font-size:19px}.ust button{padding:0 5px!important;font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,::backdrop{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+/* --- islamî motifler ve yeni sayfalar --- */
+.kahr::before,#sfb::before,.ban::before,#soru::before,#g-bag::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2296.57%22 height=%2296.57%22 viewBox=%220 0 96.57 96.57%22%3E%3Cpath d=%22M96.57 48.28L72.43 58.28L82.43 82.43M82.43 82.43L58.28 72.43L48.28 96.57M48.28 96.57L38.28 72.43L14.14 82.43M14.14 82.43L24.14 58.28L0.00 48.28M0.00 48.28L24.14 38.28L14.14 14.14M14.14 14.14L38.28 24.14L48.28 0.00M48.28 0.00L58.28 24.14L82.43 14.14M82.43 14.14L72.43 38.28L96.57 48.28M14.14 14.14L-0.00 8.28L-14.14 14.14M-14.14 14.14L-8.28 -0.00L-14.14 -14.14M-14.14 -14.14L0.00 -8.28L14.14 -14.14M14.14 -14.14L8.28 0.00L14.14 14.14M110.71 14.14L96.57 8.28L82.43 14.14M82.43 14.14L88.28 -0.00L82.43 -14.14M82.43 -14.14L96.57 -8.28L110.71 -14.14M110.71 -14.14L104.85 0.00L110.71 14.14M14.14 110.71L-0.00 104.85L-14.14 110.71M-14.14 110.71L-8.28 96.57L-14.14 82.43M-14.14 82.43L0.00 88.28L14.14 82.43M14.14 82.43L8.28 96.57L14.14 110.71M110.71 110.71L96.57 104.85L82.43 110.71M82.43 110.71L88.28 96.57L82.43 82.43M82.43 82.43L96.57 88.28L110.71 82.43M110.71 82.43L104.85 96.57L110.71 110.71%22 fill=%22none%22 stroke=%22%23ecc878%22 stroke-opacity=%220.17%22 stroke-width=%221.3%22/%3E%3C/svg%3E");pointer-events:none;z-index:0}
+.kahr::before{-webkit-mask:radial-gradient(circle at 73% 50%,#0000 28%,#000 75%);mask:radial-gradient(circle at 73% 50%,#0000 28%,#000 75%)}
+.kahr>*,#sfb>*,.ban>*,#soru>*,#g-bag>*{position:relative;z-index:1}
+#soru::before,#g-bag::before{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22111.96%22 height=%22193.92%22 viewBox=%220 0 111.96 193.92%22%3E%3Cpath d=%22M111.96 96.96L86.66 105.18L104.46 124.95M104.46 124.95L78.44 119.42L83.97 145.44M83.97 145.44L64.20 127.64L55.98 152.94M55.98 152.94L47.76 127.64L27.99 145.44M27.99 145.44L33.52 119.42L7.50 124.95M7.50 124.95L25.30 105.18L0.00 96.96M0.00 96.96L25.30 88.74L7.50 68.97M7.50 68.97L33.52 74.50L27.99 48.48M27.99 48.48L47.76 66.28L55.98 40.98M55.98 40.98L64.20 66.28L83.97 48.48M83.97 48.48L78.44 74.50L104.46 68.97M104.46 68.97L86.66 88.74L111.96 96.96M55.98 0.00L30.68 8.22L48.48 27.99M48.48 27.99L22.46 22.46L27.99 48.48M27.99 48.48L8.22 30.68L0.00 55.98M0.00 55.98L-8.22 30.68L-27.99 48.48M-27.99 48.48L-22.46 22.46L-48.48 27.99M-48.48 27.99L-30.68 8.22L-55.98 0.00M-55.98 0.00L-30.68 -8.22L-48.48 -27.99M-48.48 -27.99L-22.46 -22.46L-27.99 -48.48M-27.99 -48.48L-8.22 -30.68L-0.00 -55.98M-0.00 -55.98L8.22 -30.68L27.99 -48.48M27.99 -48.48L22.46 -22.46L48.48 -27.99M48.48 -27.99L30.68 -8.22L55.98 0.00M167.94 0.00L142.64 8.22L160.44 27.99M160.44 27.99L134.42 22.46L139.95 48.48M139.95 48.48L120.18 30.68L111.96 55.98M111.96 55.98L103.74 30.68L83.97 48.48M83.97 48.48L89.50 22.46L63.48 27.99M63.48 27.99L81.28 8.22L55.98 0.00M55.98 0.00L81.28 -8.22L63.48 -27.99M63.48 -27.99L89.50 -22.46L83.97 -48.48M83.97 -48.48L103.74 -30.68L111.96 -55.98M111.96 -55.98L120.18 -30.68L139.95 -48.48M139.95 -48.48L134.42 -22.46L160.44 -27.99M160.44 -27.99L142.64 -8.22L167.94 0.00M55.98 193.92L30.68 202.14L48.48 221.91M48.48 221.91L22.46 216.38L27.99 242.40M27.99 242.40L8.22 224.60L0.00 249.90M0.00 249.90L-8.22 224.60L-27.99 242.40M-27.99 242.40L-22.46 216.38L-48.48 221.91M-48.48 221.91L-30.68 202.14L-55.98 193.92M-55.98 193.92L-30.68 185.70L-48.48 165.93M-48.48 165.93L-22.46 171.46L-27.99 145.44M-27.99 145.44L-8.22 163.24L-0.00 137.94M-0.00 137.94L8.22 163.24L27.99 145.44M27.99 145.44L22.46 171.46L48.48 165.93M48.48 165.93L30.68 185.70L55.98 193.92M167.94 193.92L142.64 202.14L160.44 221.91M160.44 221.91L134.42 216.38L139.95 242.40M139.95 242.40L120.18 224.60L111.96 249.90M111.96 249.90L103.74 224.60L83.97 242.40M83.97 242.40L89.50 216.38L63.48 221.91M63.48 221.91L81.28 202.14L55.98 193.92M55.98 193.92L81.28 185.70L63.48 165.93M63.48 165.93L89.50 171.46L83.97 145.44M83.97 145.44L103.74 163.24L111.96 137.94M111.96 137.94L120.18 163.24L139.95 145.44M139.95 145.44L134.42 171.46L160.44 165.93M160.44 165.93L142.64 185.70L167.94 193.92M-0.00 120.62L2.37 127.91L7.50 133.61M7.50 133.61L-0.00 132.02L-7.50 133.61M-7.50 133.61L-2.37 127.91L-0.00 120.62M0.00 73.30L-2.37 66.01L-7.50 60.31M-7.50 60.31L-0.00 61.91L7.50 60.31M7.50 60.31L2.37 66.01L0.00 73.30M55.98 23.66L58.35 30.95L63.48 36.65M63.48 36.65L55.98 35.06L48.48 36.65M48.48 36.65L53.61 30.95L55.98 23.66M111.96 120.62L114.33 127.91L119.46 133.61M119.46 133.61L111.96 132.02L104.46 133.61M104.46 133.61L109.59 127.91L111.96 120.62M111.96 73.30L109.59 66.01L104.46 60.31M104.46 60.31L111.96 61.91L119.46 60.31M119.46 60.31L114.33 66.01L111.96 73.30M55.98 170.26L53.61 162.97L48.48 157.27M48.48 157.27L55.98 158.87L63.48 157.27M63.48 157.27L58.35 162.97L55.98 170.26%22 fill=%22none%22 stroke=%22%23ecc878%22 stroke-opacity=%220.2%22 stroke-width=%221.2%22/%3E%3C/svg%3E")}
+.srt{height:58px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2296.57%22 height=%2296.57%22 viewBox=%220 0 96.57 96.57%22%3E%3Cpath d=%22M96.57 48.28L72.43 58.28L82.43 82.43M82.43 82.43L58.28 72.43L48.28 96.57M48.28 96.57L38.28 72.43L14.14 82.43M14.14 82.43L24.14 58.28L0.00 48.28M0.00 48.28L24.14 38.28L14.14 14.14M14.14 14.14L38.28 24.14L48.28 0.00M48.28 0.00L58.28 24.14L82.43 14.14M82.43 14.14L72.43 38.28L96.57 48.28M14.14 14.14L-0.00 8.28L-14.14 14.14M-14.14 14.14L-8.28 -0.00L-14.14 -14.14M-14.14 -14.14L0.00 -8.28L14.14 -14.14M14.14 -14.14L8.28 0.00L14.14 14.14M110.71 14.14L96.57 8.28L82.43 14.14M82.43 14.14L88.28 -0.00L82.43 -14.14M82.43 -14.14L96.57 -8.28L110.71 -14.14M110.71 -14.14L104.85 0.00L110.71 14.14M14.14 110.71L-0.00 104.85L-14.14 110.71M-14.14 110.71L-8.28 96.57L-14.14 82.43M-14.14 82.43L0.00 88.28L14.14 82.43M14.14 82.43L8.28 96.57L14.14 110.71M110.71 110.71L96.57 104.85L82.43 110.71M82.43 110.71L88.28 96.57L82.43 82.43M82.43 82.43L96.57 88.28L110.71 82.43M110.71 82.43L104.85 96.57L110.71 110.71%22 fill=%22none%22 stroke=%22%23ecc878%22 stroke-opacity=%220.95%22 stroke-width=%222%22/%3E%3C/svg%3E") 50% 50%/58px,#2a0a12;border-block:3px double #ecc878}
+.kahr .oz1{max-width:27em}
+#yil{font-size:clamp(17px,2.1vw,31px)}
+.sfl{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:34px 22px}
+.sfl button{min-height:0;aspect-ratio:auto;background:none;border-radius:0;overflow:visible;display:block;text-align:center;isolation:auto}
+.kmr{clip-path:url(#kmr);background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22111.96%22 height=%22193.92%22 viewBox=%220 0 111.96 193.92%22%3E%3Cpath d=%22M111.96 96.96L86.66 105.18L104.46 124.95M104.46 124.95L78.44 119.42L83.97 145.44M83.97 145.44L64.20 127.64L55.98 152.94M55.98 152.94L47.76 127.64L27.99 145.44M27.99 145.44L33.52 119.42L7.50 124.95M7.50 124.95L25.30 105.18L0.00 96.96M0.00 96.96L25.30 88.74L7.50 68.97M7.50 68.97L33.52 74.50L27.99 48.48M27.99 48.48L47.76 66.28L55.98 40.98M55.98 40.98L64.20 66.28L83.97 48.48M83.97 48.48L78.44 74.50L104.46 68.97M104.46 68.97L86.66 88.74L111.96 96.96M55.98 0.00L30.68 8.22L48.48 27.99M48.48 27.99L22.46 22.46L27.99 48.48M27.99 48.48L8.22 30.68L0.00 55.98M0.00 55.98L-8.22 30.68L-27.99 48.48M-27.99 48.48L-22.46 22.46L-48.48 27.99M-48.48 27.99L-30.68 8.22L-55.98 0.00M-55.98 0.00L-30.68 -8.22L-48.48 -27.99M-48.48 -27.99L-22.46 -22.46L-27.99 -48.48M-27.99 -48.48L-8.22 -30.68L-0.00 -55.98M-0.00 -55.98L8.22 -30.68L27.99 -48.48M27.99 -48.48L22.46 -22.46L48.48 -27.99M48.48 -27.99L30.68 -8.22L55.98 0.00M167.94 0.00L142.64 8.22L160.44 27.99M160.44 27.99L134.42 22.46L139.95 48.48M139.95 48.48L120.18 30.68L111.96 55.98M111.96 55.98L103.74 30.68L83.97 48.48M83.97 48.48L89.50 22.46L63.48 27.99M63.48 27.99L81.28 8.22L55.98 0.00M55.98 0.00L81.28 -8.22L63.48 -27.99M63.48 -27.99L89.50 -22.46L83.97 -48.48M83.97 -48.48L103.74 -30.68L111.96 -55.98M111.96 -55.98L120.18 -30.68L139.95 -48.48M139.95 -48.48L134.42 -22.46L160.44 -27.99M160.44 -27.99L142.64 -8.22L167.94 0.00M55.98 193.92L30.68 202.14L48.48 221.91M48.48 221.91L22.46 216.38L27.99 242.40M27.99 242.40L8.22 224.60L0.00 249.90M0.00 249.90L-8.22 224.60L-27.99 242.40M-27.99 242.40L-22.46 216.38L-48.48 221.91M-48.48 221.91L-30.68 202.14L-55.98 193.92M-55.98 193.92L-30.68 185.70L-48.48 165.93M-48.48 165.93L-22.46 171.46L-27.99 145.44M-27.99 145.44L-8.22 163.24L-0.00 137.94M-0.00 137.94L8.22 163.24L27.99 145.44M27.99 145.44L22.46 171.46L48.48 165.93M48.48 165.93L30.68 185.70L55.98 193.92M167.94 193.92L142.64 202.14L160.44 221.91M160.44 221.91L134.42 216.38L139.95 242.40M139.95 242.40L120.18 224.60L111.96 249.90M111.96 249.90L103.74 224.60L83.97 242.40M83.97 242.40L89.50 216.38L63.48 221.91M63.48 221.91L81.28 202.14L55.98 193.92M55.98 193.92L81.28 185.70L63.48 165.93M63.48 165.93L89.50 171.46L83.97 145.44M83.97 145.44L103.74 163.24L111.96 137.94M111.96 137.94L120.18 163.24L139.95 145.44M139.95 145.44L134.42 171.46L160.44 165.93M160.44 165.93L142.64 185.70L167.94 193.92M-0.00 120.62L2.37 127.91L7.50 133.61M7.50 133.61L-0.00 132.02L-7.50 133.61M-7.50 133.61L-2.37 127.91L-0.00 120.62M0.00 73.30L-2.37 66.01L-7.50 60.31M-7.50 60.31L-0.00 61.91L7.50 60.31M7.50 60.31L2.37 66.01L0.00 73.30M55.98 23.66L58.35 30.95L63.48 36.65M63.48 36.65L55.98 35.06L48.48 36.65M48.48 36.65L53.61 30.95L55.98 23.66M111.96 120.62L114.33 127.91L119.46 133.61M119.46 133.61L111.96 132.02L104.46 133.61M104.46 133.61L109.59 127.91L111.96 120.62M111.96 73.30L109.59 66.01L104.46 60.31M104.46 60.31L111.96 61.91L119.46 60.31M119.46 60.31L114.33 66.01L111.96 73.30M55.98 170.26L53.61 162.97L48.48 157.27M48.48 157.27L55.98 158.87L63.48 157.27M63.48 157.27L58.35 162.97L55.98 170.26%22 fill=%22none%22 stroke=%22%23ecc878%22 stroke-opacity=%220.2%22 stroke-width=%221.2%22/%3E%3C/svg%3E"),var(--r,#6e1423);overflow:hidden;aspect-ratio:100/128}
+.kmr img,.sfl .kmr img{position:static;display:block;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.sfl button:hover .kmr img{transform:scale(1.07)}
+.sfl button{--k:#ecc878}.ksv{position:absolute;left:-5px;top:-7px;width:calc(100% + 10px);height:auto;aspect-ratio:100/128;overflow:visible;pointer-events:none}
+.ksv path{fill:none;stroke:var(--altin);stroke-width:2.500;vector-effect:non-scaling-stroke}.ksv path+path{stroke-width:1;opacity:.65}
+.sfl button:hover .ksv path{stroke:#fff3d6}
+.sfl span{display:block;padding:14px 4px 0;background:none;font-size:23px;text-wrap:balance;border-top:2px solid var(--altin)}
+.yld{position:absolute!important;right:64px;top:clamp(64px,10vh,120px);width:86px;height:86px;background:var(--altin);clip-path:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%)}
+.yld::after{content:"";position:absolute;inset:7px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2296.57%22 height=%2296.57%22 viewBox=%220 0 96.57 96.57%22%3E%3Cpath d=%22M96.57 48.28L72.43 58.28L82.43 82.43M82.43 82.43L58.28 72.43L48.28 96.57M48.28 96.57L38.28 72.43L14.14 82.43M14.14 82.43L24.14 58.28L0.00 48.28M0.00 48.28L24.14 38.28L14.14 14.14M14.14 14.14L38.28 24.14L48.28 0.00M48.28 0.00L58.28 24.14L82.43 14.14M82.43 14.14L72.43 38.28L96.57 48.28M14.14 14.14L-0.00 8.28L-14.14 14.14M-14.14 14.14L-8.28 -0.00L-14.14 -14.14M-14.14 -14.14L0.00 -8.28L14.14 -14.14M14.14 -14.14L8.28 0.00L14.14 14.14M110.71 14.14L96.57 8.28L82.43 14.14M82.43 14.14L88.28 -0.00L82.43 -14.14M82.43 -14.14L96.57 -8.28L110.71 -14.14M110.71 -14.14L104.85 0.00L110.71 14.14M14.14 110.71L-0.00 104.85L-14.14 110.71M-14.14 110.71L-8.28 96.57L-14.14 82.43M-14.14 82.43L0.00 88.28L14.14 82.43M14.14 82.43L8.28 96.57L14.14 110.71M110.71 110.71L96.57 104.85L82.43 110.71M82.43 110.71L88.28 96.57L82.43 82.43M82.43 82.43L96.57 88.28L110.71 82.43M110.71 82.43L104.85 96.57L110.71 110.71%22 fill=%22none%22 stroke=%22%236e1423%22 stroke-opacity=%220.13%22 stroke-width=%221.4%22/%3E%3C/svg%3E") 50%/60px,var(--gece);clip-path:inherit}
+/* harita sekmeleri, şehir noktaları */
+.dgs{display:inline-flex;border:1px solid #ecc87899;border-radius:4px;margin:0 0 20px;overflow:hidden}.dgs button{min-height:48px;padding:0 22px;font-weight:700;font-size:18px}.dgs button[aria-pressed=true]{background:var(--altin);color:#2a0a12}.dgs button+button{border-left:1px solid #ecc87899}
+.hal circle.nk{fill:#fff8e6;stroke:#6e1423;stroke-width:2.500;transition:none}.hal circle.nk:hover,.hal circle.nk.sc{fill:var(--altin);stroke:#fff!important}
+.hal text.yz{font-family:var(--ser);font-weight:700;fill:#fff;stroke:#10050a;paint-order:stroke;stroke-linejoin:round;pointer-events:none}
+.lej .nki{width:14px;height:14px;border-radius:50%;background:#fff8e6;border:2px solid #6e1423}
+.shs em{font-size:15px}
+/* soru */
+#soru{min-height:0;grid-template-rows:auto;gap:36px}
+.sust{display:flex;flex-wrap:wrap;gap:14px 30px;justify-content:space-between;align-items:center}#soru h2{font-size:clamp(26px,2.5vw,38px);font-weight:700;color:#fff}
+#sms{height:48px;max-width:min(100%,360px);border:1px solid #fff9;background:#4d0c18;color:#fff;border-radius:4px;padding:0 12px;font-size:17px}
+.sgv{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(290px,1fr);gap:40px clamp(32px,5vw,88px);align-items:end}
+#sm{font-size:clamp(32px,4.2vw,72px);line-height:1.060;margin-bottom:26px;min-height:2.12em;display:flex;flex-wrap:wrap;gap:0 .24em;align-content:flex-end}#sm.uz{font-size:clamp(28px,3.3vw,56px)}
+#sk{margin-bottom:26px}
+#syk{background:#4d0c18;border-top:2px solid var(--altin);padding:20px 22px 10px}#syk h3{font:700 20px/1.25 var(--ser);margin:0 0 8px;color:var(--altin)}
+#syk button{display:block;width:100%;padding:13px 0;border-top:1px solid #ffffff2e;min-height:44px}#syk b{display:block;font:500 18px/1.3 var(--ser)}#syk small{display:block;color:#f0d3ca;font-size:15px;margin-top:3px}#syk button:hover b{color:var(--altin)}
+#ssy{margin:0;color:#f3d3c9;font-variant-numeric:lining-nums tabular-nums}
+/* soy ağacı */
+#soyb{background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2296.57%22 height=%2296.57%22 viewBox=%220 0 96.57 96.57%22%3E%3Cpath d=%22M96.57 48.28L72.43 58.28L82.43 82.43M82.43 82.43L58.28 72.43L48.28 96.57M48.28 96.57L38.28 72.43L14.14 82.43M14.14 82.43L24.14 58.28L0.00 48.28M0.00 48.28L24.14 38.28L14.14 14.14M14.14 14.14L38.28 24.14L48.28 0.00M48.28 0.00L58.28 24.14L82.43 14.14M82.43 14.14L72.43 38.28L96.57 48.28M14.14 14.14L-0.00 8.28L-14.14 14.14M-14.14 14.14L-8.28 -0.00L-14.14 -14.14M-14.14 -14.14L0.00 -8.28L14.14 -14.14M14.14 -14.14L8.28 0.00L14.14 14.14M110.71 14.14L96.57 8.28L82.43 14.14M82.43 14.14L88.28 -0.00L82.43 -14.14M82.43 -14.14L96.57 -8.28L110.71 -14.14M110.71 -14.14L104.85 0.00L110.71 14.14M14.14 110.71L-0.00 104.85L-14.14 110.71M-14.14 110.71L-8.28 96.57L-14.14 82.43M-14.14 82.43L0.00 88.28L14.14 82.43M14.14 82.43L8.28 96.57L14.14 110.71M110.71 110.71L96.57 104.85L82.43 110.71M82.43 110.71L88.28 96.57L82.43 82.43M82.43 82.43L96.57 88.28L110.71 82.43M110.71 82.43L104.85 96.57L110.71 110.71%22 fill=%22none%22 stroke=%22%236e1423%22 stroke-opacity=%220.13%22 stroke-width=%221.4%22/%3E%3C/svg%3E"),#f7f3f2}
+.soy{overflow-x:auto;background:#f7f3f2;padding:6px 0}.soy>div{position:relative;width:1180px;margin:auto}.soy svg{position:absolute;inset:0}
+.soy .izg{stroke:#1f101222;stroke-width:1}.soy .yy{font:500 15px "Alegreya Sans",sans-serif;fill:#695355}
+.soy button{position:absolute;min-height:44px;font:700 20px/1.1 var(--ser);white-space:nowrap;display:flex;align-items:center;gap:8px;padding:0 8px}.soy button small{font:500 15px "Alegreya Sans",sans-serif;color:#695355;font-variant-numeric:lining-nums}.soy button:hover{text-decoration:underline;text-underline-offset:4px}
+.kay2{font-size:15px!important;color:#695355;max-width:62em;margin:22px 0 0!important}.kay2 a{color:#8a1a2e}
+/* başlık bandı */
+.ban{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:30px clamp(30px,6vw,100px);align-items:center;padding:96px 64px 56px;min-height:min(80dvh,760px);background:radial-gradient(circle at 78% 46%,#ffffff1c,#0000 46%),linear-gradient(90deg,#0009,#0002),var(--r)}
+.ban h1{font:800 clamp(42px,6vw,100px)/.970 var(--ser);letter-spacing:-.018em;margin:0 0 20px;text-wrap:balance}
+.ban p{font-size:clamp(19px,1.6vw,24px);line-height:1.450;max-width:32em;margin:0;color:#fbeee9}.ban p:empty{display:none}.ban .unv{font:500 clamp(21px,1.9vw,29px)/1.3 var(--ser);color:var(--altin);margin-bottom:22px}
+.ban figure{margin:0;justify-self:center;width:min(100%,390px)}.cer{position:relative}.ban figcaption{font-size:14px;color:#f3e3df;margin-top:12px;text-align:center}.ban figcaption a{color:inherit}
+.ban dl{border-color:#ffffff40;max-width:560px}.ban dl div{border-color:#ffffff40;grid-template-columns:140px minmax(0,1fr);font-size:18px}.ban dt{color:#f0d9d3}.ban .lnk{color:var(--altin);text-align:left}
+.had{justify-self:center;width:min(100%,420px);aspect-ratio:1;display:grid;place-items:center;background:var(--altin);clip-path:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%);position:relative}
+.had::before{content:"";position:absolute;inset:5px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22111.96%22 height=%22193.92%22 viewBox=%220 0 111.96 193.92%22%3E%3Cpath d=%22M111.96 96.96L86.66 105.18L104.46 124.95M104.46 124.95L78.44 119.42L83.97 145.44M83.97 145.44L64.20 127.64L55.98 152.94M55.98 152.94L47.76 127.64L27.99 145.44M27.99 145.44L33.52 119.42L7.50 124.95M7.50 124.95L25.30 105.18L0.00 96.96M0.00 96.96L25.30 88.74L7.50 68.97M7.50 68.97L33.52 74.50L27.99 48.48M27.99 48.48L47.76 66.28L55.98 40.98M55.98 40.98L64.20 66.28L83.97 48.48M83.97 48.48L78.44 74.50L104.46 68.97M104.46 68.97L86.66 88.74L111.96 96.96M55.98 0.00L30.68 8.22L48.48 27.99M48.48 27.99L22.46 22.46L27.99 48.48M27.99 48.48L8.22 30.68L0.00 55.98M0.00 55.98L-8.22 30.68L-27.99 48.48M-27.99 48.48L-22.46 22.46L-48.48 27.99M-48.48 27.99L-30.68 8.22L-55.98 0.00M-55.98 0.00L-30.68 -8.22L-48.48 -27.99M-48.48 -27.99L-22.46 -22.46L-27.99 -48.48M-27.99 -48.48L-8.22 -30.68L-0.00 -55.98M-0.00 -55.98L8.22 -30.68L27.99 -48.48M27.99 -48.48L22.46 -22.46L48.48 -27.99M48.48 -27.99L30.68 -8.22L55.98 0.00M167.94 0.00L142.64 8.22L160.44 27.99M160.44 27.99L134.42 22.46L139.95 48.48M139.95 48.48L120.18 30.68L111.96 55.98M111.96 55.98L103.74 30.68L83.97 48.48M83.97 48.48L89.50 22.46L63.48 27.99M63.48 27.99L81.28 8.22L55.98 0.00M55.98 0.00L81.28 -8.22L63.48 -27.99M63.48 -27.99L89.50 -22.46L83.97 -48.48M83.97 -48.48L103.74 -30.68L111.96 -55.98M111.96 -55.98L120.18 -30.68L139.95 -48.48M139.95 -48.48L134.42 -22.46L160.44 -27.99M160.44 -27.99L142.64 -8.22L167.94 0.00M55.98 193.92L30.68 202.14L48.48 221.91M48.48 221.91L22.46 216.38L27.99 242.40M27.99 242.40L8.22 224.60L0.00 249.90M0.00 249.90L-8.22 224.60L-27.99 242.40M-27.99 242.40L-22.46 216.38L-48.48 221.91M-48.48 221.91L-30.68 202.14L-55.98 193.92M-55.98 193.92L-30.68 185.70L-48.48 165.93M-48.48 165.93L-22.46 171.46L-27.99 145.44M-27.99 145.44L-8.22 163.24L-0.00 137.94M-0.00 137.94L8.22 163.24L27.99 145.44M27.99 145.44L22.46 171.46L48.48 165.93M48.48 165.93L30.68 185.70L55.98 193.92M167.94 193.92L142.64 202.14L160.44 221.91M160.44 221.91L134.42 216.38L139.95 242.40M139.95 242.40L120.18 224.60L111.96 249.90M111.96 249.90L103.74 224.60L83.97 242.40M83.97 242.40L89.50 216.38L63.48 221.91M63.48 221.91L81.28 202.14L55.98 193.92M55.98 193.92L81.28 185.70L63.48 165.93M63.48 165.93L89.50 171.46L83.97 145.44M83.97 145.44L103.74 163.24L111.96 137.94M111.96 137.94L120.18 163.24L139.95 145.44M139.95 145.44L134.42 171.46L160.44 165.93M160.44 165.93L142.64 185.70L167.94 193.92M-0.00 120.62L2.37 127.91L7.50 133.61M7.50 133.61L-0.00 132.02L-7.50 133.61M-7.50 133.61L-2.37 127.91L-0.00 120.62M0.00 73.30L-2.37 66.01L-7.50 60.31M-7.50 60.31L-0.00 61.91L7.50 60.31M7.50 60.31L2.37 66.01L0.00 73.30M55.98 23.66L58.35 30.95L63.48 36.65M63.48 36.65L55.98 35.06L48.48 36.65M48.48 36.65L53.61 30.95L55.98 23.66M111.96 120.62L114.33 127.91L119.46 133.61M119.46 133.61L111.96 132.02L104.46 133.61M104.46 133.61L109.59 127.91L111.96 120.62M111.96 73.30L109.59 66.01L104.46 60.31M104.46 60.31L111.96 61.91L119.46 60.31M119.46 60.31L114.33 66.01L111.96 73.30M55.98 170.26L53.61 162.97L48.48 157.27M48.48 157.27L55.98 158.87L63.48 157.27M63.48 157.27L58.35 162.97L55.98 170.26%22 fill=%22none%22 stroke=%22%23ecc878%22 stroke-opacity=%220.2%22 stroke-width=%221.2%22/%3E%3C/svg%3E"),#1b0a0e;clip-path:inherit}
+.had i{position:relative;font:600 clamp(38px,4.6vw,72px)/1.5 "Noto Naskh Arabic",serif;color:var(--altin);text-align:center;max-width:66%}
+.mdd{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,1fr);gap:40px clamp(32px,5vw,88px);align-items:start}
+.mdm h2{margin:0 0 10px}.mdm p{font-size:20px;line-height:1.620;margin:0 0 32px!important;max-width:38em}.mdm .kay2{margin:0!important}
+.mdy{position:sticky;top:76px}.mdy>div{background:#fff;border-top:3px solid #8a1a2e;padding:24px 26px 26px}.mdy h3{font:700 24px/1.2 var(--ser);margin:0 0 10px}.mdy p{font-size:18px;line-height:1.500;margin:0 0 12px}.mdy .eyl{margin-top:16px}
+.kss{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr));gap:12px}
+.ksk{background:#2a0a12;padding:20px 20px 18px;border-top:2px solid var(--altin);transition:background-color .2s;display:flex;flex-direction:column}.ksk:hover{background:#6e1423}
+.ksk i{font:600 25px/1.7 "Noto Naskh Arabic",serif;color:var(--altin);text-align:right}.ksk b{font:700 23px/1.15 var(--ser)}.ksk small{font-size:15px;color:#dcc6c1;margin-top:5px;line-height:1.350}
+.lit{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(32px,5vw,88px)}.lit h3,.iki h3{font:700 26px/1.2 var(--ser);margin:0 0 12px;color:#8a1a2e}
+.lit ol{list-style:none;margin:0;padding:0}.lit li{padding:13px 0;border-top:1px solid #d9cccc;display:grid}.lit b{font:italic 500 21px/1.25 var(--ser)}.lit span{font-weight:700;margin-top:2px}.lit small{font-size:16px;color:#695355}
+.cizgi li::before{border-radius:0;width:18px;height:18px;top:-10px;background:var(--altin);clip-path:polygon(50% 0,64.6% 14.6%,85.4% 14.6%,85.4% 35.4%,100% 50%,85.4% 64.6%,85.4% 85.4%,64.6% 85.4%,50% 100%,35.4% 85.4%,14.6% 85.4%,14.6% 64.6%,0 50%,14.6% 35.4%,14.6% 14.6%,35.4% 14.6%)}
+.cizgi{padding-top:12px}
+.gal,.gal.g4{display:flex;flex-wrap:wrap;gap:12px}.gal button,.gal button:nth-child(n){flex:var(--o) 1 calc(var(--o)*200px);aspect-ratio:var(--o);max-width:calc(var(--o)*460px)}
+/* gazze */
+.gzb{position:relative;display:grid;align-items:end;min-height:460px;isolation:isolate;overflow:hidden}.gzb>img,.gzh>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.gzb::before,.gzh::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#10050af7,#10050ab0 55%,#10050a40)}
+.gzb>div{padding:64px}.gzb h2,.gzh h1{font:800 clamp(40px,5vw,84px)/1 var(--ser);margin:0 0 14px}.gzb p,.gzh p{font-size:20px;max-width:34em;margin:0 0 24px;color:#fbeee9}
+.gzh{position:relative;min-height:min(86dvh,780px);display:flex;flex-direction:column;justify-content:flex-end;padding:100px 64px 48px;isolation:isolate;overflow:hidden}.gzh h1{font-size:clamp(64px,10vw,168px)}.gzh>small{margin-top:26px;font-size:14px;color:#e9d8d3}.gzh small a{color:inherit}
+.gzh .dgm button:first-child,.gzb .dgm button:first-child{color:#6e1423}
+.rkm{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 26px;margin:26px 0 40px}.rkm a{color:#1f1012;text-decoration:none;border-top:3px solid #8a1a2e;padding:16px 0;display:grid;align-content:start}.rkm strong{font:800 clamp(38px,3.7vw,62px)/1 var(--ser);color:#8a1a2e;font-variant-numeric:lining-nums}.rkm b{font-size:18px;line-height:1.250;margin:8px 0 6px}.rkm span{font-size:16px;line-height:1.350;color:#4d393b}.rkm small{font-size:14px;color:#695355;margin-top:8px;text-decoration:underline}
+.gmt{display:grid;grid-template-columns:1fr 1fr;gap:20px clamp(32px,5vw,88px)}.gmt p{font-size:20px;line-height:1.600;margin:0}
+.bgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.bgs a{display:grid;background:#f7f3f2;color:#1f1012;text-decoration:none;padding:26px 26px 22px;border-top:4px solid var(--altin);transition:transform .25s cubic-bezier(.2,.8,.2,1)}.bgs a:hover{transform:translateY(-4px)}
+.bgs b{font:700 27px/1.12 var(--ser)}.bgs span{font-size:18px;margin-top:6px}.bgs small{font-size:16px;color:#695355;margin-top:2px;overflow-wrap:anywhere}.bgs em{font-style:normal;font-weight:700;margin-top:20px;background:#6e1423;color:#fff;justify-self:start;padding:12px 18px;border-radius:4px}.bgs a:hover em{background:#8a1a2e}
+.gvn{margin:28px 0 0!important;max-width:52em!important}.gvn a{color:var(--altin)}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:30px clamp(32px,5vw,88px);margin-top:20px}.iki p{font-size:20px;line-height:1.600;margin:0}
+#gka{width:100%;max-width:560px;height:52px;border:1px solid #b9a5a6;border-radius:4px;background:#fff;color:#1f1012;padding:0 14px;font-size:18px}
+.gks{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}.gks button{min-height:46px;padding:0 16px;border:1px solid #b9a5a6;border-radius:4px;font-weight:700}.gks button[aria-pressed=true]{background:#6e1423;border-color:#6e1423;color:#fff}.gks small{font-weight:500;margin-left:4px;font-size:15px}
+#gkl{max-height:min(78dvh,760px);overflow:auto;border-block:1px solid #d9cccc}.gkm{display:block;color:#1f1012;text-decoration:none;padding:15px 8px 15px 0;border-top:1px solid #d9cccc}.gkm:first-child{border:0}.gkm:hover b{color:#8a1a2e;text-decoration:underline;text-underline-offset:3px}.gkm b{display:block;font:700 20px/1.26 var(--ser)}.gkm i{display:block;font-style:normal;color:#695355;margin-top:3px}.gkm small{display:block;font-size:16px;color:#695355;margin-top:4px}
+#gzg{color:var(--altin)}
+@media(max-width:1080px){.rkm{grid-template-columns:repeat(2,minmax(0,1fr))}.bgs{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.sgv,.mdd,.lit,.iki,.gmt{grid-template-columns:minmax(0,1fr)}.mdy{position:static}.ban{grid-template-columns:minmax(0,1fr);padding:84px 20px 34px;min-height:0}.ban figure{width:min(70%,300px)}.had{width:min(76%,300px)}.had i{font-size:34px}.gzh{padding:90px 20px 30px}.gzb>div{padding:44px 20px}.yld{display:none}.sfl{gap:26px 16px}.sfl button{min-height:0}.sfl span{padding:10px 2px 0;font-size:19px}.kahr::before{-webkit-mask:none;mask:none}.gal button,.gal button:nth-child(n){aspect-ratio:var(--o)!important}}
+@media(max-width:600px){.bgs{grid-template-columns:1fr}.rkm{gap:0 18px}.gal button,.gal button:nth-child(n){flex:var(--o) 1 calc(var(--o)*150px)}.gal span{font-size:15px}.dgs{display:flex}.dgs button{flex:1;text-align:center}.ban dl div{grid-template-columns:110px minmax(0,1fr)}}
+@media(max-width:780px){body.ev .ust:not(#menu),body.mz .ust:not(#menu),body.kt .ust:not(#menu){overflow-x:auto;scrollbar-width:none;justify-content:flex-start!important;gap:2px}.ust button{padding:0 9px!important;flex:none}body.kt .ust:not(#menu){grid-column:2}#mrk{order:-1}}
+
+.atla button{flex:none}.dgm button{text-align:center}.soyl{display:none}
+.soyl button{display:block;font:700 21px/1.2 var(--ser);min-height:44px}.soyl button small{font:500 15px "Alegreya Sans",sans-serif;color:#695355;margin-left:8px}
+.soyl ul{list-style:none;margin:0;padding:0}.soyl>ul>li{border-top:3px solid var(--c);padding:8px 0 14px;color:var(--c)}.soyl li ul{border-left:2px solid var(--c);margin-left:10px}.soyl li li{padding-left:26px;position:relative}.soyl li li::before{content:"";position:absolute;left:0;top:21px;width:18px;border-top:2px solid var(--c)}.soyl li li.ks0::before{border-top-style:dotted}
+@media(max-width:900px){.soy,.gn{display:none}.soyl{display:block}#gzg{order:-1}}
+@media(min-width:901px){.dr{display:none}}
+@media(max-width:600px){.sfl{grid-template-columns:repeat(2,minmax(0,1fr))}.sfl span{font-size:18px}}
+</style></head><body class="ev">
+<header>
+<div class="ust" id="menu"><button id="mac" aria-label="Konu ağacını aç">Konular</button></div>
+<div id="mrk"><button id="evd" aria-label="Mezhepler Tarihi Kütüphanesi, giriş ekranı">Mezhepler Tarihi Kütüphanesi</button></div>
+<div class="ust" style="order:2"><button id="mzg">Mezhepler</button><button id="shg">Şahsiyetler</button><button id="ktg">Kütüphane</button><button id="kay" aria-pressed="false">Kaydedilenler</button><button id="gzg">Gazze</button></div>
+<div id="ara"><input id="q" type="search" placeholder="Başlık, yazar veya dergi ara" aria-label="Makale ara" autocomplete="off" spellcheck="false"><select id="alan" aria-label="Aranacak alan"><option value="0">Her yerde</option><option value="1">Başlıkta</option><option value="2">Yazarda</option><option value="3">Dergide</option></select></div>
+</header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="kmr" clipPathUnits="objectBoundingBox"><path d="M0 1V.36C0 .2.24.12.5 0 .76.12 1 .2 1 .36V1Z"/></clipPath></svg>
+<div id="ev" tabindex="-1">
+<section class="kahr"><div class="metin"><h1><span>Mezhepler</span><span>Tarihi</span><span>Kütüphanesi</span></h1>
+<p class="oz1">15 dilde 14.247 makale. Mezhepler, âlimler, kitaplar ve tartışmalar tek yerde. Şemsedeki her ışık bir makaledir; birine dokunun, okumaya oradan başlayın.</p>
+<form id="f0"><input id="q0" type="search" placeholder="Konu, âlim veya mezhep" aria-label="Kütüphanede ara" autocomplete="off" spellcheck="false"><button>Ara</button><div id="oner" hidden></div></form></div>
+<div class="sag"><div id="sahne"><canvas id="sem" role="img" aria-label="14.247 ışıktan oluşan şemse. Her taç yaprağı bir mezhebe, her ışık bir makaleye aittir."></canvas><canvas id="isk" aria-hidden="true"></canvas><svg id="halka" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" pathLength="100"/></svg><div id="yil" aria-hidden="true"></div><button id="etiket"></button></div>
+<button id="rast">Rastgele bir ışık yak</button></div></section>
+<section class="bol" id="sfb"><div class="yld" aria-hidden="true"></div><h2>Mezhepleri tanıyın</h2><p>Bir kapıdan girin. İçeride mezhebin uzun özeti, eserleri, âlimleri, görselleri, haritası, haberleri ve makaleleri var.</p><div class="sfl" id="sfl"></div></section>
+<div class="srt" aria-hidden="true"></div>
+<section class="bol hk" id="hrb"><h2>Haritadan gezin</h2><p id="hrp"></p><div class="dgs" role="group" aria-label="Haritada ne görünsün"><button data-kp="s" aria-pressed="true">Şahsiyetler</button><button data-kp="m" aria-pressed="false">Mezhepler</button></div><div id="hev"></div></section>
+<section class="bol" id="soru"><div class="sust"><h2>Makalelerin sorduğu sorular</h2><label><span class="gz">Mezhebe göre süz</span><select id="sms"></select></label></div><div class="sgv"><div><p id="sm"></p><p id="sk"></p><div class="dgm"><button id="sac">Makalesini aç</button><button id="sgr">Önceki soru</button><button id="syen">Sonraki soru</button></div></div><aside id="syk" aria-label="Bu soruya yakın makaleler"></aside></div><p id="ssy" aria-live="polite"></p></section>
+<section class="bol acik" id="soyb"><h2>Mezhepler nasıl ayrıldı?</h2><p><span class="gn">Her çizgi bir topluluk. Çizgi, ayrıldığı kolun üzerinden doğar; bugün yaşıyorsa sağ kenara kadar sürer, tarihe karıştıysa yolda söner.</span><span class="dr">İçeriden başlayan adlar, üstlerindeki koldan ayrıldı.</span> Bir ada dokununca sayfası açılır.</p><div class="soy" id="soy" tabindex="0" role="region" aria-label="Mezheplerin soy ağacı"></div><div class="soyl" id="soyl"></div><p class="kay2">Tarihler yaklaşıktır: çoğu mezhebin tek bir kuruluş günü yoktur, burada kurucusunun ya da ilk belirginleştiği dönemin yılı alındı. Kesik çizgi, doğrudan bir kopuş değil düşünce veya çevre bağı olduğunu gösterir. Eş‘arîlik Sünnî bir kelâm okuludur; kurucusu Mu‘tezile’den ayrıldığı için onun kolundan çizildi.</p></section>
+<div class="srt" aria-hidden="true"></div>
+<section class="bol" id="rafb"><h2>Raftan bir mezhep çekin</h2><p>Her cilt bir mezhep. Altındaki sayı, kütüphanedeki makale sayısıdır; kalın ciltler daha çok yazılanlardır.</p><div class="ciltler" id="ciltler"></div></section>
+<section class="bol acik" id="hrtb"><h2>Nerede az yazılmış?</h2><p>Koyu kareler çok, açık kareler az çalışılmış konulardır. Tez veya makale konusu ararken buradan başlayabilirsiniz. Sayılar yalnız bu kütüphaneyi gösterir; bir kare boşsa o konuda hiç yazılmadığı anlamına gelmez.</p><div class="hrt" id="hrt" tabindex="0" role="region" aria-label="Mezhep ve konu tablosu"></div></section>
+<section class="gzb"><img src="img/loc2004670436.jpg" alt="" loading="lazy" decoding="async"><div><h2>Gazze ve Kudüs</h2><p>Yaşananları anlatan haber ve videolar, güvenilir kurumların bağış sayfaları, iki şehrin tarihi ve üzerine yazılmış makaleler.</p><div class="dgm"><button data-gz="1">Gazze sayfasını aç</button></div></div></section>
+<footer class="son"><p><b>Fırat Üniversitesi Araştırma Görevlisi Emir Kutluay’ın katkılarıyla hazırlanmıştır.</b>Makalelerin tam metni burada değildir; bağlantılar derginin sayfasına götürür. Yabancı başlıkların Türkçesi Claude çevirisidir.</p><div class="dgm"><button id="gir">Kütüphaneye gir</button><button id="hak">Bilgilerin kaynağı</button></div></footer>
+</div>
+<div id="mz" tabindex="-1"></div>
+<main>
+<div id="perde" hidden></div>
+<nav id="yan" aria-label="Gözatma">
+<div class="sek" role="tablist"><button role="tab" data-s="k">Konular</button><button role="tab" data-s="a">Yazarlar</button><button role="tab" data-s="j">Dergiler</button></div>
+<div id="arac"><select id="duzen" aria-label="Ağaç düzeni"><option value="0">Dil, mezhep, konu türü</option><option value="1">Mezhep, konu türü, dil</option></select><input id="suz" type="search" aria-label="Listede ara" autocomplete="off" hidden></div>
+<div id="agac"></div></nav>
+<section id="orta" aria-label="Makaleler">
+<div id="bar"><div id="say" aria-hidden="true"></div><span id="sayr" class="gz" role="status"></span>
+<div class="yil"><input id="y1" type="number" inputmode="numeric" placeholder="Yıldan" aria-label="Başlangıç yılı"><input id="y2" type="number" inputmode="numeric" placeholder="Yıla" aria-label="Bitiş yılı"></div>
+<select id="sir" aria-label="Sıralama"><option value="ilgi">Önerilen sıra</option><option value="yeni">En yeni</option><option value="eski">En eski</option><option value="ad">Başlığa göre</option><option value="yazar">Yazara göre</option></select>
+<div id="cip"></div></div>
+<div id="liste"></div></section>
+<aside id="kart" aria-label="Makale kartı"></aside>
+</main>
+<div id="yuk" role="status"><span id="prt2">Makaleler yükleniyor</span></div>
+<div id="bild" role="status" hidden></div>
+<dialog id="gor" aria-label="Görsel"></dialog>
+<dialog id="dlg"><h2>Bilgiler nereden geliyor?</h2>
+<p><b>Fırat Üniversitesi Araştırma Görevlisi Emir Kutluay’ın katkılarıyla hazırlanmıştır.</b></p>
+<p>Mezhepler Tarihi alanındaki makalelerin künyelerini bir araya getirir. Makalelerin tam metni burada değildir; DOI veya bağlantı sizi derginin sayfasına götürür.</p>
+<ul><li>14.247 makale, 15 dil. Alandaki bütün makaleler değil, açık kaynaklarda bulunabilenlerdir.</li>
+<li>Yabancı makalelerin Türkçe başlıklarını Claude çevirdi; yayıncının resmî çevirisi değildir.</li>
+<li>Mezhep ve konu sınıfları başlığa ve varsa özete göre önerilmiştir. Bütün kayıtlar bir kez daha gözden geçirildi, 32 kaydın sınıfı düzeltildi. Emin olunmayan 234 kayıtta bunu belirten bir not vardır.</li>
+<li>Künyeler DergiPark, OpenAlex ve Crossref'ten geldi. İSAM otomatik erişime kapalı olduğu için oradan kayıt alınmadı. Noormags, Magiran, JSTOR ve benzerleri taranmadı.</li>
+<li>Şahsiyet sayfaları, adın makale başlığında geçmesine göre hazırlanır; adı yalnız metinde geçenler görünmez.</li>
+<li>Hazır kaynakçalarda cilt, sayı ve sayfa yoktur. Bunları derginin sayfasından ekleyin, yazar adının soyadı sırasını da kontrol edin.</li>
+<li>Mezhep özetlerini ve şahsiyetlerin hayatlarını Claude kendi cümleleriyle yazdı. Mezhep özetlerinde TDV İslâm Ansiklopedisi maddeleri esas alındı. Sekiz şahsiyetin maddesi okunup değerlendirmesi ayrıca özetlendi; ötekilerde maddeye bağlantı verildi. Ansiklopedi toplu okumaya izin vermez. Akademik işlerde maddenin kendisine bakın.</li>
+<li>Kitap listeleri tanınmış eserlerden seçmedir. Baskı ve çeviri bilgisi için kütüphane kataloğuna bakın.</li>
+<li>Fotoğraflar ve müze eserleri Library of Congress, The Metropolitan Museum of Art ve The Cleveland Museum of Art koleksiyonlarındandır. Siyah beyaz fotoğraflar kırpıldı ve sıcak tona çevrildi.</li>
+<li>Gazze sayfasındaki sayılar yanında yazan kurumun açıklamasıdır. Bağış sayfaları 31 Aralık 2026’da tek tek kontrol edildi.</li>
+<li>Haritadaki sayılar tahmindir, farklı yıllardan ve kaynaklardan gelir. Her sayının kaynağı yanında yazar. Boş görünen bir ülkede kimse yaşamıyor demek değildir; kaynaklarda sayı bulunamadı demektir.</li>
+<li>Kaydettikleriniz yalnız bu tarayıcıda durur; başka cihaza geçmez.</li></ul>
+<div class="eyl"><button id="dkap">Kapat</button></div></dialog>
+<script>{
+const BOY=5224517,$=i=>document.getElementById(i),K=0,D=1,S=2,T=3,O=4,C=5,SR=6,A=7,Y=8,J=9,DO=10,U=11,Q=12;
+let V={M:[],KAY:{}},E={S:[],G:{}},SH=new Map,H=[],SF=new Map;const MZ=["Şia (genel ve İmâmiyye)", "Zeydiyye", "İsmâiliyye", "Gulât ve Nusayrîlik", "Alevîlik–Bektaşîlik", "Bâbîlik, Bahâîlik, Kâdiyânîlik", "Şia ve Ehl-i Sünnet (birlikte)", "Ehl-i Sünnet (genel)", "Hanefî–Mâtürîdî", "Eş‘arî", "Hanbelî", "Selefîlik–Vehhâbîlik", "Mâlikî", "Şâfiî", "Zâhirî", "Fıkıh mezhepleri (birlikte)", "Mu‘tezile", "Hâricîlik–İbâziyye", "Mürcie, Kerrâmiyye ve diğer erken fırkalar", "Tasavvuf", "Yezidîlik", "Çağdaş dinî akımlar", "Birden fazla mezhep (genel)", "Diğer (mezhep odaklı değil)", "Konu dışı"],TR=['Şahıs','İnanç','Tarih','Kitap',"Kur'an ve tefsir",'Hadis','Fıkıh','Siyaset, toplum ve kültür',''];
+const e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const N=s=>s.replace(/[İIı]/g,'i').toLowerCase().normalize('NFD').replace(/[\p{M}\u200c-\u200f\u0640ʿʾʻʼ‘’'`´]/gu,'').replace(/ة/g,'ه').replace(/[ىیي]/g,'ي').replace(/ک/g,'ك').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const sayi=n=>n.toLocaleString('tr-TR'),AR=/[\u0600-\u06ff]/,cls=s=>AR.test(s)?' class="ar"':'';
+let R=[],F=[],G=[],by=new Map,lim=100,srt,acik=new Set,yaz=[],der=[],kayit=new Set;
+let st={q:'',alan:'0',p:[],a:'',j:'',ks:'',y1:'',y2:'',sir:'ilgi',duz:'0',sek:'k',kay:false,m:'',gor:'ev'};
+const oku=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},yazL=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+kayit=new Set(oku('mtk-kayit')||[]);
+const bildir=t=>{$('bild').textContent=t;$('bild').hidden=false;clearTimeout(srt);srt=setTimeout(()=>$('bild').hidden=true,2200)};
+const yol=r=>st.duz==='0'?[r[D],r[S],r[T]]:[r[S],r[T],r[D]];
+const bas=r=>r[C]||r[O],yazarlar=r=>r[A].split(/\s*;\s*/).filter(Boolean);
+const link=r=>r[DO]?'https://doi.org/'+encodeURI(r[DO]):r[U];
+const baglanti=r=>`<a class="lnk" dir="ltr" href="${e(link(r))}" target="_blank" rel="noopener">${e(link(r))}</a>`;
+let tk=[],eski=0,sayac;
+const az=matchMedia('(prefers-reduced-motion:reduce)');
+const evde=()=>!(st.q||st.p.length||st.a||st.j||st.y1||st.y2||st.kay);
+function saydir(n){const on=st.kay?'Kaydedilen ':'',yz=x=>$('say').textContent=on+sayi(x)+' makale',b=eski,t0=performance.now();eski=n;$('sayr').textContent=on+sayi(n)+' makale';cancelAnimationFrame(sayac);if(az.matches||b===n)return yz(n);
+ const f=t=>{const u=Math.min(1,Math.max(0,(t-t0)/450));yz(Math.round(b+(n-b)*(1-(1-u)**3)));if(u<1)sayac=requestAnimationFrame(f)};sayac=requestAnimationFrame(f)}
+const DERI=['#6e1423','#1d4273','#1f4f3f','#5a3620','#47264f'];
+function raf(){const n=new Map;for(const r of R)n.set(r[S],(n.get(r[S])||0)+1);
+ return MZ.filter(m=>n.get(m)).map((m,i)=>{const c=n.get(m),w=Math.round(Math.max(m.length>24?74:56,46+c**.5*.95));return `<button class="cilt" data-cilt="${e(m)}" style="--w:${w}px;--h:${246+(i*37%5)*9}px;--r:${renk(m)};--i:${i}"><div class="sirt"><span>${e(m)}</span><small>${sayi(c)}</small></div></button>`}).join('')}
+const canlan=()=>[...$('liste').querySelectorAll('.m')].slice(0,14).forEach((x,i)=>{x.style.setProperty('--i',i);x.classList.add('gel')});
+
+const isa=s=>!tk.length?e(s):s.split(/(\s+)/).map(w=>{const n=N(w);return n&&tk.some(t=>(' '+n).includes(t))?`<mark>${e(w)}</mark>`:e(w)}).join('');
+function hesap(){
+ tk=N(st.q).split(' ').filter(Boolean).map(t=>AR.test(t)?t:' '+t);const f=+st.alan,a1=+st.y1||0,a2=+st.y2||9999;
+ G=R.filter(r=>{if(st.kay&&!kayit.has(r[K]))return 0;if(r[Y]<a1||r[Y]>a2)return 0;if(st.a&&!r.ya.includes(st.a))return 0;if(st.j&&r[J]!==st.j)return 0;if(st.ks&&!r.ks.includes(st.ks))return 0;
+  const h=f?r.n[f-1]:r.n[3];return tk.every(t=>h.includes(t))});
+ F=st.p.length?G.filter(r=>{const y=yol(r);return st.p.every((v,i)=>y[i]===v)}):G.slice();
+ const ad=(a,b)=>bas(a).localeCompare(bas(b),'tr');
+ if(st.sir==='yeni')F.sort((a,b)=>b[Y]-a[Y]);else if(st.sir==='eski')F.sort((a,b)=>a[Y]-b[Y]);else if(st.sir==='ad')F.sort(ad);else if(st.sir==='yazar')F.sort((a,b)=>a[A].localeCompare(b[A],'tr'));
+ else if(tk.length){const p=r=>tk.every(t=>r.n[0].includes(t))?(r.n[0].includes(N(st.q))?0:1):2;for(const r of F)r.p=p(r);F.sort((a,b)=>a.p-b.p||a.i-b.i)}
+ lim=100}
+const ok='<svg viewBox="0 0 10 12" aria-hidden="true"><path d="M2 1l6 5-6 5z" fill="currentColor"/></svg>';
+function agac(){
+ for(const b of document.querySelectorAll('.sek button'))b.setAttribute('aria-selected',b.dataset.s===st.sek);
+ const k=st.sek==='k';$('duzen').hidden=!k;$('suz').hidden=k;$('suz').placeholder=st.sek==='a'?'Yazar adı yazın':'Dergi adı yazın';
+ if(!k){const ne=st.sek==='a'?yaz:der,se=st.sek==='a'?st.a:st.j,s=N($('suz').value).split(' ').filter(Boolean),l=ne.filter(x=>s.every(t=>x[2].includes(t)));
+  $('agac').innerHTML=l.slice(0,250).map(x=>`<div class="d tek${x[0]===se?' sec':''}"><button data-${st.sek}="${e(x[0])}"><span dir="auto">${e(x[0])}</span><small>${sayi(x[1])}</small></button></div>`).join('')+(l.length>250?`<p class="say" style="padding:8px 12px">En çok makalesi olan 250 kayıt gösteriliyor. Kalan ${sayi(l.length-250)} kayıt için adını yazın.</p>`:l.length?'':'<p class="say" style="padding:8px 12px">Bu adla kayıt yok.</p>');return}
+ const n=new Map;for(const r of G){const y=yol(r);let p='';for(const v of y){p+='\u0001'+v;n.set(p,(n.get(p)||0)+1)}}
+ const sd=(a,b)=>(topD.get(b)||0)-(topD.get(a)||0),sm=(a,b)=>MZ.indexOf(a)-MZ.indexOf(b),stt=(a,b)=>TR.indexOf(a)-TR.indexOf(b),ss=st.duz==='0'?[sd,sm,stt]:[sm,stt,sd];
+ const cc=new Map;for(const p of n.keys()){const i=p.lastIndexOf('\u0001'),u=p.slice(0,i);(cc.get(u)||cc.set(u,[]).get(u)).push(p.slice(i+1))}
+ const sel=st.p.map(v=>'\u0001'+v).join('');
+ const ciz=(u,d)=>(cc.get(u)||[]).sort(ss[d]).map(v=>{const p=u+'\u0001'+v,a=acik.has(p);return `<div class="d s${d}${p===sel?' sec':''}">${d<2?`<button data-ac="${e(p)}" aria-expanded="${a}" aria-label="${e(v||'Türü belirsiz')} dalını aç veya kapat">${ok}</button>`:''}<button data-p="${e(p)}"><span>${e(v||'Türü belirsiz')}</span><small>${sayi(n.get(p))}</small></button></div>${a&&d<2?ciz(p,d+1):''}`}).join('');
+ $('agac').innerHTML=`<div class="d tek s0${sel?'':' sec'}"><button data-p=""><span>Bütün makaleler</span><small>${sayi(G.length)}</small></button></div>`+ciz('',0)}
+const satir=r=>{const b=bas(r),alt=r[C]&&r[O]?r[O]:'';return `<button class="m${r[K]===st.m?' sec':''}" data-m="${r[K]}"><b dir="auto"${cls(b)}>${isa(b)}</b>${alt?`<i dir="auto"${cls(alt)}>${isa(alt)}</i>`:''}<p><em><bdi>${isa(r[A])}</bdi></em>, <bdi>${isa(r[J])}</bdi>, ${r[Y]}. ${e(r[D])}, ${e(r[S])}</p></button>`};
+function liste(){
+ saydir(F.length);$('kay').setAttribute('aria-pressed',st.kay);$('kay').textContent=kayit.size?`Kaydedilenler (${sayi(kayit.size)})`:'Kaydedilenler';
+ const c=[];if(st.p.length)c.push(['p',st.p.map(v=>v||'Türü belirsiz').join(' / ')]);if(st.a)c.push(['a',st.a]);if(st.j)c.push(['j',st.j]);if(st.ks)c.push(['ks',st.ks]);if(st.kay)c.push(['kay','Yalnız kaydedilenler']);
+ $('cip').innerHTML=c.map(x=>`<button data-x="${x[0]}" aria-label="${e(x[1])} süzgecini kaldır">${e(x[1])}</button>`).join('')+(st.kay&&F.length?'<span class="bic">'+bicSec()+'<button class="dug" id="kopl" style="background:var(--cilt);color:#fff">Kaynakçayı kopyala</button></span>':'');
+ $('liste').innerHTML=F.length?afis()+F.slice(0,lim).map(satir).join('')+(F.length>lim?'<button class="dug" id="fazla">Daha fazla göster</button>':''):`<div class="bos">${st.kay&&!kayit.size?'<p><b>Henüz makale kaydetmediniz.</b></p><p>Bir makaleyi açıp “Kaydet”e basın; burada toplanır.</p>':'<p><b>Bu aramayla eşleşen makale yok.</b></p><p>Daha az kelime yazın ya da süzgeçleri kaldırın.</p><button class="dug" id="sil">Hepsini temizle</button>'}</div>`;goz()}
+const io=new IntersectionObserver(x=>{if(x[0].isIntersecting)daha()},{rootMargin:'600px'});
+const goz=()=>{io.disconnect();$('fazla')&&io.observe($('fazla'))};
+function daha(){const b=$('fazla');if(!b)return;const h=F.slice(lim,lim+100).map(satir).join('');lim+=100;b.insertAdjacentHTML('beforebegin',h);if(lim>=F.length)b.remove();goz()}
+function kart(){
+ const r=by.get(st.m),k=$('kart');if(!r){k.classList.remove('ac');return}k.classList.toggle('kyt',kayit.has(r[K]));
+ const b=bas(r),s=kayit.has(r[K]);
+ k.innerHTML=`<div class="ic"><span class="kurdele" aria-hidden="true"></span><button id="geri">Kartı kapat</button><h2 dir="auto"${cls(b)}>${e(b)}</h2>${r[C]&&r[O]?`<p dir="auto" class="oz${AR.test(r[O])?' ar':''}">${e(r[O])}</p>`:''}<p class="not">${r[SR]===1?'Türkçe başlık Claude çevirisidir.':r[SR]===2?'Kaynak yalnız Türkçe başlığı veriyor.':''}${r[Q]?' Bu kaydın sınıfı veya dili kesin değil, kontrol edilmeli.':''}</p>
+<div class="eyl"><a href="${e(link(r))}" target="_blank" rel="noopener">Makaleye git</a><button id="kaydet" aria-pressed="${s}">${s?'Kaydı kaldır':'Kaydet'}</button></div>
+<dl><div><dt>Yazar</dt><dd>${yazarlar(r).map(a=>`<button class="lnk" data-a="${e(a)}">${e(a)}</button>`).join('<br>')}</dd></div><div><dt>Dergi</dt><dd><button class="lnk" data-j="${e(r[J])}">${e(r[J])}</button></dd></div>${r.ks.length?`<div><dt>Şahsiyet</dt><dd>${r.ks.map(k=>`<button class="lnk" data-ks="${e(k)}">${e(k)}</button>`).join('<br>')}</dd></div>`:''}<div><dt>Yıl</dt><dd>${r[Y]}</dd></div><div><dt>Dil</dt><dd>${e(r[D])}</dd></div><div><dt>Mezhep</dt><dd><button class="lnk" data-git="1">${e(r[S])}</button></dd></div>${r[T]?`<div><dt>Konu türü</dt><dd><button class="lnk" data-git="2">${e(r[T])}</button></dd></div>`:''}<div><dt>${r[DO]?'DOI':'Bağlantı'}</dt><dd>${baglanti(r)}</dd></div></dl>
+<div class="bic">${bicSec()}<button id="kop" class="dug">Kaynakçayı kopyala</button></div><p class="kunye" dir="auto">${kunyeH(r)}</p>${(y=>y.length?`<h3>Yakın makaleler</h3>${y.map(x=>`<button class="yk" data-m="${x[K]}">${e(bas(x))}<small>${e(x[A])}, ${x[Y]}. ${e(x[D])}</small></button>`).join('')}`:'')(yakin(r))}</div>`;k.scrollTop=0;if(!az.matches)k.firstChild.animate([{opacity:0,transform:'translateX(26px)'},{opacity:1,transform:'none'}],{duration:420,easing:'cubic-bezier(.2,.8,.2,1)'})}
+function hepsi(sakin){hesap();agac();liste();$('liste').scrollTop=0;if(sakin!==1)canlan()}
+const kap=()=>{$('yan').classList.remove('ac');$('perde').hidden=true};
+function sec(m,h){const o=document.querySelector('.m.sec');o&&o.classList.remove('sec');st.m=m;const n=m&&document.querySelector(`.m[data-m="${m}"]`);n&&n.classList.add('sec');kart();if(m)$('kart').classList.add('ac');if(h)try{location.hash=m?'m-'+m:'kutuphane'}catch{}}
+const kopya=async t=>{try{await navigator.clipboard.writeText(t);bildir('Kopyalandı')}catch{bildir('Tarayıcı kopyalamaya izin vermedi')}};
+const kok=()=>{for(const i of['q','alan','y1','y2','sir'])$(i).value=st[i];$('duzen').value=st.duz};
+function temiz(){Object.assign(st,{q:'',alan:'0',p:[],a:'',j:'',ks:'',y1:'',y2:'',kay:false});kok()}
+document.addEventListener('click',v=>{const b=v.target.closest('button');if(v.target.id==='perde')return kap();if(!b)return;const d=b.dataset;
+ if(d.ac!==undefined){acik.has(d.ac)?acik.delete(d.ac):acik.add(d.ac);agac();let di=0;for(const x of $('agac').children)if(x.lastElementChild.dataset.p.startsWith(d.ac+'\u0001')){x.style.setProperty('--i',Math.min(di++,20));x.classList.add('dal')}[...$('agac').querySelectorAll('[data-ac]')].find(x=>x.dataset.ac===d.ac)?.focus()}
+ else if(d.p!==undefined){st.p=d.p.split('\u0001').slice(1);if(d.p&&st.p.length<3)acik.add(d.p);const t=$('agac').scrollTop;hepsi();$('agac').scrollTop=t;if(!d.p||st.p.length===3)kap()}
+ else if(d.a!==undefined){st.a=d.a;st.p=[];if(b.closest('#kart')){st.q='';st.j='';st.ks='';st.kay=false;kok();sec('',1)}kap();hepsi()}
+ else if(d.j!==undefined){st.j=d.j;st.p=[];if(b.closest('#kart')){st.q='';st.a='';st.ks='';st.kay=false;kok();sec('',1)}kap();hepsi()}
+ else if(d.git){const r=by.get(st.m);temiz();st.duz='1';st.sek='k';st.p=[r[S],r[T]].slice(0,+d.git);kok();acik.add('\u0001'+r[S]);sec('',1);hepsi()}
+ else if(d.cilt!==undefined){goster('kt',()=>{temiz();st.duz='1';st.sek='k';st.p=[d.cilt];kok();acik.add('\u0001'+d.cilt);sec('',1);hepsi();$('agac').querySelector('.d.sec')?.scrollIntoView({block:'center'})},b.firstElementChild)}
+ else if(d.sf)sayfaAc(d.sf);else if(d.sh)ozAc('ks-'+d.sh);else if(d.gz)ozAc('gazze');else if(d.kp){hKip(d.kp)}else if(d.kk!==undefined){gkn=d.kk;gkCiz()}else if(d.sq!==undefined){gorGoster(E.G.gorsel,+d.sq)}else if(d.atla)document.getElementById(d.atla).scrollIntoView({behavior:az.matches?'auto':'smooth'});else if(d.gr!==undefined)gorAc(+d.gr);else if(d.sinif)git2('mz',d.sinif);else if(d.mak)makAc(d.mak);else if(d.on!==undefined)ON[d.on][0]==='sf'?sayfaAc(ON[d.on][4]):git2(ON[d.on][0],ON[d.on][1]);else if(d.ks!==undefined)git2('ks',d.ks);else if(d.hz)git2('mz',MZ[+d.hz.split(',')[0]],TR[+d.hz.split(',')[1]]);else if(d.m)sec(d.m,1);else if(d.s){st.sek=d.s;$('suz').value='';agac();$('agac').scrollTop=0}
+ else if(d.x){if(d.x==='p')st.p=[];else if(d.x==='kay')st.kay=false;else st[d.x]='';hepsi()}
+ else switch(b.id){case'fazla':daha();break;case'mzg':{const f=()=>$('sfb').scrollIntoView({behavior:az.matches?'auto':'smooth'});if(st.gor==='ev')f();else goster('ev',()=>{if(cizildi<PT.length){boy=0;cizildi=0;ac0()}setTimeout(f,60)});break}case'evd':goster('ev',()=>{if(cizildi<PT.length){boy=0;cizildi=0;ac0()}});break;case'gir':case'ktg':goster('kt',()=>{temiz();sec('',1);hepsi()});break;case'rast':oto=false;clearTimeout(gz);rast();break;case'syen':soru(1);break;case'sgr':soru(-1);break;case'gzg':ozAc('gazze');break;case'shg':{const f=()=>{hKip('s');$('hrb').scrollIntoView({behavior:az.matches?'auto':'smooth'})};if(st.gor==='ev')f();else goster('ev',()=>{if(cizildi<PT.length){boy=0;cizildi=0;ac0()}setTimeout(f,60)});break}case'sac':makAc(SL[sn]);break;case'etiket':if(yanan>=0)makAc(PT[yanan].r[K]);break;case'sil':temiz();hepsi();break;case'mac':$('yan').classList.add('ac');$('perde').hidden=false;break;
+ case'kay':if(st.gor==='ev')goster('kt',()=>{temiz();st.kay=true;sec('',1);hepsi()});else{st.kay=!st.kay;st.p=[];hepsi()}break;case'hak':$('dlg').showModal();break;case'dkap':$('dlg').close();break;case'geri':{const m=st.m;sec('',1);document.querySelector(`.m[data-m="${m}"]`)?.focus();break}
+ case'kaydet':{const m=st.m;kayit.has(m)?kayit.delete(m):kayit.add(m);yazL('mtk-kayit',[...kayit]);$('kart').classList.toggle('kyt',kayit.has(m));bildir(kayit.has(m)?'Kaydedildi':'Kayıt kaldırıldı');b.textContent=kayit.has(m)?'Kaydı kaldır':'Kaydet';if(st.kay){hesap();agac()}liste();break}
+ case'kop':kopya(kunye(by.get(st.m)));break;case'kopl':kopya(F.map(kunye).sort((a,b)=>a.localeCompare(b,'tr')).join(bcm==='bib'?'\n\n':'\n'))}});
+let gec;$('q').addEventListener('input',()=>{clearTimeout(gec);gec=setTimeout(()=>{st.q=$('q').value;hepsi(1)},140)});
+for(const i of['alan','y1','y2','sir'])$(i).addEventListener('input',()=>{st[i]=$(i).value;if(i[0]==='y'&&st[i]&&st[i].length<4)return;hepsi()});
+$('duzen').addEventListener('change',()=>{st.duz=$('duzen').value;st.p=[];acik.clear();hepsi()});$('suz').addEventListener('input',agac);
+document.addEventListener('keydown',v=>{if(v.key==='Escape'&&!$('dlg').open){if($('yan').classList.contains('ac'))kap();else if($('kart').classList.contains('ac'))sec('',1)}
+ if(v.key==='/'&&!/INPUT|SELECT/.test(document.activeElement.tagName)){v.preventDefault();$('q').focus()}
+ if(/^Arrow(Up|Down)$/.test(v.key)&&document.activeElement.classList.contains('m')){v.preventDefault();const x=document.activeElement[v.key==='ArrowUp'?'previousElementSibling':'nextElementSibling'];x&&x.focus()}});
+addEventListener('hashchange',()=>{if(!R.length)return;const h=location.hash.slice(1);if(oz(h)){if(st.gor!=='mz'||st.hs!==h)ozAc(h);return}const m=h.startsWith('m-')&&by.has(h.slice(2))?h.slice(2):'';if(m||h==='kutuphane'){if(st.gor!=='kt')goster('kt',()=>{hepsi();sec(m)});else if(m!==st.m)sec(m)}else if(st.gor!=='ev')goster('ev')});
+/* ---- giriş ekranı ---- */
+const SORU='65616f8 1c192d5 37b3ccc acd9f32 7cd68c7 a39548d 7adc372 b4bc7f0 1e19e5a 0ec52d7 2526244 b6889a1 66bf88b a064d22 49b94ae ee2e81b 94d87af 091bc0c 065f46f 8c81479 baf60a0 9c7b540 0a69fd8 a57bd10 684668b fc3cd31 cfdd1cf'.split(' ');
+const renk=m=>{const i=MZ.indexOf(m);return DERI[(i*3+(i/5|0))%5]};
+function goster(v,f,el){
+ const is=()=>{st.gor=v;document.body.className=v;f&&f();if(v==='mz')try{location.hash=st.hs}catch{}else if(v==='kt'&&!/^#(m-|kutuphane)/.test(location.hash)||v==='ev'&&location.hash.length>1&&location.hash!=='#giris')try{location.hash=v==='ev'?'giris':st.m?'m-'+st.m:'kutuphane'}catch{}};
+ if(!document.startViewTransition||az.matches)return is();
+ if(el)el.style.viewTransitionName='cilt';let a;
+ const t=document.startViewTransition(()=>{if(el)el.style.viewTransitionName='';is();a=el&&$('afis');if(a)a.style.viewTransitionName='cilt'});
+ t.ready.catch(()=>{});t.finished.catch(()=>{}).then(()=>{if(a)a.style.viewTransitionName=''})}
+const makAc=m=>goster('kt',()=>{temiz();const r=by.get(m);st.duz='1';st.sek='k';st.p=[r[S]];acik.add('\u0001'+r[S]);kok();hepsi();sec(m,1)});
+/* şemse: 64 yaprak, her mezhebe makale sayısına göre pay; yarıçap yıl sırası */
+const YP=48,R0=.17;let PT=[],YA=[],MY=new Map,boy=0,RR=0,cizildi=0,yanan=-1,oto=true,kurulu=false;
+function dagit(){
+ const say=new Map;for(const r of R)say.set(r[S],(say.get(r[S])||0)+1);
+ const ms=MZ.filter(m=>say.get(m)),pay=ms.map(()=>1);
+ for(let k=ms.length;k<YP;k++){let e=0;ms.forEach((m,i)=>{if(say.get(m)/pay[i]>say.get(ms[e])/pay[e])e=i});pay[e]++}
+ let b=0;ms.forEach((m,i)=>{MY.set(m,{b,n:pay[i],c:0,p:[]});b+=pay[i]});YA=Array.from({length:YP},()=>[]);
+ PT=[...R].sort((x,y)=>x[Y]-y[Y]||x.i*7919%14251-y.i*7919%14251).map((r,i,l)=>{const t=(i+.5)/l.length,f=Math.sqrt(R0*R0+(1-R0*R0)*t),q=MY.get(r[S]),y=q.b+q.c%q.n,u=((q.c/q.n|0)*.618034+.5)%1-.5;q.c++;
+  const w=f>.62?Math.sqrt(Math.max(0,1-((f-.62)/.38)**2)):1,o={r,f,a:(y+.5+u*.8*w)*2*Math.PI/YP-Math.PI/2,s:.7+((i*7919)%100)/160,g:(i*104729)%37===0};q.p.push(i);YA[y].push(i);return o});
+ kurulu=true}
+const yer=p=>[boy/2+Math.cos(p.a)*p.f*RR,boy/2+Math.sin(p.a)*p.f*RR];
+function nokta(c,p,k=1){const[x,y]=yer(p),s=Math.max(.62,RR/300)*p.s*(p.g?1.7:1)*k;c.beginPath();c.arc(x,y,s,0,7);c.fill()}
+function olc(){const b=$('sahne').clientWidth;if(!b||b===boy)return false;boy=b;RR=b/2-4;const d=Math.min(2,devicePixelRatio||1);for(const i of['sem','isk']){$(i).width=$(i).height=b*d;$(i).getContext('2d').scale(d,d)}return true}
+function ciz(a,b){const c=$('sem').getContext('2d');for(let i=a;i<b;i++){const p=PT[i];c.fillStyle=p.g?'#fff3d6':`rgba(236,200,120,${.42+p.s*.42})`;nokta(c,p)}cizildi=b}
+function ac0(){
+ olc();const n=PT.length,c=$('isk').getContext('2d');$('halka').style.opacity=.25;
+ if(az.matches){ciz(0,n);$('yil').textContent='14.247';return}
+ const t0=performance.now(),D0=3600;(function f(t){if(st.gor!=='ev'||!boy){return}
+  const u=Math.min(1,Math.max(0,(t-t0)/D0)),e=u<.5?2*u*u:1-(1-u)**2*2,h=Math.max(cizildi,Math.round(e*n));ciz(cizildi,h);
+  c.clearRect(0,0,boy,boy);c.fillStyle='#fffaf0';if(u<1)for(let i=Math.max(0,h-240);i<h;i++){c.globalAlpha=1-(h-i)/240;nokta(c,PT[i],2.3)}c.globalAlpha=1;
+  $('yil').textContent=sayi(h);if(u<1)requestAnimationFrame(f);else setTimeout(gez,500)})(t0)}
+let ANA;function yak(i,hiz){
+ if(i===yanan||cizildi<PT.length)return;const eskiM=yanan>=0&&PT[yanan].r[S];yanan=i;const c=$('isk').getContext('2d'),p=PT[i],r=p.r,q=MY.get(r[S]),[x,y]=yer(p);
+ $('sem').style.opacity=.45;c.clearRect(0,0,boy,boy);c.fillStyle='#f3d48c';for(const j of q.p)nokta(c,PT[j],1.12);
+ const g=c.createRadialGradient(x,y,0,x,y,26);g.addColorStop(0,'#fff');g.addColorStop(.18,'#fff3d6cc');g.addColorStop(1,'#ecc87800');c.fillStyle=g;c.beginPath();c.arc(x,y,26,0,7);c.fill();
+ if(eskiM!==r[S]&&!az.matches)$('isk').animate([{opacity:.15},{opacity:1}],{duration:hiz?220:800});
+ const e0=$('etiket');e0.innerHTML=`<b>${e(bas(r))}</b><i>${e(r[A])}, ${r[Y]}<br>${e(r[S])}, ${e(r[D])}</i>`;e0.classList.toggle('hiz',!!hiz);
+ const w=e0.offsetWidth,h=e0.offsetHeight;e0.style.left=Math.max(0,Math.min(boy-w,x-w/2))+'px';e0.style.top=(y>boy/2?y-h-26:y+26)+'px';e0.classList.add('ac')}
+const rast=()=>{for(let k=0;k<60;k++){const i=Math.random()*PT.length|0,r=PT[i].r,l=bas(r).length;if(l>28&&l<92&&!r[Q])return yak(i)}};
+let gz;function gez(){clearTimeout(gz);if(!oto)return;if(st.gor==='ev'&&!document.hidden&&$('ev').scrollTop<innerHeight*.6)rast();gz=setTimeout(gez,5200)}
+let bk;$('sahne').addEventListener('pointermove',v=>{if(v.pointerType==='touch'||v.target.closest('#etiket')||bk)return;const X=v.clientX,Yy=v.clientY;bk=requestAnimationFrame(()=>{bk=0;bul(X,Yy)})});
+$('sahne').addEventListener('click',v=>{if(v.target.closest('#etiket'))return;const o=yanan;if(bul(v.clientX,v.clientY)&&v.pointerType!=='touch')makAc(PT[yanan].r[K])});
+function bul(X,Yy){if(!kurulu||cizildi<PT.length)return false;const b=$('sahne').getBoundingClientRect(),x=X-b.left,y=Yy-b.top,dx=x-boy/2,dy=y-boy/2,f=Math.hypot(dx,dy)/RR;if(f>1.02||f<R0*.8)return false;
+ oto=false;clearTimeout(gz);const k=Math.floor(((Math.atan2(dy,dx)+Math.PI/2)/(2*Math.PI)+1)%1*YP)%YP;let en=1e9,z=-1;for(const i of YA[k]){const[a,c]=yer(PT[i]),d=(a-x)**2+(c-y)**2;if(d<en){en=d;z=i}}if(z<0)return false;yak(z,1);return true}
+new ResizeObserver(()=>{if(kurulu&&cizildi>=PT.length&&olc()){ciz(0,PT.length);const y=yanan;yanan=-1;if(y>=0)yak(y,1)}}).observe($('sahne'));
+/* sorular */
+let KISI=[];const KEK=[['Hz. Fâtıma','(hz|hazreti) fatima|fatima (ez )?zehra'],['Hz. Ali','(hz|imam|hazreti) ali(nin|ye|yi|de)? (?!er |b |bin |ibn |riza|en |naki)'],['Hz. Hüseyin','(hz|imam|hazreti) huseyin'],['Hamîdüddin Kirmânî','hamid(u|ud)?dd?in (el )?kirmani'],['Ali Şeriatî','ali seriati'],['Allâme Tabâtabâî','allame tabatabai|tabatabai(nin|ye|de) ']];
+const HARIC=/hibetudd?in|ruknu ?l ?islam/;
+function kisiBul(){KISI=[...E.S.map(p=>[p.ad,p.ara]),...KEK].map(([a,b])=>[a,new RegExp(' (?:'+b+')')]);for(const r of R){const s=' '+N(bas(r))+' ';r.ks=HARIC.test(s)?[]:KISI.filter(k=>k[1].test(s)).map(k=>k[0])}}
+const kisiSay=()=>{const m=new Map;for(const r of R)for(const k of r.ks)m.set(k,(m.get(k)||0)+1);return m};
+/* arama önerileri */
+let ON=[];function oner(){const s=N($('q0').value),b=$('oner');ON=[];if(s.length>1&&R.length){const uy=x=>(' '+x).includes(' '+s),mz=new Map;for(const r of R)mz.set(r[S],(mz.get(r[S])||0)+1);
+  for(const m of V.M)if(uy(N(m.ad)))ON.push(['sf',m.ad,'Tanıtım sayfası',0,m.slug]);const kc=kisiSay();for(const[m,n]of mz)if(uy(N(m)))ON.push(['mz',m,'Mezhep',n]);for(const[k,n]of kc)if(uy(N(k)))ON.push(['ks',k,'Şahsiyet',n]);
+  ON=ON.slice(0,5);for(const[l,t,ad]of[[yaz,'a','Yazar'],[der,'j','Dergi']])ON.push(...l.filter(x=>uy(x[2])).slice(0,2).map(x=>[t,x[0],ad,x[1]]))}
+ b.hidden=!ON.length;b.innerHTML=ON.map((x,i)=>`<button type="button" data-on="${i}"><span dir="auto">${e(x[1])}</span><small>${x[2]}${x[3]?', '+sayi(x[3])+' makale':''}</small></button>`).join('')}
+$('q0').addEventListener('input',oner);
+$('f0').addEventListener('keydown',v=>{if(v.key==='Escape'){$('oner').hidden=true;$('q0').focus()}if(!/^Arrow(Up|Down)$/.test(v.key))return;const l=[$('q0'),...$('oner').children],i=l.indexOf(document.activeElement)+(v.key==='ArrowDown'?1:-1);if(l[i]){v.preventDefault();l[i].focus()}});
+document.addEventListener('click',v=>{if(!v.target.closest('#f0'))$('oner').hidden=true});
+const git2=(t,d,d2)=>goster('kt',()=>{$('oner').hidden=true;temiz();if(t==='mz'){st.duz='1';st.sek='k';st.p=d2===undefined?[d]:[d,d2];acik.add('\u0001'+d)}else st[t]=d;kok();sec('',1);hepsi()});
+/* kaynakça */
+const ters=a=>{if(AR.test(a)||a.includes(','))return a;const p=a.split(/\s+/);if(p.length<2)return a;const b=w=>w.length>1&&!/\./.test(w)&&w===w.toLocaleUpperCase('tr')&&w!==w.toLocaleLowerCase('tr'),bb=p.map(b);
+ if(bb[0]&&!bb.every(x=>x)){const n=bb.indexOf(false);return p.slice(0,n).map(w=>w[0]+w.slice(1).toLocaleLowerCase('tr')).join(' ')+', '+p.slice(n).join(' ')}
+ const s=p.pop();return (b(s)?s[0]+s.slice(1).toLocaleLowerCase('tr'):s)+', '+p.join(' ')};
+const BICIM={isnad:r=>{const y=r.ya,ad=r[O]||r[C];return `${y.length>3?ters(y[0])+' vd.':y.map((a,i)=>i?a:ters(a)).join(' - ')}. “${ad}”. *${r[J]}* (${r[Y]}). `},
+ apa:r=>{const k=a=>{const[s,n]=ters(a).split(', ');return n?s+', '+n.split(/[\s-]+/).filter(Boolean).map(x=>x[0].toLocaleUpperCase('tr')+'.').join(' '):s},y=r.ya.map(k);return `${y.length>1?y.slice(0,-1).join(', ')+', & '+y.at(-1):y[0]||''} (${r[Y]}). ${r[O]||r[C]}. *${r[J]}*. `},
+ bib:r=>`@article{${(N(ters(r.ya[0]||'')).split(' ')[0].replace(/[^a-z]/g,'')||'makale')+r[Y]+r[K].slice(0,3)},\n  author = {${r.ya.map(ters).join(' and ')}},\n  title = {${r[O]||r[C]}},\n  journal = {${r[J]}},\n  year = {${r[Y]}},\n  ${r[DO]?'doi = {'+r[DO]+'}':'url = {'+link(r)+'}'}\n}`};
+let bcm=oku('mtk-bicim');if(!BICIM[bcm])bcm='isnad';
+const kunye=r=>BICIM[bcm](r).replace(/\*([^*]*)\*(?=[ .])/,'$1')+(bcm==='bib'?'':link(r));
+const kunyeH=r=>bcm==='bib'?e(BICIM.bib(r)):e(BICIM[bcm](r)).replace(/\*([^*]*)\*(?=[ .])/,'<em>$1</em>')+baglanti(r);
+const bicSec=()=>`<select class="bcs" aria-label="Kaynakça biçimi">${[['isnad','İSNAD'],['apa','APA'],['bib','BibTeX']].map(([a,b])=>`<option value="${a}"${a===bcm?' selected':''}>${b}</option>`).join('')}</select>`;
+document.addEventListener('change',v=>{if(!v.target.classList.contains('bcs'))return;bcm=v.target.value;yazL('mtk-bicim',bcm);for(const x of document.querySelectorAll('.bcs'))x.value=bcm;const r=by.get(st.m),k=document.querySelector('.kunye');if(r&&k)k.innerHTML=kunyeH(r)});
+let SL=[],SA=[],sn=0;
+function soruKur(){const s=new Set(SORU),g=new Set(SORU.map(k=>by.get(k)).filter(Boolean).map(r=>N(bas(r)))),l=[];
+ for(const r of R){const b=bas(r);if(s.has(r[K])||r[Q]||!/\?["”’']?\s*$/.test(b)||b.length<24||b.length>104||AR.test(b)||(b.match(/\?/g)||[]).length>1||b.includes('(')||r[S].startsWith('Diğer')||r[S]==='Konu dışı')continue;const n=N(b);if(g.has(n))continue;g.add(n);l.push(r[K])}
+ SA=[...SORU.filter(k=>by.has(k)),...l];const m=new Map;for(const k of SA){const x=by.get(k)[S];m.set(x,(m.get(x)||0)+1)}
+ $('sms').innerHTML=`<option value="">Bütün mezhepler (${SA.length} soru)</option>`+MZ.filter(x=>m.get(x)>1).map(x=>`<option value="${e(x)}">${e(x)} (${m.get(x)})</option>`).join('');SL=SA;sn=Math.random()*SORU.length|0}
+function soru(y=0){if(!SL.length)return;sn=(sn+y+SL.length)%SL.length;const r=by.get(SL[sn]),b=bas(r);$('sm').className=b.length>62?'uz':'';$('sm').innerHTML=b.split(' ').map((w,i)=>`<span style="--i:${i}">${e(w)}</span>`).join(' ');
+ $('sk').innerHTML=`${e(r[A])}, ${e(r[J])}, ${r[Y]}. ${e(r[D])}${r[SR]===1?', başlık çeviridir':''}. Mezhep: ${e(r[S])}${r[T]?', konu: '+e(r[T]):''}.`;
+ let l=yakin(r).filter(x=>x[S]===r[S]),yk=l.length;if(!yk)l=R.filter(x=>x!==r&&x[S]===r[S]&&x[T]===r[T]&&x[D]==='Türkçe'&&!x[Q]).filter((x,i,a)=>i%Math.max(1,a.length>>2)===0).slice(0,3);$('syk').innerHTML=l.length?`<h3>${yk?'Aynı konuda okuyabilecekleriniz':'Aynı mezhep üzerine'}</h3>${l.map(x=>`<button data-mak="${x[K]}"><b>${e(bas(x))}</b><small>${e(x[A])}, ${x[Y]}. ${e(x[D])}</small></button>`).join('')}`:'<h3>Bu soruya yakın başka makale bulunamadı</h3>';
+ $('ssy').textContent=`${sn+1} / ${SL.length}`}
+$('sms').addEventListener('change',()=>{const v=$('sms').value;SL=v?SA.filter(k=>by.get(k)[S]===v):SA;sn=0;soru()});
+$('soru').addEventListener('keydown',v=>{if(v.target.tagName==='SELECT')return;if(v.key==='ArrowRight'){soru(1);v.preventDefault()}if(v.key==='ArrowLeft'){soru(-1);v.preventDefault()}});
+function evKur(){
+ const hc=new Map;for(const r of R)if(r[T])hc.set(r[S]+'|'+r[T],(hc.get(r[S]+'|'+r[T])||0)+1);const ml=MZ.map((m,i)=>[m,i]).filter(x=>R.some(r=>r[S]===x[0])),tl=TR.slice(0,-1),mx=Math.log(Math.max(...hc.values())+1);
+ $('hrt').innerHTML=`<table><thead><tr><th scope="col"><span class="gz">Mezhep</span></th>${tl.map(x=>`<th scope="col">${e(x)}</th>`).join('')}</tr></thead><tbody>${ml.map(([m,i])=>`<tr><th scope="row">${e(m)}</th>${tl.map((x,j)=>{const n=hc.get(m+'|'+x)||0,o=Math.round(8+Math.log(n+1)/mx*92);return n?`<td><button data-hz="${i},${j}" aria-label="${e(m)}, ${e(x)}: ${n} makale" style="--z:color-mix(in oklab,#6e1423 ${o}%,#fff);--y:${o>60?'#fff':'#1f1012'}">${sayi(n)}</button></td>`:'<td><span>0</span></td>'}).join('')}</tr>`).join('')}</tbody></table>`;
+ $('ciltler').innerHTML=raf();
+ soruKur();soyKur();soru();const g=new IntersectionObserver(x=>{for(const v of x)if(v.isIntersecting){v.target.classList.remove('bek');v.target.classList.add('gor');g.unobserve(v.target);}},{root:$('ev'),threshold:.18});
+ for(const i of['soru','rafb']){$(i).classList.add('bek');g.observe($(i))}}
+$('ev').addEventListener('scroll',()=>document.querySelector('header').classList.toggle('kay',$('ev').scrollTop>90),{passive:true});
+$('f0').addEventListener('submit',v=>{v.preventDefault();if(!R.length)return;const q=$('q0').value;goster('kt',()=>{temiz();st.q=q;kok();sec('',1);hepsi()})});
+/* mezhep afişi */
+function afis(){
+ const mz=st.p[st.duz==='1'?0:1],m=mz||st.ks||st.a||st.j;if(!m)return'';const ark=mz?renk(mz):st.ks?'#1f4f3f':st.a?'#47264f':'#5a3620';const f=F;if(!f.length)return'';const d=new Set;for(const r of f)d.add(r[D]);
+ const kc=new Map;for(const r of f)for(const k of r.ks)if(k!==st.ks)kc.set(k,(kc.get(k)||0)+1);const kl=[...kc].sort((x,y)=>y[1]-x[1]).slice(0,4);
+ return `<section id="afis" style="--r:${ark}"><div><h2 dir="auto">${e(m)}</h2><p>${d.size} dilde ${sayi(f.length)} makale.${kl.length?`<br>${st.ks?'Birlikte anılanlar':'Ele alınan şahsiyetler'}: ${kl.map(x=>`<button class="lnk" data-ks="${e(x[0])}">${e(x[0])}</button> (${x[1]})`).join(', ')}`:''}</p>${mz&&V.M.some(x=>x.sinif===mz)?`<div class="tny">${V.M.filter(x=>x.sinif===mz).map(x=>`<button data-sf="${x.slug}">${e(x.ad)}: tanıtım sayfası</button>`).join('')}</div>`:''}</div></section>`}
+/* ---- dünya haritası ve mezhep sayfaları ---- */
+const RK=['#6d4727','#94642f','#bf8a3b','#e6b95e','#ffe9b3'],ES=[5e4,5e5,5e6,5e7],ESA=['50 binden az','50–500 bin','500 bin – 5 milyon','5–50 milyon','50 milyondan çok'];
+const sy=n=>n>=1e6?(n/1e6).toLocaleString('tr-TR',{maximumFractionDigits:1})+' milyon':n%1000?sayi(n):sayi(n/1000)+' bin';
+const DZ={y:'yaygın',t:'topluluk var',h:'tarihte vardı'};
+const miktar=n=>typeof n[1]==='string'?DZ[n[1]]:n[1]&&n[2]?(sy(n[1]).split(' ')[1]===sy(n[2]).split(' ')[1]?sy(n[1]).split(' ')[0]:sy(n[1]))+'–'+sy(n[2]):n[1]?sy(n[1]):'en çok '+sy(n[2]);
+const deg=n=>typeof n[1]==='string'?0:n[1]&&n[2]?(n[1]+n[2])/2:n[1]||n[2];
+const kyn=k=>`<a href="${e(V.KAY[k][1])}" target="_blank" rel="noopener">${e(V.KAY[k][0])}</a>`;
+const tr0=(a,b)=>a.localeCompare(b,'tr');
+let hNo=0;
+function harita(el,sec0,kp){
+ const id='tr'+hNo++,ad=new Map(H.map(h=>[h[0],h[1]])),yr=new Map(H.map(h=>[h[0],h]));const PC=[],ST=new Map;let yr0='';if(kp)for(const p of E.S){const k=p.yer;(ST.get(k)||ST.set(k,{ad:k,x:p.x,y:p.y,l:[]}).get(k)).l.push(p)}
+ const SU=c=>E.S.filter(p=>p.u===c&&(!mz||p.mz.includes(mz)));let mz=sec0||'',ul='',vb={x:500,y:260,w:1000};
+ el.innerHTML=`<div class="hust">${sec0?'':`<label>Mezhep<select class="hm"><option value="">Hepsi birlikte</option>${V.M.map(m=>`<option value="${m.slug}">${e(m.ad)}</option>`).join('')}</select></label>`}<label>Ülke<select class="hu"><option value="">Ülke seçin</option></select></label><label>Bölge<select class="hb"><option value="">Bölgeye git</option><option value="500,260,1000">Dünya</option><option value="588,205,190">Orta Doğu</option><option value="530,150,220">Avrupa ve Türkiye</option><option value="545,300,420">Afrika</option><option value="690,215,260">Orta ve Güney Asya</option><option value="800,285,260">Güneydoğu Asya</option><option value="230,270,520">Amerika</option></select></label></div>
+<div class="hduz"><div><div class="hal"><svg role="img" aria-label="Dünya haritası. Ülkeleri yukarıdaki listeden de seçebilirsiniz."><defs><pattern id="${id}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#4a2a20"/><rect width="2" height="5" fill="#e0b157"/></pattern></defs><g></g></svg><div class="hdu"><button data-hy=".6" aria-label="Yakınlaştır">+</button><button data-hy="1.7" aria-label="Uzaklaştır">−</button></div><div class="hip" hidden></div></div><div class="lej"></div></div><div class="hp" tabindex="0" role="region" aria-label="Seçilen ülke" aria-live="polite"></div></div><p class="hnot"></p>`;
+ const q=s=>el.querySelector(s),svg=q('svg'),g=q('g'),hip=q('.hip');
+ g.innerHTML=H.map((h,i)=>`<path d="${h[2]}" data-i="${i}"/>`).join('');const P=[...g.children];const kc=[];
+ H.forEach((h,i)=>{if(!h[0])return;const b=P[i].getBBox?.();h.b=b});
+ const say=()=>{const m=new Map;for(const x of V.M)for(const n of x.nufus){(m.get(n[0])||m.set(n[0],[]).get(n[0])).push([x,n])}return m},TU=say();
+ const oran=()=>(svg.clientHeight||520)/(svg.clientWidth||1000);
+ let ani;function ciz(){const o=oran(),w=vb.w,h=w*o;svg.setAttribute('viewBox',`${vb.x-w/2} ${vb.y-h/2} ${w} ${h}`);svg.classList.toggle('yk2',w<990);const k=w/(svg.clientWidth||1000);for(const c of kc)c.setAttribute('r',Math.max(5*k,c.r0||0));if(PC.length){const kc2=w<330,D=PC.map(c=>{const q=(5.2+Math.sqrt(c.n)*2.3)*k*.8;return[c.s.x-q,c.s.y-q,c.s.x+q,c.s.y+q,c]});for(const c of [...PC].sort((a,b)=>(b.s.ad===yr0)-(a.s.ad===yr0)||b.n-a.n)){const R1=(5.2+Math.sqrt(c.n)*2.3)*k,f=14*k,W=c.t.textContent.length*f*.52;c.d.setAttribute('r',R1);const Y1=c.s.y+f*.34,bos=X=>{const q=[X,Y1-f,X+W,Y1+f*.2];return D.some(z=>z[4]!==c&&q[0]<z[2]&&q[2]>z[0]&&q[1]<z[3]&&q[3]>z[1])?null:q},sg=c.s.x+R1+3*k,sl=c.s.x-R1-3*k-W,q=kc2&&(bos(sg)||bos(sl)),ok1=!!q,X=q?q[0]:0;c.t.style.display=ok1?'':'none';if(ok1){D.push(q);c.t.setAttribute('x',X);c.t.setAttribute('y',Y1);c.t.setAttribute('font-size',f);c.t.setAttribute('stroke-width',3.2*k)}}}svg.querySelector('pattern').setAttribute('patternTransform',`rotate(45) scale(${Math.max(.12,k)})`)}
+ const sinir=v=>{const o=oran(),mx=Math.max(1000,520/o);v.w=Math.min(mx,Math.max(36,v.w));v.x=Math.min(1000,Math.max(0,v.x));v.y=Math.min(520,Math.max(0,v.y));if(v.w>=1000)v.x=500;if(v.w*o>=520)v.y=260;return v};
+ function git(v,ani0=true){v=sinir({...v});cancelAnimationFrame(ani);if(az.matches||!ani0||!svg.clientWidth){vb=v;return ciz()}const a={...vb},t0=performance.now();(function f(t){const u=Math.min(1,Math.max(0,(t-t0)/650)),s=1-(1-u)**3;vb={x:a.x+(v.x-a.x)*s,y:a.y+(v.y-a.y)*s,w:a.w*(v.w/a.w)**s};ciz();if(u<1)ani=requestAnimationFrame(f)})(t0)}
+ const deger=c=>{const l=TU.get(c)||[];return mz?l.filter(x=>x[0].slug===mz):l};
+ const dolgu=c=>{if(kp){const n=SU(c).length;return n?RK[[1,2,4,9,99].findIndex(x=>n<=x)]:''}const l=deger(c);if(!l.length)return'';if(!mz)return RK[Math.min(4,l.length<2?0:l.length<4?1:l.length<6?2:l.length<8?3:4)];const n=l[0][1];if(n[1]==='y')return RK[3];if(typeof n[1]==='string')return`url(#${id})`;const d=deg(n);return RK[ES.filter(x=>d>=x).length]};
+ function boya(){for(const c of kc)c.remove();kc.length=0;for(const c of PC){c.d.remove();c.t.remove()}PC.length=0;H.forEach((h,i)=>{const f=dolgu(h[0]);P[i].style.fill=f;P[i].classList.toggle('sc',!!ul&&h[0]===ul);if(!kp&&f&&h.b&&Math.max(h.b.width,h.b.height)<9){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',h[3]);c.setAttribute('cy',h[4]);c.dataset.i=i;c.style.fill=f;if(h[0]===ul)c.classList.add('sc');g.append(c);kc.push(c)}});if(kp)for(const s of ST.values()){const l=s.l.filter(p=>!mz||p.mz.includes(mz));if(!l.length)continue;const n='http://www.w3.org/2000/svg',d=document.createElementNS(n,'circle'),t=document.createElementNS(n,'text');d.setAttribute('cx',s.x);d.setAttribute('cy',s.y);d.dataset.yr=s.ad;d.setAttribute('class','nk'+(yr0===s.ad?' sc':''));t.textContent=s.ad.replace(/ \(.*/,'');t.setAttribute('class','yz');g.append(d);PC.push({d,t,s,n:l.length})}for(const c of PC)g.append(c.t);ciz();
+  const M=SF.get(mz),d=M&&M.nufus.some(n=>typeof n[1]!=='string'),s=M&&new Set(M.nufus.filter(n=>typeof n[1]==='string').map(n=>n[1]));
+  q('.lej').innerHTML=(!mz?['1 mezhep','2–3','4–5','6–7','8 ve üstü'].map((x,i)=>`<span><i style="--z:${RK[i]}"></i>${x}</span>`).join('')+'<span>Kaynaklarda kaydı bulunan mezhep sayısı</span>':(d?RK.map((z,i)=>`<span><i style="--z:${z}"></i>${ESA[i]}</span>`).join(''):'')+(s.has('y')?`<span><i style="--z:${RK[3]}"></i>Yaygın, sayı yok</span>`:'')+(s.has('t')?'<span><i class="tar"></i>Topluluk var, sayı yok</span>':'')+(s.has('h')?'<span><i class="tar"></i>Tarihte vardı</span>':''));
+  if(kp)q('.lej').innerHTML=['1 şahsiyet','2','3–4','5–9','10 ve üstü'].map((x,i)=>`<span><i style="--z:${RK[i]}"></i>${x}</span>`).join('')+'<span><i class="nki"></i>Yaşadığı şehir</span>';
+  const us=q('.hu'),l=[...new Set(kp?E.S.filter(p=>!mz||p.mz.includes(mz)).map(p=>p.u):mz?M.nufus.map(n=>n[0]):TU.keys())].sort((a,b)=>tr0(ad.get(a),ad.get(b)));us.innerHTML='<option value="">Ülke seçin</option>'+l.map(c=>`<option value="${c}">${e(ad.get(c))}</option>`).join('');us.value=ul;
+  q('.hnot').innerHTML=kp?'Şahsiyetler, doğdukları ya da yetişip tanındıkları yere göre bugünkü ülke sınırlarına yerleştirildi. Çoğu birden fazla ülkede yaşadı. Liste mezhepler tarihinde öne çıkan adlardan seçmedir.':mz?e(M.nnot)+' Kaynaklar: '+[...new Set(M.nufus.map(n=>n[3]))].map(kyn).join('; ')+'.':'Sayılar tahmindir ve farklı yıllardan gelir. Bir mezhep seçince kaynakları burada görünür. Boş ülkelerde kimse yaşamıyor demek değildir; kaynaklarda kayıt bulunamadı demektir.'}
+ function panel(){const p=q('.hp'),M=SF.get(mz);
+  if(kp){const st0=yr0&&ST.get(yr0),l=(st0?st0.l:ul?SU(ul):[]).filter(x=>!mz||x.mz.includes(mz)),kr=x=>`<button class="hs shs" data-sh="${x.id}"><b>${e(x.ad)}</b><em>${e(x.yil.replace(/yaklaşık /g,''))}</em><small>${e(x.un)}${st0?'':'. '+e(x.yer)}</small></button>`;
+   if(l.length)p.innerHTML=`<h3>${e(st0?yr0:ad.get(ul))}</h3><p>${st0?'Bu şehirde':'Bu topraklarda'} yaşamış ${l.length} şahsiyet. Birine dokunun, hayatı ve hakkındaki makaleler açılsın.</p>`+l.map(kr).join('');
+   else if(ul)p.innerHTML=`<h3>${e(ad.get(ul))}</h3><p>Listemizde bu ülkeden bir ad yok.</p>`;
+   else{const c=new Map;for(const x of E.S)if(!mz||x.mz.includes(mz))c.set(x.u,(c.get(x.u)||0)+1);p.innerHTML=`<h3>Bir ülkeye dokunun</h3><p>${mz?e(M.ad)+' için ':''}${[...c.values()].reduce((a,b)=>a+b,0)} şahsiyet, ${c.size} ülke.</p>`+[...c].sort((a,b)=>b[1]-a[1]||tr0(ad.get(a[0]),ad.get(b[0]))).map(([u,n])=>`<button class="hs" data-ul="${u}"><b>${e(ad.get(u))}</b><em>${n} şahsiyet</em></button>`).join('')}
+   p.scrollTop=0;return}
+  if(ul){const l=(TU.get(ul)||[]).slice().sort((a,b)=>(b[0].slug===mz)-(a[0].slug===mz)||deg(b[1])-deg(a[1]));
+   p.innerHTML=`<h3>${e(ad.get(ul))}</h3>${l.length?`<p>${l.length} mezhep için kayıt var.${l.length>1?' Kümeler iç içe geçer: örneğin Hanefîler Ehl-i Sünnet’in içindedir. Bu yüzden toplanmaz.':''}</p>`+l.map(([m,n])=>`<button class="hs" data-sf="${m.slug}"><b>${e(m.ad)}</b><em>${miktar(n)}</em><small>${n[4]?e(n[4])+'. ':''}${e(V.KAY[n[3]][0])}</small></button>`).join(''):'<p>Bu ülke için kullandığımız kaynaklarda kayıt bulunamadı. Bu, orada kimsenin yaşamadığı anlamına gelmez.</p>'}`}
+  else if(mz){const l=M.nufus.slice().sort((a,b)=>deg(b)-deg(a)||('yth'.indexOf(a[1])-'yth'.indexOf(b[1]))),mx=deg(l[0]);
+   p.innerHTML=`<h3>${l.every(n=>n[1]==='h')?'Nerede yaşamıştı?':'Nerede yaşıyorlar?'}</h3>`+l.map(n=>`<button class="hs" data-ul="${n[0]}"><b>${e(ad.get(n[0]))}</b><em>${miktar(n)}</em>${deg(n)?`<i style="--g:${Math.max(1.5,deg(n)/mx*100)}%"></i>`:''}${n[4]?`<small>${e(n[4])}</small>`:''}</button>`).join('')}
+  else p.innerHTML='<h3>Bir ülke seçin</h3><p>Orada kimlerin yaşadığı burada görünecek. Açık renkli ülkelerde daha çok mezhebin kaydı var.</p>'+['TR','SY','IR','YE','LB','IN'].map(c=>`<button class="hs" data-ul="${c}"><b>${e(ad.get(c))}</b><em>${(TU.get(c)||[]).length} mezhep</em></button>`).join('');p.scrollTop=0}
+ function ulke(c,yk){ul=c;yr0='';boya();panel();if(c&&yk){const h=yr.get(c),b=h.b;git({x:h[3],y:h[4],w:Math.min(vb.w,Math.max(90,(b?Math.max(b.width,b.height*1.6):40)*3.2))})}}
+ function odak(ani0){if(kp&&!mz)return git(svg.clientWidth<600?{x:612,y:196,w:150}:{x:590,y:206,w:260},ani0);const l=kp?E.S.filter(p=>p.mz.includes(mz)).map(p=>[0,0,0,p.x,p.y]):mz?SF.get(mz).nufus.map(n=>yr.get(n[0])).filter(Boolean):[];if(!l.length)return git(svg.clientWidth<600?{x:600,y:215,w:330}:{x:500,y:260,w:1000},ani0);
+  const x=l.map(h=>h[3]),y=l.map(h=>h[4]),a=Math.min(...x),b=Math.max(...x),c=Math.min(...y),d=Math.max(...y);git({x:(a+b)/2,y:(c+d)/2,w:Math.max(110,(b-a)*1.3+50,((d-c)*1.35+50)/oran())},ani0)}
+ q('.hm')?.addEventListener('change',v=>{mz=v.target.value;ul='';boya();panel();odak(true)});
+ q('.hu').addEventListener('change',v=>ulke(v.target.value,1));q('.hb').addEventListener('change',v=>{if(v.target.value){const[x,y,w]=v.target.value.split(',').map(Number);git({x,y,w})}v.target.value=''});
+ el.addEventListener('click',v=>{const b=v.target.closest('button');if(b?.dataset.hy)git({...vb,w:vb.w*b.dataset.hy});else if(b?.dataset.ul){ulke(b.dataset.ul,1);q('.hp').focus({preventScroll:true})}});
+ /* sürükleme, iki parmakla yakınlaştırma */
+ const pt=new Map;let ky=false,b0;const yk=()=>vb.w/svg.clientWidth;
+ svg.addEventListener('pointerdown',v=>{pt.set(v.pointerId,[v.clientX,v.clientY]);if(pt.size===1)ky=false;b0=null;cancelAnimationFrame(ani)});
+ addEventListener('pointerup',v=>{pt.delete(v.pointerId);b0=null});addEventListener('pointercancel',v=>{pt.delete(v.pointerId);b0=null});
+ svg.addEventListener('pointermove',v=>{const o=pt.get(v.pointerId),r=svg.getBoundingClientRect();
+  if(o){const dx=v.clientX-o[0],dy=v.clientY-o[1];if(!ky&&Math.hypot(dx,dy)<5&&pt.size<2)return;ky=true;hip.hidden=true;pt.set(v.pointerId,[v.clientX,v.clientY]);
+   if(pt.size===2){const[a,b]=[...pt.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(b0)vb.w*=b0/d;b0=d;vb=sinir(vb);ciz()}else if(v.pointerType!=='touch'||vb.w<990){vb.x-=dx*yk();vb.y-=dy*yk();vb=sinir(vb);ciz()}return}
+  if(v.pointerType==='touch')return;const i=v.target.dataset?.i,yz=v.target.dataset?.yr;if(i===undefined&&!yz)return hip.hidden=true;const h=yz?['',yz]:H[i],l=deger(h[0]);hip.hidden=false;const pl=kp?(yz?ST.get(yz).l.filter(p=>!mz||p.mz.includes(mz)):SU(h[0])):[];hip.innerHTML=`<b>${e(h[1])}</b>${kp?(pl.length?(pl.length>5?pl.slice(0,5).map(p=>e(p.ad)).join(', ')+' ve '+(pl.length-5)+' kişi daha':pl.map(p=>e(p.ad)).join(', ')):'Listede kimse yok'):mz?(l.length?miktar(l[0][1]):'Kayıt bulunamadı'):l.length?l.length+' mezhep':'Kayıt bulunamadı'}`;hip.style.left=Math.min(r.width-hip.offsetWidth-6,v.clientX-r.left+14)+'px';hip.style.top=Math.max(6,v.clientY-r.top-hip.offsetHeight-10)+'px'});
+ svg.addEventListener('pointerleave',()=>hip.hidden=true);svg.addEventListener('click',v=>{if(ky)return;const y1=v.target.dataset?.yr;if(y1){ul='';yr0=yr0===y1?'':y1;const s=ST.get(y1);boya();panel();if(yr0)git({x:s.x,y:s.y,w:Math.min(vb.w,150)});return}const i=v.target.dataset?.i;ulke(i===undefined||!H[i][0]||H[i][0]===ul?'':H[i][0])});
+ svg.addEventListener('wheel',v=>{if(!v.ctrlKey&&!v.metaKey)return;v.preventDefault();vb.w*=Math.exp(v.deltaY*.004);vb=sinir(vb);ciz()},{passive:false});
+ svg.addEventListener('dblclick',v=>{v.preventDefault();const r=svg.getBoundingClientRect(),k=yk();git({x:vb.x+(v.clientX-r.left-r.width/2)*k*.6,y:vb.y+(v.clientY-r.top-r.height/2)*k*.6,w:vb.w*.5})});
+ let ilk=0;new ResizeObserver(()=>{if(!svg.clientWidth)return;if(!ilk){ilk=1;H.forEach((h,i)=>{try{if(!h.b||!h.b.width)h.b=P[i].getBBox()}catch{}});boya();odak(false)}else ciz()}).observe(svg);
+ boya();panel()}
+const KSV='<svg class="ksv" viewBox="0 0 100 128" preserveAspectRatio="none" aria-hidden="true"><path d="M1 128V46C1 26 25 16 50 1 75 16 99 26 99 46V128"/><path d="M5.500 128V47C5.500 30 28 20 50 6.500 72 20 94.500 30 94.500 47V128"/></svg>';
+const res=(m,i)=>`img/${m.gorsel[i][0]}`;
+const hKip=k=>{if($('hev').dataset.k===k)return;$('hev').dataset.k=k;for(const b of document.querySelectorAll('[data-kp]'))b.setAttribute('aria-pressed',b.dataset.kp===k);$('hrp').textContent=k==='s'?'İran’a dokunun, orada yetişen âlimler sıralansın. Birini seçin: hayatı, eserleri, ansiklopedi maddesi ve kütüphanedeki makaleleri açılır.':'Bir ülkeye dokunun, orada hangi mezheplerin yaşadığını görün. Ya da bir mezhep seçin, dünyaya nasıl dağıldığına bakın.';harita($('hev'),'',k==='s')};
+function mzKur(){if(!V.M.length||!H.length){for(const i of['hrb','sfb','mzg','shg','gzg','soyb'])$(i).hidden=true;return}
+ hKip('s');$('sfl').innerHTML=V.M.map(m=>`<button data-sf="${m.slug}" style="--r:${renk(m.sinif)}"><div class="kmr">${m.gorsel?.length?`<img src="img/k_${m.gorsel[0][0]}" alt="" loading="lazy" decoding="async">`:''}</div>${KSV}<span>${e(m.ad)}</span></button>`).join('')}
+const mMak=m=>{const x=m.ara&&new RegExp(' (?:'+m.ara+')');return R.filter(r=>r[S]===m.sinif&&!r[Q]&&(!x||x.test(' '+N(bas(r)+' '+r[O]))))};
+function sayfa(s){const m=SF.get(s);st.mz=s;st.hs='mz-'+s;GA=m.gorsel;const g=m.gorsel||[],vd=m.video||[],mk=mMak(m),tum=R.filter(r=>r[S]===m.sinif).length,i=V.M.indexOf(m),on=V.M[(i+V.M.length-1)%V.M.length],so=V.M[(i+1)%V.M.length];
+ const kl=E.S.filter(p=>p.mz.includes(s)),at=[['s-tani','Tanıyın'],...(kl.length?[['s-kis','Şahsiyetler']]:[]),['s-lit','Literatür'],['s-har','Harita'],...(g.length>1?[['s-gor','Görseller']]:[]),...(vd.length?[['s-vid','Videolar']]:[]),...(m.haber.length?[['s-hab','Haberler']]:[]),['s-mak','Makaleler']];
+ /* seçki: Türkçe önce, yıllara yayılmış */
+ const tk2=mk.filter(r=>r[D]==='Türkçe'),hv=tk2.length>5?tk2:mk,sk=Array.from({length:Math.min(6,hv.length)},(_,k)=>hv[Math.floor((k+.5)*hv.length/Math.min(6,hv.length))]);
+ $('mz').innerHTML=bant({h1:m.ad,p:m.giris,renk:renk(m.sinif),g:g[0]})+`
+<nav class="atla" aria-label="Sayfa içi">${at.map(a=>`<button data-atla="${a[0]}">${a[1]}</button>`).join('')}</nav>
+<section class="bol acik" id="s-tani"><div class="mdd"><div class="mdm">${m.ozet.map(x=>`<h2>${e(x[0])}</h2><p>${e(x[1])}</p>`).join('')}<p class="kay2">Bu özet şu maddeler esas alınarak yazıldı: ${m.dia.map(kyn).join('; ')}. Ayrıntı ve alıntı için maddenin kendisini açın.</p></div>
+<aside class="mdy"><div><h3>${m.nufus.every(n=>n[1]==='h')?'Bugüne ne kaldı?':'Bugün'}</h3><p>${e(m.bugun[0])}</p>${m.bugun[1].length?`<p class="kay2">Karşılaştırılan kaynaklar: ${m.bugun[1].map(x=>`<a href="${e(x[1])}" target="_blank" rel="noopener">${e(x[0])}</a>`).join('; ')}.</p>`:''}</div></aside></div></section>
+${kl.length?`<section class="bol" id="s-kis"><h2>Önemli şahsiyetler</h2><p>Birine dokunun: hayatı, eserleri ve hakkındaki makaleler.</p><div class="kss">${kl.map(kisiKart).join('')}</div></section>`:''}
+<section class="bol acik" id="s-lit"><h2>Literatür</h2><p>${e(m.ad)} üzerine okumaya buradan başlayın. Önce mezhebin kendi kitapları, sonra dışarıdan yapılan araştırmalar.</p><div class="lit">${m.lit.map(b=>`<div><h3>${e(b[0])}</h3><ol>${b[1].map(x=>`<li><b>${e(x[1])}</b><span>${e(x[0])}</span>${x[2]?`<small>${e(x[2])}</small>`:''}</li>`).join('')}</ol></div>`).join('')}</div></section>
+<div class="srt" aria-hidden="true"></div>
+<section class="bol"><h2>Dönüm noktaları</h2><ol class="cizgi" style="--n:${m.tarih.length};margin-top:30px">${m.tarih.map(x=>`<li><b>${e(x[0])}</b>${e(x[1])}</li>`).join('')}</ol></section>
+<section class="bol hk" id="s-har"><h2>${m.nufus.every(n=>n[1]==='h')?'Tarihte nerede yaşadı?':'Dünyada nerede?'}</h2><p>Haritayı sürükleyin, yakınlaştırın, bir ülkeye dokunun.</p><div id="hsy"></div></section>
+${g.length>1?`<section class="bol" id="s-gor"><h2>Görseller</h2><p>Eski fotoğraflar ve müze eserleri. Büyütmek için dokunun; hangi koleksiyondan geldiği altında yazar.</p>${gal(g,'gr')}</section>`:''}
+${vd.length?`<section class="bol hk" id="s-vid"><h2>Videolar</h2><p>Haber kanallarının ve ajansların hazırladığı videolar. Bağlantılar YouTube’da açılır.</p>${vidler(vd)}</section>`:''}
+${m.haber.length?`<section class="bol acik" id="s-hab"><h2>Haberler</h2><p>Ajans ve haber sitelerinden seçmeler. Haberlerdeki yorumlar kendi yayıncılarına aittir.</p>${haberler(m.haber)}</section>`:''}
+<section class="bol" id="s-mak"><h2>Kütüphaneden makaleler</h2><p>${m.ara?`Başlığında bu topluluk geçen ${sayi(mk.length)} makaleden seçmeler.`:`Bu mezhep üzerine ${sayi(tum)} makaleden seçmeler.`}</p><div>${sk.map(satir).join('').replace(/data-m="/g,'data-mak="')}</div><div class="dgm" style="margin-top:26px"><button data-sinif="${e(m.sinif)}">${m.ara?e(m.sinif)+' başlığındaki':'Hepsini aç:'} ${sayi(tum)} makale</button></div></section>
+<nav class="yan2" aria-label="Öteki mezhepler"><button data-sf="${on.slug}"><small>Önceki</small>${e(on.ad)}</button><button data-sf="${so.slug}"><small>Sonraki</small>${e(so.ad)}</button></nav>`;
+ harita($('hsy'),s);$('mz').scrollTop=0}
+const oz=h=>h.startsWith('mz-')&&SF.has(h.slice(3))?()=>sayfa(h.slice(3)):h.startsWith('ks-')&&SH.has(h.slice(3))?()=>sahis(h.slice(3)):h==='gazze'&&E.G.bagis?()=>gazze():null;
+const ozAc=h=>goster('mz',()=>{oz(h)();$('mz').focus({preventScroll:true})}),sayfaAc=s=>ozAc('mz-'+s);
+/* ortak parçalar */
+let GA=[];
+const gal=(g,ad)=>`<div class="gal">${g.map((x,k)=>`<button data-${ad}="${k}" style="--o:${(x[6]/x[7]).toFixed(3)}"><img src="img/${g.length>12?'k_':''}${x[0]}" alt="${e(x[1])}" loading="lazy" decoding="async"><span>${e(x[1])}</span></button>`).join('')}</div>`;
+const vidler=l=>`<div class="vid">${l.map(x=>`<a href="https://www.youtube.com/watch?v=${e(x[0])}" target="_blank" rel="noopener"><svg viewBox="0 0 58 58" aria-hidden="true"><path d="M29 1l8.200 8.200H48.800V20.800L57 29l-8.200 8.200V48.800H37.200L29 57l-8.200-8.200H9.200V37.200L1 29l8.200-8.200V9.200H20.800Z" fill="none" stroke="#ecc878" stroke-width="1.600"/><path d="M24 20l15 9-15 9z" fill="#ecc878"/></svg><b dir="auto">${e(x[1])}</b><small>${e(x[2])}${x[3]?', '+e(x[3]):''}</small></a>`).join('')}</div>`;
+const haberler=l=>`<div>${l.map(x=>`<a class="hab" href="${e(x[2])}" target="_blank" rel="noopener"><b>${e(x[0])}</b><small>${e(x[1])}</small></a>`).join('')}</div>`;
+const kisiKart=p=>`<button class="ksk" data-sh="${p.id}"><i lang="ar" dir="rtl" aria-hidden="true">${p.ar}</i><b>${e(p.ad)}</b><small>${e(p.yil)}. ${e(p.un)}</small></button>`;
+const bant=o=>`<section class="ban" style="--r:${o.renk}"><div><h1>${e(o.h1)}</h1>${o.ust||''}<p>${e(o.p)}</p>${o.alt||''}</div>${o.g?`<figure><div class="cer"><div class="kmr"><img src="img/${o.g[0]}" alt="${e(o.g[1])}"></div>${KSV}</div><figcaption>${e(o.g[1])}. <a href="${e(o.g[4])}" target="_blank" rel="noopener">${e(o.g[2])}</a></figcaption></figure>`:o.sag||''}</section>`;
+/* şahsiyet sayfası */
+const TDV='https://islamansiklopedisi.org.tr/';
+function sahis(id){const p=SH.get(id);st.hs='ks-'+id;const l=R.filter(r=>r.ks.includes(p.ad)).sort((a,b)=>(b[D]==='Türkçe')-(a[D]==='Türkçe')||b[Y]-a[Y]),ul=H.find(h=>h[0]===p.u)?.[1]||'',ay=E.S.filter(x=>x!==p&&x.u===p.u),on=ay.sort((a,b)=>(b.yer===p.yer)-(a.yer===p.yer)).slice(0,6),ms=p.mz.map(s=>SF.get(s)).filter(Boolean);
+ const h=H.find(x=>x[0]===p.u);
+ $('mz').innerHTML=bant({h1:p.ad,ust:`<p class="unv">${e(p.un)}</p>`,p:'',alt:`<dl><div><dt>Yaşadığı yıllar</dt><dd>${e(p.yil)}</dd></div><div><dt>Yetiştiği yer</dt><dd>${e(p.yer)}, bugünkü ${e(ul)}</dd></div><div><dt>Mezhep</dt><dd>${ms.map(m=>`<button class="lnk" data-sf="${m.slug}">${e(m.ad)}</button>`).join(', ')}</dd></div></dl>`,renk:renk(ms[0]?.sinif),sag:`<div class="had" aria-hidden="true"><i lang="ar" dir="rtl">${p.ar}</i></div>`})+`
+<section class="bol acik"><div class="mdd"><div class="mdm"><h2>Hayatı</h2><p class="hyt">${e(p.h)}</p><h2>Eserleri</h2><p>${e(p.es)}</p></div>
+<aside class="mdy"><div><h3>TDV İslâm Ansiklopedisi ne diyor?</h3>${p.dt?`<p>${e(p.dt)}</p><p class="kay2">Maddenin yazarı: ${e(p.dy)}. Özet Claude’a aittir, alıntı değildir.</p>`:p.dia?'<p>Maddede hayatı, eserleri, görüşleri ve kaynakça ayrıntılı olarak yer alır. Buradaki kısa hayat hikâyesi maddenin yerini tutmaz; ödev ve makalelerde ansiklopediyi kaynak gösterin.</p>':'<p>Ansiklopedide madde başlığını doğrulayamadığımız için arama sayfasını veriyoruz.</p>'}<div class="eyl"><a href="${TDV}${p.dia||'arama/?q='+encodeURIComponent(p.ad.replace(/ \(.*/,''))+'&p=m'}" target="_blank" rel="noopener">${p.dia?'Maddeyi oku':'Ansiklopedide ara'}</a></div></div></aside></div></section>
+<section class="bol"><h2>Hakkındaki makaleler</h2>${l.length?`<p>Başlığında adı geçen ${sayi(l.length)} makale${l.length>10?', ilk 10’u':''}. Türkçe olanlar önde.</p><div>${l.slice(0,10).map(satir).join('').replace(/data-m="/g,'data-mak="')}</div>${l.length>10?`<div class="dgm" style="margin-top:26px"><button data-ks="${e(p.ad)}">${sayi(l.length)} makalenin hepsini aç</button></div>`:''}`:`<p>Kütüphanede başlığında adı geçen makale yok. Mezhebi üzerine yazılanlara bakabilirsiniz.</p><div class="dgm">${ms.slice(0,1).map(m=>`<button data-sinif="${e(m.sinif)}">${e(m.ad)} makaleleri</button>`).join('')}</div>`}</section>
+${on.length?`<section class="bol hk"><h2>${e(ul)} topraklarından başka adlar</h2><p>Aynı şehirde yaşayanlar önce gelir.</p><div class="kss">${on.map(kisiKart).join('')}</div></section>`:''}`;$('mz').scrollTop=0}
+/* Gazze */
+let gkn='',gq='';
+const gkMak=()=>{const G=E.G,l=G.mak.map(x=>({b:x[0],o:x[1],y:x[2],d:x[3],yl:x[4],u:'https://doi.org/'+encodeURI(x[5]),g:x[6]}));for(const k of G.kut){const r=by.get(k);if(r)l.push({b:bas(r),o:r[C]&&r[O]?r[O]:'',y:r[A],d:r[J],yl:r[Y],u:link(r),g:'Mezhepler ve Filistin'})}return l};
+function gkCiz(){const l=gkMak(),n=new Map;for(const x of l)n.set(x.g,(n.get(x.g)||0)+1);const q=N(gq).split(' ').filter(Boolean),f=l.filter(x=>(!gkn||x.g===gkn)&&q.every(t=>N([x.b,x.o,x.y,x.d].join(' ')).includes(t)));
+ $('gks').innerHTML=[['','Hepsi',l.length],...[...n].map(([a,b])=>[a,a,b])].map(([v,a,b])=>`<button data-kk="${e(v)}" aria-pressed="${v===gkn}">${e(a)} <small>${b}</small></button>`).join('');
+ $('gkl').innerHTML=f.length?f.map(x=>`<a class="gkm" href="${e(x.u)}" target="_blank" rel="noopener"><b dir="auto">${e(x.b)}</b>${x.o?`<i dir="auto"${cls(x.o)}>${e(x.o)}</i>`:''}<small>${e(x.y)}. ${e(x.d)}, ${x.yl}</small></a>`).join(''):'<p>Bu aramayla eşleşen makale yok. Başka bir kelime deneyin.</p>'}
+function gazze(){const G=E.G;st.hs='gazze';GA=G.gorsel;gkn='';gq='';const cz=l=>`<ol class="cizgi" style="--n:${l.length}">${l.map(x=>`<li><b>${e(x[0])}</b>${e(x[1])}</li>`).join('')}</ol>`;
+ $('mz').innerHTML=`<section class="gzh"><img src="img/${G.gorsel[0][0]}" alt="Büyük Ömerî Camii’nin 19. yüzyıldan bir fotoğrafı"><div><h1>Gazze</h1><p>İmam Şâfiî’nin doğduğu, on dört asırlık camileriyle bilinen şehir bugün enkaz altında. Olanları kaynağıyla okuyun, güvenle bağış yapın, Kudüs’ü ve Gazze’yi tanıyın.</p><div class="dgm"><button data-atla="g-bag">Bağış yapın</button><button data-atla="g-kud">Kudüs ve Gazze’yi tanıyın</button></div></div><small>${e(G.gorsel[0][1])}. <a href="${e(G.gorsel[0][4])}" target="_blank" rel="noopener">Library of Congress</a>. Cami Aralık 2023’teki saldırılarda yıkıldı.</small></section>
+<nav class="atla" aria-label="Sayfa içi"><button data-atla="g-ne">Neler oluyor?</button><button data-atla="g-vid">Videolar</button><button data-atla="g-hab">Haberler</button><button data-atla="g-bag">Bağış</button><button data-atla="g-kud">Kudüs ve Gazze</button><button data-atla="g-mak">Makaleler</button></nav>
+<section class="bol acik" id="g-ne"><h2>Neler oluyor?</h2><div class="rkm">${G.rakam.map(x=>`<a href="${e(x[4])}" target="_blank" rel="noopener"><strong>${e(x[0])}</strong><b>${e(x[1])}</b><span>${e(x[2])}</span><small>Kaynak: ${e(x[3])}</small></a>`).join('')}</div>
+<div class="gmt"><p>Birleşmiş Milletler’in bağımsız soruşturma komisyonu 16 Eylül 2025’te, İsrail’in Gazze’de soykırım işlediği sonucuna vardı. İsrail bu sonucu reddediyor. Birkaç hafta önce, 22 Ağustos 2025’te, uluslararası gıda güvenliği uzmanları Gazze’de kıtlığı ilk kez resmen doğrulamıştı.</p><p>10 Ekim 2025’te başlayan ateşkes can kaybını durdurmadı. BM’nin 31 Aralık 2026 tarihli raporuna göre ekmek üretimi ihtiyacın ancak yüzde 37’sini karşılıyor ve yarım milyon insan aylık yardıma ulaşamıyor.</p></div>
+<p class="kay2">Kaynaklar: <a href="https://www.ohchr.org/en/press-releases/2025/09/israel-has-committed-genocide-gaza-strip-un-commission-finds" target="_blank" rel="noopener">BM İnsan Hakları Ofisi</a>, <a href="https://www.who.int/news/item/22-08-2025-famine-confirmed-for-first-time-in-gaza" target="_blank" rel="noopener">Dünya Sağlık Örgütü</a>, <a href="https://www.ochaopt.org/content/humanitarian-situation-report-31-december-2026" target="_blank" rel="noopener">BM OCHA</a>. Sayılar 31 Aralık 2026’da alındı, o günden sonra değişmiş olabilir.</p></section>
+<section class="bol hk" id="g-vid"><h2>Videolar</h2><p>Haber kanallarının ve ajansların hazırladığı videolar. Bazıları ağır görüntüler içerir. Bağlantılar YouTube’da açılır.</p>${vidler(G.video)}</section>
+<section class="bol acik" id="g-hab"><h2>Haberler ve raporlar</h2><p>Yabancı dildeki haberlerin başlıkları Türkçe özetlendi.</p>${haberler(G.haber)}</section>
+<div class="srt" aria-hidden="true"></div>
+<section class="bol" id="g-bag"><h2>Gazze’ye bağış yapın</h2><p>Bağlantılar doğrudan kurumların kendi bağış sayfalarına gider. Bu site para toplamaz ve bu kurumlarla bir bağı yoktur.</p><div class="bgs">${G.bagis.map(x=>`<a href="${e(x[3])}" target="_blank" rel="noopener"><b>${e(x[0])}</b><span>${e(x[1])}</span><small>${e(x[2])}</small><em>Bağış sayfasını aç</em></a>`).join('')}</div>
+<p class="gvn">Bağış sayfaları 31 Aralık 2026’da tek tek kontrol edildi. Ödeme yapmadan önce adres çubuğundaki adın kartta yazan adresle aynı olduğuna bakın. Uluslararası bir kuruma bağış yapmak isterseniz <a href="https://donate.unrwa.org/int/en/gaza" target="_blank" rel="noopener">BM’nin Filistinli mülteciler kurumu UNRWA</a> da bağış kabul ediyor.</p></section>
+<div class="srt" aria-hidden="true"></div>
+<section class="bol acik" id="g-kud"><h2>Kudüs ve Gazze’yi tanıyın</h2><div class="iki"><article><h3>Kudüs</h3><p>Müslümanların ilk kıblesi ve isrâ yolculuğunun durağı. Yahudiler ve Hristiyanlar için de kutsaldır. Hz. Ömer döneminde İslam yönetimine geçti. Emevîler Kubbetü’s-sahre ile Mescid-i Aksâ’yı yaptı, Memlükler şehri medreselerle doldurdu, Osmanlılar surları yeniledi.</p></article><article><h3>Gazze</h3><p>Mısır ile Suriye arasındaki kervan yolunun kapısı olan eski bir liman şehri. İmam Şâfiî 767’de burada doğdu. Memlükler ve Osmanlılar döneminde camileri, hanları ve çarşısıyla bölgenin en canlı şehirlerindendi. 1649’da şehri gezen Evliyâ Çelebi de çarşısını ve camilerini anlatır.</p></article></div>
+<p class="kay2">Ayrıntısı TDV İslâm Ansiklopedisi’nde: ${G.dia.map(x=>`<a href="${TDV}${x[1]}" target="_blank" rel="noopener">${e(x[0])}</a>`).join(', ')}.</p></section>
+<section class="bol"><h2>Kudüs’ün dönüm noktaları</h2><div style="margin:26px 0 56px">${cz(G.kudus)}</div><h2>Gazze’nin dönüm noktaları</h2><div style="margin-top:26px">${cz(G.gazze)}</div></section>
+<section class="bol hk"><h2>Eski fotoğraflarla iki şehir</h2><p>1860’lardan 1940’lara. Büyütmek için dokunun.</p>${gal(G.gorsel,'sq')}<h2 style="margin-top:56px">Kudüs üzerine videolar</h2><div style="margin-top:20px">${vidler(G.kvideo)}</div></section>
+<section class="bol acik" id="g-mak"><h2>Kudüs ve Gazze üzerine makaleler</h2><p>Bağlantılar derginin sayfasına götürür. Yabancı makalelerin Türkçe başlıkları çeviridir.</p><input id="gka" type="search" placeholder="Başlık, yazar veya dergi ara" aria-label="Kudüs ve Gazze makalelerinde ara" autocomplete="off"><div class="gks" id="gks" role="group" aria-label="Konu"></div><div id="gkl"></div></section>`;
+ $('gka').addEventListener('input',()=>{gq=$('gka').value;gkCiz()});gkCiz();$('mz').scrollTop=0}
+/* soy ağacı: [slug, ad, doğuş, bitiş|0, ata satırı|-1, kesik, renk] */
+const SOY=[['durzilik','Dürzîlik',1017,0,1],['ismaililik','İsmâilîlik',765,0,3],['zeydilik','Zeydîlik',740,0,3],['imamiyye','Şiîlik (İmâmiyye)',661,0,-1],['nusayrilik','Nusayrîlik',870,0,3],['bahailik','Bahâîlik',1844,0,3],['alevilik-bektasilik','Alevîlik–Bektaşîlik',1271,0,3,1],['ibazilik','İbâzîlik',657,0,-1],['murcie-kerramiyye','Mürcie ve Kerrâmiyye',700,1220,-1],['mutezile','Mu‘tezile',730,1260,-1],['esarilik','Eş‘arîlik',912,0,9],['ehli-sunnet','Ehl-i Sünnet',661,0,-1],['hanefi-maturidi','Hanefîlik ve Mâtürîdîlik',767,0,11],['malikilik','Mâlikîlik',795,0,11],['safiilik','Şâfiîlik',820,0,11],['hanbelilik','Hanbelîlik',855,0,11],['selefilik-vehhabilik','Selefîlik ve Vehhâbîlik',1744,0,15],['zahirilik','Zâhirîlik',884,1300,11],['yezidilik','Yezidîlik',1162,0,11,1],['kadiyanilik','Kâdiyânîlik',1889,0,11,1]];
+function soyKur(){if(!V.M.length)return;{const RN0=i=>i<7?'#1f5f4a':i<8?'#8a5a1c':i<11?'#1d4273':'#8a1a2e',d=p=>SOY.map((o,i)=>[o,i]).filter(x=>x[0][4]===p).sort((a,b)=>a[0][2]-b[0][2]).map(([o,i])=>`<li style="--c:${RN0(i)}"${o[5]?' class="ks0"':''}><button data-sf="${o[0]}">${e(o[1])}<small>${p<0?'':o[2]}${o[3]?(p<0?'':', ')+o[3]+' dolayında söndü':''}</small></button>${SOY.some(x=>x[4]===i)?`<ul>${d(i)}</ul>`:''}</li>`).join('');$('soyl').innerHTML=`<ul>${d(-1)}</ul>`}const W=1180,L=24,Rr=905,sh=40,ust=54,P=[[632,0],[700,.09],[800,.3],[900,.46],[1000,.54],[1200,.64],[1500,.74],[1800,.84],[1900,.92],[2027,1]],x=y=>{let i=1;while(P[i][0]<y)i++;const[a,b]=P[i-1],[c,d]=P[i];return L+(b+(d-b)*(y-a)/(c-a))*(Rr-L)},y=i=>ust+i*sh+sh/2,Hh=ust+SOY.length*sh+14;
+ const RN=i=>i<7?'#1f5f4a':i<8?'#8a5a1c':i<11?'#1d4273':'#8a1a2e';let s='';
+ for(const[a,b]of[[700,'8. yy'],[800,'9. yy'],[900,'10. yy'],[1000,'11. yy'],[1200,'13. yy'],[1500,'16. yy'],[1800,'19. yy'],[1900,'20. yy']])s+=`<line x1="${x(a)}" x2="${x(a)}" y1="34" y2="${Hh}" class="izg"/><text x="${x(a)+6}" y="28" class="yy">${b}</text>`;
+ const kok=9.5;let yl='',bg='';SOY.forEach((o,i)=>{const[,,d,b,p,k]=o,x1=x(d),y1=y(i),r=RN(i);let g;
+  if(p<0){const xs=L+4,ys=y(kok);g=`M${xs} ${ys}C${xs+30} ${ys} ${x1-34} ${y1} ${x1} ${y1}`}else{const q=y(p),c=Math.min(26,x1-L);g=`M${x1-c} ${q}C${x1-c*.1} ${q} ${x1-c*.9} ${y1} ${x1} ${y1}`}
+  const xe=b?x(b):Rr;bg+=`<path d="${g}" stroke="${r}" stroke-width="3"${k?' stroke-dasharray="3 5"':''}/>`;yl+=`<path d="M${x1} ${y1}H${xe}" stroke="${b?'none':r}" stroke-width="${o[0]==='ehli-sunnet'?6:3}"/>${b?`<rect x="${x1}" y="${y1-1.5}" width="${xe-x1}" height="3" fill="url(#sn${r.slice(1)})"/>`:''}`});
+ const yd=(X,Y,r)=>`<path d="M${X} ${Y-8}l2.300 2.300h3.300v3.300L${X+8} ${Y}l-2.400 2.400v3.300h-3.300L${X} ${Y+8}l-2.300-2.300h-3.300v-3.300L${X-8} ${Y}l2.400-2.400v-3.300h3.300Z" fill="${r}" stroke="#f7f3f2" stroke-width="2"/>`;
+ $('soy').innerHTML=`<div style="height:${Hh}px"><svg viewBox="0 0 ${W} ${Hh}" width="${W}" height="${Hh}" fill="none" aria-hidden="true"><defs>${['1d4273','8a1a2e'].map(c=>`<linearGradient id="sn${c}" ><stop stop-color="#${c}"/><stop offset=".6" stop-color="#${c}"/><stop offset="1" stop-color="#${c}" stop-opacity="0"/></linearGradient>`).join('')}</defs>${s}${bg}${yl}${SOY.map((o,i)=>yd(x(o[2]),y(i),RN(i))).join('')}<circle cx="${L+4}" cy="${y(kok)}" r="9" fill="#1f1012"/><text x="${L-14}" y="${y(kok)+32}" class="yy">632</text></svg>${SOY.map((o,i)=>`<button data-sf="${o[0]}" style="left:${(o[3]?x(o[3])+6:Rr+10)}px;top:${y(i)-22}px;color:${RN(i)}">${e(o[1])}<small>${o[4]<0?'':o[2]}</small></button>`).join('')}</div>`}
+/* görsel penceresi */
+function gorGoster(g,k){const n=g.length;k=(k+n)%n;const x=g[k],a=g===E.G.gorsel?'sq':'gr';$('gor').innerHTML=`<img src="img/${x[0]}" alt="${e(x[1])}"><div><h2>${e(x[1])}</h2>${x[5]?`<p>${e(x[5])}</p>`:''}<p>${e(x[2])}, <a href="${e(x[4])}" target="_blank" rel="noopener">eserin sayfası</a>. ${e(x[3])}.</p><div class="eyl" style="padding:0"><button data-${a}="${k-1}">Önceki</button><button data-${a}="${k+1}">Sonraki</button><button data-gk="1">Kapat</button></div></div>`;if(!$('gor').open)$('gor').showModal()}
+const gorAc=k=>gorGoster(GA,k);
+$('gor').addEventListener('click',v=>{if(v.target.id==='gor'||v.target.dataset.gk)$('gor').close()});
+/* yakın makaleler */
+let df;function yakin(r){
+ if(!df){df=new Map;for(const x of R){x.w=new Set(N(bas(x)).split(' ').filter(w=>w.length>3).map(w=>w.slice(0,6)));for(const w of x.w)df.set(w,(df.get(w)||0)+1)}}
+ const b=N(bas(r)),l=[];for(const x of R){if(x===r)continue;let p=0;for(const w of r.w)if(x.w.has(w))p+=Math.log(R.length/df.get(w));if(p<4)continue;p=p/Math.sqrt(x.w.size+2)*(x[S]===r[S]?1.35:1);l.push([p,x])}
+ const g=new Set([b]);return l.sort((x,y)=>y[0]-x[0]).map(x=>x[1]).filter(x=>{const n=N(bas(x));return!g.has(n)&&g.add(n)}).slice(0,4)}
+let topD=new Map;
+const mzY=Promise.all(['mezhep.json','harita.json','ek.json'].map(u=>fetch(u).then(c=>{if(!c.ok)throw 0;return c.json()}))).then(([v,h,x])=>{V=v;H=h;E=x;for(const m of V.M)SF.set(m.slug,m);for(const p of E.S)SH.set(p.id,p)}).catch(()=>{});
+async function basla(h){
+ try{const c=await fetch('makaleler.json');if(!c.ok)throw 0;const o=c.body.getReader(),pa=[];let n=0;for(;;){const{done,value}=await o.read();if(done)break;pa.push(value);n+=value.length;$('halka').style.setProperty('--p',Math.min(100,n/BOY*100));$('yil').textContent='%'+Math.min(100,Math.round(n/BOY*100));$('prt2').textContent='Makaleler yükleniyor: %'+Math.min(100,Math.round(n/BOY*100))}
+  R=JSON.parse(await new Blob(pa).text())}catch{$('prt2').textContent='Makaleler yüklenemedi. Bağlantınızı kontrol edip sayfayı yenileyin.';document.querySelector('.oz1').textContent=$('prt2').textContent;$('yil').textContent='';return}
+ const ya=new Map,de=new Map;R.forEach((r,i)=>{r.i=i;r.ya=yazarlar(r);const t=N(r[O]+' '+r[C]),a=N(r[A]),j=N(r[J]);r.n=[t,a,j,t+' | '+a+' | '+j+' | '+N(r[S])].map(x=>' '+x);by.set(r[K],r);topD.set(r[D],(topD.get(r[D])||0)+1);for(const x of new Set(r.ya))ya.set(x,(ya.get(x)||0)+1);de.set(r[J],(de.get(r[J])||0)+1)});
+ const dz=m=>[...m].map(([k,v])=>[k,v,N(k)]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'tr'));yaz=dz(ya);der=dz(de);await mzY;kisiBul();
+ if(h&&h.st){Object.assign(st,h.st);(h.acik||[]).forEach(x=>acik.add(x))}else acik.add('\u0001Türkçe');
+ const m=location.hash.slice(3);if(by.has(m))st.m=m;kok();hepsi();
+ await mzY;evKur();dagit();mzKur();const s0=location.hash.slice(1);if(oz(s0)){oz(s0)();st.gor='mz'}else if(st.gor==='mz')st.gor='ev';if(st.m||location.hash==='#kutuphane')st.gor='kt';document.body.className=st.gor;if(st.m)sec(st.m);$('yuk').remove();if(st.gor==='ev')ac0()}
+if(/^#(m-|kutuphane|mz-|ks-|gazze)/.test(location.hash))document.body.className='kt';
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({st,acik:[...acik]}));
+hot?.ready?hot.ready(basla):basla(hot?.data);
+}</script></body></html>
