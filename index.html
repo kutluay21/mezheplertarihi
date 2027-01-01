@@ -593,11 +593,38 @@ body.ev header:not(.kay){border-color:#ffffff4d!important}
 #hero .yv{display:grid;width:44px;height:44px;background:none;color:#fff;border:1.5px solid #fff}#hero .yv:hover{background:#fff;color:var(--mur)}
 #hero #dur{right:max(56px,(100% - 1320px)/2);bottom:36px;background:none;margin:0}
 @media(max-width:900px){#hero .sln{left:20px;right:20px;bottom:24px;padding-right:40px}#hero .sln>div{margin-right:12px;gap:6px}#hero #dur{right:12px;bottom:24px}}
+/* menü */
+body:is(.ev,.mz,.kt) header{display:flex!important;flex-wrap:wrap;align-items:center;gap:0;padding:0 max(32px,(100% - 1400px)/2)!important}
+body #mrk{position:static;translate:none;height:72px;order:1;display:grid;place-items:center start;padding:0!important}
+body #evd{font:500 19px/1.08 var(--ser);text-align:left;padding:0 22px 0 20px;border-right:1px solid color-mix(in srgb,currentColor 32%,#0000);min-height:44px;letter-spacing:0}body.kt #evd{font-size:19px}#evd span{display:block}#evd::before{left:0;top:15px;width:10px;height:10px}
+#mna{display:none;order:2;margin-left:auto}#nav{order:2;flex:1;display:flex;align-items:center}#nav .nva{flex:1;display:flex;justify-content:center}#nav .nvk{display:flex;align-items:center;gap:2px}
+#nav button{height:44px;min-height:0;margin:0;border:0;border-radius:0;background:none;color:inherit;white-space:nowrap;order:0!important;transition:color .2s}
+#nav .nva button{display:block!important;font:700 15px/1 "Alegreya Sans",sans-serif;letter-spacing:.09em;text-transform:uppercase;padding:0 20px!important;position:relative}
+#nav .nva button+button::before{content:"";position:absolute;left:0;top:12px;height:20px;width:1px;background:currentColor;opacity:.28}
+#nav .nvk button{font:500 15.5px/1 "Alegreya Sans",sans-serif;padding:0 10px!important;color:var(--sol)}body.ev header:not(.kay) #nav .nvk button{color:#fff}
+#nav #gzg{color:inherit;font-weight:700}
+#nav button:hover,#nav button[aria-current]{color:var(--nar)!important}#nav .nva button+button:is(:hover,[aria-current])::before{background:var(--mur)}body.ev header:not(.kay) #nav button:hover{color:#fff!important;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+body.kt #ara{order:4;flex:1 1 100%}body.kt #menu{position:static;order:3;margin:0!important}body.kt #menu button{border:1.5px solid var(--mur);border-radius:25px;height:47px;padding:0 16px!important;font-size:17px}
+@media(min-width:901px){body #menu{display:none!important}}
+@media(max-width:1240px) and (min-width:1101px){#nav .nva button{padding:0 13px!important;letter-spacing:.06em}#nav .nvk button{padding:0 7px!important}}
+@media(max-width:1100px){body:is(.ev,.mz,.kt) header{padding:0 20px!important}body #mrk{height:60px}body #evd{border:0;padding-right:8px;font-size:18px}#evd::before{top:14px}
+#mna{display:flex;align-items:center;gap:12px;height:48px;padding:0;margin-right:0;color:inherit;font:700 15px/1 "Alegreya Sans",sans-serif;letter-spacing:.09em;text-transform:uppercase}#mna i{width:24px;height:12px;border-block:2px solid;transition:height .2s;position:relative}
+.mnac #mna i{height:0;border:0}.mnac #mna i::before,.mnac #mna i::after{content:"";position:absolute;left:0;right:0;top:-1px;height:2px;background:currentColor;rotate:45deg}.mnac #mna i::after{rotate:-45deg}
+body #nav{display:none}body.mnac header{backdrop-filter:none!important;background:#fff!important;color:var(--mur)!important;border-color:var(--ciz)!important;z-index:60}
+body.mnac #nav{display:flex;flex-direction:column;align-items:stretch;position:fixed;inset:61px 0 0;background:#fff;color:var(--mur);padding:12px 20px max(28px,env(safe-area-inset-bottom));overflow-y:auto;animation:nvg .25s ease-out}
+body.mnac #nav .nva{flex:none;display:block}body.mnac #nav .nva button{width:100%;height:auto;text-align:left;font:400 clamp(30px,5.3dvh,40px)/1.1 var(--ser);letter-spacing:-.01em;text-transform:none;padding:clamp(9px,1.7dvh,16px) 0!important;border-bottom:1px solid var(--ciz)}body.mnac #nav .nva button::before{display:none}
+body.mnac #nav .nvk{margin-top:auto;padding-top:22px;justify-content:space-between;gap:12px}body.mnac #nav .nvk button{font-size:18px;padding:0!important;color:var(--mur)!important}body.mnac #nav .nvk button[aria-current]{color:var(--nar)!important}
+body.kt #ara{flex:1;margin:0 0 12px}body.kt #menu{margin:0 8px 12px 0!important}body.mnac :is(#ara,#menu){visibility:hidden}}
+@keyframes nvg{from{opacity:0;transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){body.mnac #nav{animation:none}}
+body.kt header::after{content:"";order:3;flex:0 0 100%;height:0}body.kt #menu{order:4}body.kt #ara{order:5;min-width:0}@media(max-width:420px){body.kt #alan{max-width:104px;padding:0 6px 0 10px}#q{padding-left:16px!important}}
+@media(max-width:1100px) and (min-width:901px){body.kt #ara{margin:0 auto 12px}}
 </style></head><body class="ev">
 <header>
 <div class="ust" id="menu"><button id="mac" aria-label="Konu ağacını aç">Konular</button></div>
-<div id="mrk"><button id="evd" aria-label="Mezhepler Tarihi Kütüphanesi, giriş ekranı">Mezhepler Tarihi Kütüphanesi</button></div>
-<div class="ust" style="order:2"><button id="mzg">Mezhepler</button><button id="shg">Âlimler</button><button id="hbg" data-oz="haberler">Haberler</button><button id="vdg" data-oz="videolar">Videolar</button><button id="ktg">Kütüphane</button><button id="yzb" data-oz="yazilar">Yazılar</button><button id="kay" aria-pressed="false">Kaydedilenler</button><button id="hkg" data-oz="hakkinda">Hakkında</button><button id="gzg">Gazze</button></div>
+<div id="mrk"><button id="evd" aria-label="Mezhepler Tarihi Kütüphanesi, giriş ekranı"><span>Mezhepler Tarihi</span> <span>Kütüphanesi</span></button></div>
+<button id="mna" aria-expanded="false" aria-controls="nav"><span>Menü</span><i aria-hidden="true"></i></button>
+<nav id="nav" aria-label="Ana menü"><div class="nva"><button id="mzg">Mezhepler</button><button id="shg">Âlimler</button><button id="hbg" data-oz="haberler">Haberler</button><button id="vdg" data-oz="videolar">Videolar</button><button id="ktg">Kütüphane</button><button id="yzb" data-oz="yazilar">Yazılar</button></div><div class="nvk"><button id="kay" aria-pressed="false">Kaydedilenler</button><button id="hkg" data-oz="hakkinda">Hakkında</button><button id="gzg">Gazze</button></div></nav>
 <div id="ara"><input id="q" type="search" placeholder="Başlık, yazar veya dergi ara" aria-label="Makale ara" autocomplete="off" spellcheck="false"><select id="alan" aria-label="Aranacak alan"><option value="0">Her yerde</option><option value="1">Başlıkta</option><option value="2">Yazarda</option><option value="3">Dergide</option></select></div>
 </header>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="kmr" clipPathUnits="objectBoundingBox"><path d="M0 1V.36C0 .2.24.12.5 0 .76.12 1 .2 1 .36V1Z"/></clipPath></svg>
@@ -721,7 +748,7 @@ document.addEventListener('click',v=>{const b=v.target.closest('button');if(v.ta
  else if(d.sahmz){SHS=d.sahmz;ozAc('sahsiyetler')}else if(d.sf)sayfaAc(d.sf);else if(d.sh)ozAc('ks-'+d.sh);else if(d.gz)ozAc('gazze');else if(d.oz)ozAc(d.oz);else if(d.kp){hKip(d.kp)}else if(d.kk!==undefined){gkn=d.kk;gkCiz()}else if(d.sq!==undefined){gorGoster(E.G.gorsel,+d.sq)}else if(d.atla)document.getElementById(d.atla).scrollIntoView({behavior:az.matches?'auto':'smooth'});else if(d.gr!==undefined)gorAc(+d.gr);else if(d.sinif)git2('mz',d.sinif);else if(d.mak)makAc(d.mak);else if(d.on!==undefined)ON[d.on][0]==='sf'?sayfaAc(ON[d.on][4]):git2(ON[d.on][0],ON[d.on][1]);else if(d.ks!==undefined)git2('ks',d.ks);else if(d.hz)git2('mz',MZ[+d.hz.split(',')[0]],TR[+d.hz.split(',')[1]]);else if(d.m)sec(d.m,1);else if(d.s){st.sek=d.s;$('suz').value='';agac();$('agac').scrollTop=0}
  else if(d.x){if(d.x==='p')st.p=[];else if(d.x==='kay')st.kay=false;else st[d.x]='';hepsi()}
  else switch(b.id){case'fazla':daha();break;case'mzg':ozAc('mezhepler');break;case'evd':goster('ev',()=>{if(cizildi<PT.length){boy=0;cizildi=0;ac0()}});break;case'gir':case'ktg':goster('kt',()=>{temiz();sec('',1);hepsi()});break;case'rast':oto=false;clearTimeout(gz);rast();break;case'syen':soru(1);break;case'sgr':soru(-1);break;case'gzg':ozAc('gazze');break;case'shg':ozAc('sahsiyetler');break;case'sac':makAc(SL[sn]);break;case'etiket':if(yanan>=0)makAc(PT[yanan].r[K]);break;case'sil':temiz();hepsi();break;case'mac':$('yan').classList.add('ac');$('perde').hidden=false;break;
- case'kay':if(st.gor==='ev')goster('kt',()=>{temiz();st.kay=true;sec('',1);hepsi()});else{st.kay=!st.kay;st.p=[];hepsi()}break;case'geri':{const m=st.m;sec('',1);document.querySelector(`.m[data-m="${m}"]`)?.focus();break}
+ case'kay':if(st.gor!=='kt')goster('kt',()=>{temiz();st.kay=true;sec('',1);hepsi()});else{st.kay=!st.kay;st.p=[];hepsi()}break;case'geri':{const m=st.m;sec('',1);document.querySelector(`.m[data-m="${m}"]`)?.focus();break}
  case'kaydet':{const m=st.m;kayit.has(m)?kayit.delete(m):kayit.add(m);yazL('mtk-kayit',[...kayit]);$('kart').classList.toggle('kyt',kayit.has(m));bildir(kayit.has(m)?'Kaydedildi':'Kayıt kaldırıldı');b.textContent=kayit.has(m)?'Kaydı kaldır':'Kaydet';if(st.kay){hesap();agac()}liste();break}
  case'kop':kopya(kunye(by.get(st.m)));break;case'kopl':kopya(F.map(kunye).sort((a,b)=>a.localeCompare(b,'tr')).join(bcm==='bib'?'\n\n':'\n'))}});
 let gec;$('q').addEventListener('input',()=>{clearTimeout(gec);gec=setTimeout(()=>{st.q=$('q').value;hepsi(1)},140)});
@@ -817,6 +844,12 @@ function evKur(){
  $('ciltler').innerHTML=raf();
  soruKur();soru();const g=new IntersectionObserver(x=>{for(const v of x)if(v.isIntersecting){v.target.classList.remove('bek');v.target.classList.add('gor');g.unobserve(v.target);}},{root:$('ev'),threshold:.18});
  for(const i of['soru','rafb']){$(i).classList.add('bek');g.observe($(i))}}
+/* menü: bulunulan bölüm ve telefondaki tam ekran hâli */
+const nvAc=a=>{document.body.classList.toggle('mnac',a);$('mna').setAttribute('aria-expanded',a);$('mna').firstChild.textContent=a?'Kapat':'Menü';for(const x of['ev','mz'])$(x).inert=a;const m=document.querySelector('main');if(m)m.inert=a},
+ nvIs=()=>{const h=decodeURIComponent(location.hash.slice(1)),c=document.body.classList,i=c.contains('kt')?($('kay').getAttribute('aria-pressed')==='true'?'kay':'ktg'):!c.contains('mz')?'':/^mz-|^mezhepler/.test(h)?'mzg':/^ks-|^sahsiyetler/.test(h)?'shg':/^yz-|^yazilar/.test(h)?'yzb':{haberler:'hbg',videolar:'vdg',hakkinda:'hkg',gazze:'gzg'}[h]||'';for(const b of document.querySelectorAll('#nav button'))b.id===i?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current');if(!c.contains('mnac')&&$('mna').getAttribute('aria-expanded')==='true')nvAc(false)};
+new MutationObserver(nvIs).observe(document.body,{attributes:true,attributeFilter:['class']});new MutationObserver(nvIs).observe($('kay'),{attributes:true,attributeFilter:['aria-pressed']});addEventListener('hashchange',nvIs);nvIs();
+$('mna').onclick=()=>nvAc(!document.body.classList.contains('mnac'));$('nav').addEventListener('click',v=>{if(v.target.closest('button')&&document.body.classList.contains('mnac'))nvAc(false)});$('evd').addEventListener('click',()=>nvAc(false));
+addEventListener('keydown',v=>{if(v.key==='Escape'&&document.body.classList.contains('mnac')){nvAc(false);$('mna').focus()}});matchMedia('(min-width:1101px)').addEventListener('change',()=>nvAc(false));
 $('ev').addEventListener('scroll',()=>document.querySelector('header').classList.toggle('kay',$('ev').scrollTop>90),{passive:true});
 $('f0').addEventListener('submit',v=>{v.preventDefault();if(!R.length)return;const q=$('q0').value;goster('kt',()=>{temiz();st.q=q;kok();sec('',1);hepsi()})});
 /* mezhep afişi */
