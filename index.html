@@ -573,7 +573,7 @@ body.ev header:not(.kay){border-color:#ffffff4d!important}
 .kds{margin-top:32px}.kds .pl,#ktbl .kds .pl{margin:0}
 @media(max-width:640px){.gal,.gal.g4{display:grid;grid-template-columns:1fr 1fr;gap:8px}.gal button,.gal.g4 button,.gal button:nth-child(n){grid-column:auto!important;aspect-ratio:1!important;max-width:none}.gal button:last-child:nth-child(odd){grid-column:1/-1!important;aspect-ratio:16/10!important}.gal span{font-size:14px;padding:28px 9px 8px}}
 #gor{max-height:96dvh}#gor img{max-height:max(40dvh,min(68dvh,calc(96dvh - 230px)))}
-.bgs{grid-template-columns:repeat(6,minmax(0,1fr))}.bgs a{grid-column:span 2;grid-template-rows:auto auto auto auto 1fr;align-items:start}.bgs a:nth-child(n+4){grid-column:span 3}.bgs em{align-self:end}.bgs .lg{display:flex;align-items:center;height:76px;margin-bottom:22px;padding-bottom:20px;box-sizing:content-box;border-bottom:1px solid #0000001a}.bgs .lg img{display:block;max-width:min(230px,100%);width:auto;height:100%;object-fit:contain;object-position:left center}
+.bgs{grid-template-columns:repeat(6,minmax(0,1fr))}.bgs a{grid-column:span 2;grid-template-rows:auto auto auto auto 1fr;align-items:start}.bgs em{align-self:end}.bgs .lg{display:flex;align-items:center;height:76px;margin-bottom:22px;padding-bottom:20px;box-sizing:content-box;border-bottom:1px solid #0000001a}.bgs .lg img{display:block;max-width:min(230px,100%);width:auto;height:100%;object-fit:contain;object-position:left center}
 @media(max-width:900px){.bgs{grid-template-columns:1fr}.bgs a,.bgs a:nth-child(n+4){grid-column:auto}}
 </style></head><body class="ev">
 <header>
@@ -987,7 +987,7 @@ let df;function yakin(r){
  const b=N(bas(r)),l=[];for(const x of R){if(x===r)continue;let p=0;for(const w of r.w)if(x.w.has(w))p+=Math.log(R.length/df.get(w));if(p<4)continue;p=p/Math.sqrt(x.w.size+2)*(x[S]===r[S]?1.35:1);l.push([p,x])}
  const g=new Set([b]);return l.sort((x,y)=>y[0]-x[0]).map(x=>x[1]).filter(x=>{const n=N(bas(x));return!g.has(n)&&g.add(n)}).slice(0,4)}
 let topD=new Map;
-const mzY=Promise.all(['mezhep.json?s=457976a8','harita.json','ek.json?s=ac455086'].map(u=>fetch(u).then(c=>{if(!c.ok)throw 0;return c.json()}))).then(([v,h,x])=>{V=v;H=h;E=x;for(const m of V.M)SF.set(m.slug,m);for(const p of E.S)SH.set(p.id,p)}).catch(()=>{});
+const mzY=Promise.all(['mezhep.json?s=457976a8','harita.json','ek.json?s=1c5f3078'].map(u=>fetch(u).then(c=>{if(!c.ok)throw 0;return c.json()}))).then(([v,h,x])=>{V=v;H=h;E=x;for(const m of V.M)SF.set(m.slug,m);for(const p of E.S)SH.set(p.id,p)}).catch(()=>{});
 /* ---- ana sayfa akışı ---- */
 const OKS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>';
 const ARM={'ehli-sunnet':'أهل السنة','hanefi-maturidi':'الحنفية','safiilik':'الشافعية','malikilik':'المالكية','hanbelilik':'الحنابلة','esarilik':'الأشعرية','selefilik-vehhabilik':'السلفية','zahirilik':'الظاهرية','mutezile':'المعتزلة','murcie-kerramiyye':'المرجئة','ibazilik':'الإباضية','imamiyye':'الإمامية','zeydilik':'الزيدية','ismaililik':'الإسماعيلية','durzilik':'الدروز','nusayrilik':'النصيرية','alevilik-bektasilik':'البكتاشية','bahailik':'البهائية','kadiyanilik':'القاديانية','yezidilik':'اليزيدية'};
