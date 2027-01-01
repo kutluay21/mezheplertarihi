@@ -267,7 +267,7 @@ body.mz header{grid-template-columns:minmax(0,1fr) auto}body.mz #ktg{display:blo
 .hust{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}.hust select{height:48px;border:1px solid #ffffff55;border-radius:4px;background:#2a0a12;color:#fff;padding:0 12px;font-size:17px;max-width:100%}
 .hust label{display:grid;gap:4px;font-size:15px;color:#dcc6c1;flex:0 1 330px}
 .lej{display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px 2px 0;font-size:15px;color:#dcc6c1}.lej span{display:flex;gap:7px;align-items:center}.lej i{width:20px;height:14px;border-radius:2px;background:var(--z)}
-.lej .tar,.tarl{background:repeating-linear-gradient(135deg,#e0b157 0 2px,#4a2a20 2px 5px)!important}
+.lej .tar,.tarl{background:repeating-linear-gradient(135deg,#e0b157 0 2px,#3c4a2c 2px 5px)!important}
 .hp{border-top:2px solid var(--altin);padding-top:16px;max-height:min(66dvh,620px);overflow:auto;overscroll-behavior:contain}
 .hp h3{font:700 30px/1.1 var(--ser);margin:0 0 6px}.hp>p{margin:0 0 12px;color:#dcc6c1;font-size:16px}
 .hs{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:11px 4px 11px 0;border-bottom:1px solid #ffffff24;width:100%;min-height:48px;align-items:baseline}
@@ -386,6 +386,18 @@ body.mz header{grid-template-columns:minmax(0,1fr) auto}body.mz #ktg{display:blo
 @media(max-width:900px){.soy,.gn{display:none}.soyl{display:block}#gzg{order:-1}}
 @media(min-width:901px){.dr{display:none}}
 @media(max-width:600px){.sfl{grid-template-columns:repeat(2,minmax(0,1fr))}.sfl span{font-size:18px}}
+
+/* uydu harita */
+.hal{background:#10050a}.uyd{pointer-events:none}.uyd image{opacity:0;transition:opacity .35s}.uyd image.var{opacity:1}
+.hal .ulk path{fill:#0000;stroke:none;fill-opacity:var(--fo,.5);transition:fill .3s}
+.hal .ulk path:hover{stroke:#fff;stroke-width:1.6;fill-opacity:calc(var(--fo,.5) + .12)}
+.hal .ulk path.snr{fill:none;stroke:#fff;stroke-opacity:.6;stroke-width:.9;pointer-events:none}
+.hal .ulk path.sc{stroke:#fff!important;stroke-width:2.6!important}
+.hal circle{stroke:#fff;stroke-width:1.2}
+.hal text.ut{font-family:"Alegreya Sans",Calibri,sans-serif;font-weight:700;fill:#fff;stroke:#0b1420;stroke-opacity:.75;paint-order:stroke;stroke-linejoin:round;text-anchor:middle;pointer-events:none}
+.hal text.yz{stroke:#0b1420;fill:#ffe9a8}
+.uyk{position:absolute;right:0;bottom:0;background:#10050ab3;color:#f4e6e1!important;font-size:13px;line-height:1.2;padding:5px 9px;text-decoration:none}.uyk:hover{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){.uyd image{transition:none}}
 </style></head><body class="ev">
 <header>
 <div class="ust" id="menu"><button id="mac" aria-label="Konu ağacını aç">Konular</button></div>
@@ -439,6 +451,7 @@ body.mz header{grid-template-columns:minmax(0,1fr) auto}body.mz #ktg{display:blo
 <li>Şahsiyet sayfaları, adın makale başlığında geçmesine göre hazırlanır; adı yalnız metinde geçenler görünmez.</li>
 <li>Hazır kaynakçalarda cilt, sayı ve sayfa yoktur. Bunları derginin sayfasından ekleyin, yazar adının soyadı sırasını da kontrol edin.</li>
 <li>Mezhep özetlerini ve şahsiyetlerin hayatlarını Claude kendi cümleleriyle yazdı. Mezhep özetlerinde TDV İslâm Ansiklopedisi maddeleri esas alındı. Sekiz şahsiyetin maddesi okunup değerlendirmesi ayrıca özetlendi; ötekilerde maddeye bağlantı verildi. Ansiklopedi toplu okumaya izin vermez. Akademik işlerde maddenin kendisine bakın.</li>
+<li>Haritadaki uydu görüntüsü NASA’nın Blue Marble çalışmasıdır, Ağustos 2004 tarihlidir ve kamu malıdır. Ülke sınırları Natural Earth verisinden gelir ve siyasî bir görüş bildirmez.</li>
 <li>Kitap listeleri tanınmış eserlerden seçmedir. Baskı ve çeviri bilgisi için kütüphane kataloğuna bakın.</li>
 <li>Fotoğraflar ve müze eserleri Library of Congress, The Metropolitan Museum of Art ve The Cleveland Museum of Art koleksiyonlarındandır. Siyah beyaz fotoğraflar kırpıldı ve sıcak tona çevrildi.</li>
 <li>Gazze sayfasındaki sayılar yanında yazan kurumun açıklamasıdır. Bağış sayfaları 31 Aralık 2026’da tek tek kontrol edildi.</li>
@@ -630,25 +643,34 @@ function afis(){
  const kc=new Map;for(const r of f)for(const k of r.ks)if(k!==st.ks)kc.set(k,(kc.get(k)||0)+1);const kl=[...kc].sort((x,y)=>y[1]-x[1]).slice(0,4);
  return `<section id="afis" style="--r:${ark}"><div><h2 dir="auto">${e(m)}</h2><p>${d.size} dilde ${sayi(f.length)} makale.${kl.length?`<br>${st.ks?'Birlikte anılanlar':'Ele alınan şahsiyetler'}: ${kl.map(x=>`<button class="lnk" data-ks="${e(x[0])}">${e(x[0])}</button> (${x[1]})`).join(', ')}`:''}</p>${mz&&V.M.some(x=>x.sinif===mz)?`<div class="tny">${V.M.filter(x=>x.sinif===mz).map(x=>`<button data-sf="${x.slug}">${e(x.ad)}: tanıtım sayfası</button>`).join('')}</div>`:''}</div></section>`}
 /* ---- dünya haritası ve mezhep sayfaları ---- */
-const RK=['#6d4727','#94642f','#bf8a3b','#e6b95e','#ffe9b3'],ES=[5e4,5e5,5e6,5e7],ESA=['50 binden az','50–500 bin','500 bin – 5 milyon','5–50 milyon','50 milyondan çok'];
+const RK=['#ffef9e','#ffc23d','#ff8126','#e32f27','#9c0a3c'],ES=[5e4,5e5,5e6,5e7],ESA=['50 binden az','50–500 bin','500 bin – 5 milyon','5–50 milyon','50 milyondan çok'];
 const sy=n=>n>=1e6?(n/1e6).toLocaleString('tr-TR',{maximumFractionDigits:1})+' milyon':n%1000?sayi(n):sayi(n/1000)+' bin';
 const DZ={y:'yaygın',t:'topluluk var',h:'tarihte vardı'};
 const miktar=n=>typeof n[1]==='string'?DZ[n[1]]:n[1]&&n[2]?(sy(n[1]).split(' ')[1]===sy(n[2]).split(' ')[1]?sy(n[1]).split(' ')[0]:sy(n[1]))+'–'+sy(n[2]):n[1]?sy(n[1]):'en çok '+sy(n[2]);
 const deg=n=>typeof n[1]==='string'?0:n[1]&&n[2]?(n[1]+n[2])/2:n[1]||n[2];
 const kyn=k=>`<a href="${e(V.KAY[k][1])}" target="_blank" rel="noopener">${e(V.KAY[k][0])}</a>`;
+/* uydu karoları: [birim, dosyalar] */
+const UY=[[1000,'0:0'],[128,'0:0,1,2,3,4|1:0,1,2,3,4|2:0,1,2,3,4|3:0,1,2,3,4|4:0,1,2,3,4|5:0,1,2,3,4|6:0,1,2,3,4|7:0,1,2,3'],[64,'0:5|1:1|2:1,2,3,8|3:0,1,2,3,8|4:0,1,2,3,4,5,6,7,8|5:0,1,2,4,5,6,7,8|6:0,1,4,5,8|7:0,1,2,3,4,8|8:0,1,2,3,4,5,6,8|9:0,1,2,3,4,5,6,7,8|10:0,1,2,3,4,7,8|11:0,1,2,3,4,7,8|12:0,1,2,3,4,5,6,7,8|13:1,2,3,4,5,6,8|14:1,3,4,5,6|15:5,6'],[32,'14:5,6,7,8|15:4,5,6,7,8|16:4,5,6,7,8|17:4,5,6,7,8|18:4,5,6,7,8|19:4,5,6,7,8|20:4,5,6,7|21:4,5,6,7|22:4,5,6,7,8|23:5,6,7']].map(([u,s])=>[u,new Set(s.split('|').flatMap(x=>{const[a,b]=x.split(':');return b.split(',').map(y=>a+'_'+y)}))]);
 const tr0=(a,b)=>a.localeCompare(b,'tr');
 let hNo=0;
 function harita(el,sec0,kp){
  const id='tr'+hNo++,ad=new Map(H.map(h=>[h[0],h[1]])),yr=new Map(H.map(h=>[h[0],h]));const PC=[],ST=new Map;let yr0='';if(kp)for(const p of E.S){const k=p.yer;(ST.get(k)||ST.set(k,{ad:k,x:p.x,y:p.y,l:[]}).get(k)).l.push(p)}
  const SU=c=>E.S.filter(p=>p.u===c&&(!mz||p.mz.includes(mz)));let mz=sec0||'',ul='',vb={x:500,y:260,w:1000};
  el.innerHTML=`<div class="hust">${sec0?'':`<label>Mezhep<select class="hm"><option value="">Hepsi birlikte</option>${V.M.map(m=>`<option value="${m.slug}">${e(m.ad)}</option>`).join('')}</select></label>`}<label>Ülke<select class="hu"><option value="">Ülke seçin</option></select></label><label>Bölge<select class="hb"><option value="">Bölgeye git</option><option value="500,260,1000">Dünya</option><option value="588,205,190">Orta Doğu</option><option value="530,150,220">Avrupa ve Türkiye</option><option value="545,300,420">Afrika</option><option value="690,215,260">Orta ve Güney Asya</option><option value="800,285,260">Güneydoğu Asya</option><option value="230,270,520">Amerika</option></select></label></div>
-<div class="hduz"><div><div class="hal"><svg role="img" aria-label="Dünya haritası. Ülkeleri yukarıdaki listeden de seçebilirsiniz."><defs><pattern id="${id}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#4a2a20"/><rect width="2" height="5" fill="#e0b157"/></pattern></defs><g></g></svg><div class="hdu"><button data-hy=".6" aria-label="Yakınlaştır">+</button><button data-hy="1.7" aria-label="Uzaklaştır">−</button></div><div class="hip" hidden></div></div><div class="lej"></div></div><div class="hp" tabindex="0" role="region" aria-label="Seçilen ülke" aria-live="polite"></div></div><p class="hnot"></p>`;
- const q=s=>el.querySelector(s),svg=q('svg'),g=q('g'),hip=q('.hip');
- g.innerHTML=H.map((h,i)=>`<path d="${h[2]}" data-i="${i}"/>`).join('');const P=[...g.children];const kc=[];
+<div class="hduz"><div><div class="hal"><svg role="img" aria-label="Dünya haritası. Ülkeleri yukarıdaki listeden de seçebilirsiniz."><defs><pattern id="${id}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2" height="5" fill="#ffc23d"/></pattern></defs><g class="uyd"></g><g class="ulk"></g></svg><a class="uyk" href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/" target="_blank" rel="noopener">Görüntü: NASA Blue Marble, Ağustos 2004</a><div class="hdu"><button data-hy=".6" aria-label="Yakınlaştır">+</button><button data-hy="1.7" aria-label="Uzaklaştır">−</button></div><div class="hip" hidden></div></div><div class="lej"></div></div><div class="hp" tabindex="0" role="region" aria-label="Seçilen ülke" aria-live="polite"></div></div><p class="hnot"></p>`;
+ const q=s=>el.querySelector(s),svg=q('svg'),g=q('.ulk'),uy=q('.uyd'),hip=q('.hip'),NS='http://www.w3.org/2000/svg',KR=new Map;
+ g.innerHTML=H.map((h,i)=>`<path d="${h[2]}" data-i="${i}"/>`).join('');const P=[...g.children];g.insertAdjacentHTML('beforeend',`<path class="snr" d="${E.SN}"/>`);const UT=H.map(h=>{if(!h[0])return;const x=document.createElementNS(NS,'text');x.setAttribute('class','ut');x.textContent=h[1];return x});const kc=[];
  H.forEach((h,i)=>{if(!h[0])return;const b=P[i].getBBox?.();h.b=b});
+ /* görünen alana uygun ayrıntıdaki uydu karolarını yükler */
+ let ut0,US,UO=false;const karo=()=>{if(!svg.clientWidth)return;const w=vb.w,h=w*oran(),n=svg.clientWidth*Math.min(2,devicePixelRatio||1)/w,z=n>19?3:n>9?2:n>2.3?1:0,gr=new Set;
+  for(let s=0;s<=z;s++){const[u,f]=UY[s],c=s?4/1024*u:0;let G=uy.children[s];if(!G){G=document.createElementNS(NS,'g');uy.append(G)}
+   for(let x=Math.max(0,Math.floor((vb.x-w/2)/u));x*u<Math.min(1000,vb.x+w/2);x++)for(let y=Math.max(0,Math.floor((vb.y-h/2)/u));y*u<Math.min(520,vb.y+h/2);y++){const k=x+'_'+y,a=s+'_'+k;if(!f.has(k))continue;gr.add(a);if(KR.has(a))continue;const m=document.createElementNS(NS,'image');m.setAttribute('x',x*u);m.setAttribute('y',y*u);m.setAttribute('width',u+c);m.setAttribute('height',(s?u:520)+c);m.setAttribute('preserveAspectRatio','none');m.addEventListener('load',()=>m.classList.add('var'));m.addEventListener('error',()=>{m.remove();KR.delete(a)});m.setAttribute('href',`img/u_${a}.webp`);G.append(m);KR.set(a,m)}}
+  for(const[a,m]of KR)if(!gr.has(a)&&a[0]!=='0'){m.remove();KR.delete(a)}};
+ const uydu=()=>{clearTimeout(ut0);ut0=setTimeout(karo,90)};
+ const etiket=(k,D)=>{const w=vb.w,h=w*oran(),f=13*k;const al=i=>H[i][0]==='TR'?1e9:H[i].b?H[i].b.width*H[i].b.height:0;if(!US||!UO){UO=!!yr.get('TR').b?.width;US=H.map((_,i)=>i).sort((x,y)=>al(y)-al(x))}for(const i of US){const x=UT[i];if(!x)continue;const o=H[i],b=o.b,W=o[1].length*f*.56,q=[o[3]-W/2,o[4]-f*.6,o[3]+W/2,o[4]+f*.6];let ok=b&&!(w>400&&(o[0]==='KI'||o[0]==='FJ'))&&b.width>W*.92&&b.height>f*1.3&&o[3]>vb.x-w/2&&o[3]<vb.x+w/2&&o[4]>vb.y-h/2&&o[4]<vb.y+h/2;if(ok&&D.some(z=>q[0]<z[2]&&q[2]>z[0]&&q[1]<z[3]&&q[3]>z[1]))ok=false;if(ok){D.push(q);x.setAttribute('x',o[3]);x.setAttribute('y',o[4]+f*.34);x.setAttribute('font-size',f);x.setAttribute('stroke-width',2.6*k);if(!x.parentNode)g.append(x)}else if(x.parentNode)x.remove()}};
  const say=()=>{const m=new Map;for(const x of V.M)for(const n of x.nufus){(m.get(n[0])||m.set(n[0],[]).get(n[0])).push([x,n])}return m},TU=say();
  const oran=()=>(svg.clientHeight||520)/(svg.clientWidth||1000);
- let ani;function ciz(){const o=oran(),w=vb.w,h=w*o;svg.setAttribute('viewBox',`${vb.x-w/2} ${vb.y-h/2} ${w} ${h}`);svg.classList.toggle('yk2',w<990);const k=w/(svg.clientWidth||1000);for(const c of kc)c.setAttribute('r',Math.max(5*k,c.r0||0));if(PC.length){const kc2=w<330,D=PC.map(c=>{const q=(5.2+Math.sqrt(c.n)*2.3)*k*.8;return[c.s.x-q,c.s.y-q,c.s.x+q,c.s.y+q,c]});for(const c of [...PC].sort((a,b)=>(b.s.ad===yr0)-(a.s.ad===yr0)||b.n-a.n)){const R1=(5.2+Math.sqrt(c.n)*2.3)*k,f=14*k,W=c.t.textContent.length*f*.52;c.d.setAttribute('r',R1);const Y1=c.s.y+f*.34,bos=X=>{const q=[X,Y1-f,X+W,Y1+f*.2];return D.some(z=>z[4]!==c&&q[0]<z[2]&&q[2]>z[0]&&q[1]<z[3]&&q[3]>z[1])?null:q},sg=c.s.x+R1+3*k,sl=c.s.x-R1-3*k-W,q=kc2&&(bos(sg)||bos(sl)),ok1=!!q,X=q?q[0]:0;c.t.style.display=ok1?'':'none';if(ok1){D.push(q);c.t.setAttribute('x',X);c.t.setAttribute('y',Y1);c.t.setAttribute('font-size',f);c.t.setAttribute('stroke-width',3.2*k)}}}svg.querySelector('pattern').setAttribute('patternTransform',`rotate(45) scale(${Math.max(.12,k)})`)}
+ let ani;function ciz(){const o=oran(),w=vb.w,h=w*o;svg.setAttribute('viewBox',`${vb.x-w/2} ${vb.y-h/2} ${w} ${h}`);svg.classList.toggle('yk2',w<990);const k=w/(svg.clientWidth||1000);for(const c of kc)c.setAttribute('r',Math.max(5*k,c.r0||0));let DD=[];svg.style.setProperty('--fo',Math.max(kp?.16:.26,Math.min(kp?.3:.62,(kp?.3:.62)*Math.sqrt(w/520))).toFixed(2));if(PC.length){const kc2=w<330,D=DD=PC.map(c=>{const q=(5.2+Math.sqrt(c.n)*2.3)*k*.8;return[c.s.x-q,c.s.y-q,c.s.x+q,c.s.y+q,c]});for(const c of [...PC].sort((a,b)=>(b.s.ad===yr0)-(a.s.ad===yr0)||b.n-a.n)){const R1=(5.2+Math.sqrt(c.n)*2.3)*k,f=14*k,W=c.t.textContent.length*f*.52;c.d.setAttribute('r',R1);const Y1=c.s.y+f*.34,bos=X=>{const q=[X,Y1-f,X+W,Y1+f*.2];return D.some(z=>z[4]!==c&&q[0]<z[2]&&q[2]>z[0]&&q[1]<z[3]&&q[3]>z[1])?null:q},sg=c.s.x+R1+3*k,sl=c.s.x-R1-3*k-W,q=kc2&&(bos(sg)||bos(sl)),ok1=!!q,X=q?q[0]:0;c.t.style.display=ok1?'':'none';if(ok1){D.push(q);c.t.setAttribute('x',X);c.t.setAttribute('y',Y1);c.t.setAttribute('font-size',f);c.t.setAttribute('stroke-width',3.2*k)}}}svg.querySelector('pattern').setAttribute('patternTransform',`rotate(45) scale(${Math.max(.12,k)})`);etiket(k,DD);uydu()}
  const sinir=v=>{const o=oran(),mx=Math.max(1000,520/o);v.w=Math.min(mx,Math.max(36,v.w));v.x=Math.min(1000,Math.max(0,v.x));v.y=Math.min(520,Math.max(0,v.y));if(v.w>=1000)v.x=500;if(v.w*o>=520)v.y=260;return v};
  function git(v,ani0=true){v=sinir({...v});cancelAnimationFrame(ani);if(az.matches||!ani0||!svg.clientWidth){vb=v;return ciz()}const a={...vb},t0=performance.now();(function f(t){const u=Math.min(1,Math.max(0,(t-t0)/650)),s=1-(1-u)**3;vb={x:a.x+(v.x-a.x)*s,y:a.y+(v.y-a.y)*s,w:a.w*(v.w/a.w)**s};ciz();if(u<1)ani=requestAnimationFrame(f)})(t0)}
  const deger=c=>{const l=TU.get(c)||[];return mz?l.filter(x=>x[0].slug===mz):l};
@@ -669,7 +691,7 @@ function harita(el,sec0,kp){
    p.innerHTML=`<h3>${e(ad.get(ul))}</h3>${l.length?`<p>${l.length} mezhep için kayıt var.${l.length>1?' Kümeler iç içe geçer: örneğin Hanefîler Ehl-i Sünnet’in içindedir. Bu yüzden toplanmaz.':''}</p>`+l.map(([m,n])=>`<button class="hs" data-sf="${m.slug}"><b>${e(m.ad)}</b><em>${miktar(n)}</em><small>${n[4]?e(n[4])+'. ':''}${e(V.KAY[n[3]][0])}</small></button>`).join(''):'<p>Bu ülke için kullandığımız kaynaklarda kayıt bulunamadı. Bu, orada kimsenin yaşamadığı anlamına gelmez.</p>'}`}
   else if(mz){const l=M.nufus.slice().sort((a,b)=>deg(b)-deg(a)||('yth'.indexOf(a[1])-'yth'.indexOf(b[1]))),mx=deg(l[0]);
    p.innerHTML=`<h3>${l.every(n=>n[1]==='h')?'Nerede yaşamıştı?':'Nerede yaşıyorlar?'}</h3>`+l.map(n=>`<button class="hs" data-ul="${n[0]}"><b>${e(ad.get(n[0]))}</b><em>${miktar(n)}</em>${deg(n)?`<i style="--g:${Math.max(1.5,deg(n)/mx*100)}%"></i>`:''}${n[4]?`<small>${e(n[4])}</small>`:''}</button>`).join('')}
-  else p.innerHTML='<h3>Bir ülke seçin</h3><p>Orada kimlerin yaşadığı burada görünecek. Açık renkli ülkelerde daha çok mezhebin kaydı var.</p>'+['TR','SY','IR','YE','LB','IN'].map(c=>`<button class="hs" data-ul="${c}"><b>${e(ad.get(c))}</b><em>${(TU.get(c)||[]).length} mezhep</em></button>`).join('');p.scrollTop=0}
+  else p.innerHTML='<h3>Bir ülke seçin</h3><p>Orada kimlerin yaşadığı burada görünecek. Kırmızıya yaklaşan ülkelerde daha çok mezhebin kaydı var.</p>'+['TR','SY','IR','YE','LB','IN'].map(c=>`<button class="hs" data-ul="${c}"><b>${e(ad.get(c))}</b><em>${(TU.get(c)||[]).length} mezhep</em></button>`).join('');p.scrollTop=0}
  function ulke(c,yk){ul=c;yr0='';boya();panel();if(c&&yk){const h=yr.get(c),b=h.b;git({x:h[3],y:h[4],w:Math.min(vb.w,Math.max(90,(b?Math.max(b.width,b.height*1.6):40)*3.2))})}}
  function odak(ani0){if(kp&&!mz)return git(svg.clientWidth<600?{x:612,y:196,w:150}:{x:590,y:206,w:260},ani0);const l=kp?E.S.filter(p=>p.mz.includes(mz)).map(p=>[0,0,0,p.x,p.y]):mz?SF.get(mz).nufus.map(n=>yr.get(n[0])).filter(Boolean):[];if(!l.length)return git(svg.clientWidth<600?{x:600,y:215,w:330}:{x:500,y:260,w:1000},ani0);
   const x=l.map(h=>h[3]),y=l.map(h=>h[4]),a=Math.min(...x),b=Math.max(...x),c=Math.min(...y),d=Math.max(...y);git({x:(a+b)/2,y:(c+d)/2,w:Math.max(110,(b-a)*1.3+50,((d-c)*1.35+50)/oran())},ani0)}
