@@ -585,6 +585,14 @@ body.ev header:not(.kay){border-color:#ffffff4d!important}
 .dnb{font:500 clamp(25px,2.2vw,33px)/1.2 var(--ser)!important;margin:56px 0 20px!important;text-align:left!important}.dns{font-size:18px;color:var(--sol);margin:0!important;text-align:left!important}.dns+.dnb{margin-top:28px!important}
 .syf{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:14px;margin-top:48px}.syf div{display:flex;align-items:center;gap:6px}.syf button{text-align:center;justify-content:center;min-width:46px;height:46px;padding:0 10px;border:1px solid transparent;border-radius:23px;background:none;color:var(--mur);font-size:18px;font-weight:600;font-variant-numeric:lining-nums}.syf>button{padding:0 22px;border-color:var(--mur)}.syf button:hover:not(:disabled){background:var(--tas)}.syf button[aria-current]{background:var(--mur);color:#fff}.syf button:disabled{opacity:.35;cursor:default}.syf button:focus-visible{outline:2px solid var(--nar);outline-offset:3px}.dns:focus{outline:none}
 @media(max-width:600px){.syf div{order:-1;flex:1 1 100%;justify-content:center;gap:2px}.syf>div button{min-width:44px;padding:0 6px}}
+/* manşet: yazısız ilerleme çizgileri ve oklar */
+#hero .sln{position:absolute;left:max(56px,(100% - 1320px)/2);right:max(56px,(100% - 1320px)/2);bottom:36px;display:flex;align-items:center;gap:4px;padding-right:48px}
+#hero .sln>div{position:static;order:-1;flex:1;justify-content:flex-start;gap:8px;padding:0;margin-right:20px;background:none;backdrop-filter:none;overflow:visible}
+#hero .nkt{flex:1;max-width:88px;height:44px;padding:0}#hero .nkt::before{content:"";position:absolute;inset:21px 0 auto;height:3px;background:#ffffff66}
+#hero .nkt::after{inset:21px 0 auto;height:3px;transition:none}#hero .nkt:hover::before{background:#ffffffb3}#hero .nkt:hover::after{transform:scaleX(0)}#hero .nkt[aria-current=true]::after{transform:scaleX(var(--sn,0))}
+#hero .yv{display:grid;width:44px;height:44px;background:none;color:#fff;border:1.5px solid #fff}#hero .yv:hover{background:#fff;color:var(--mur)}
+#hero #dur{right:max(56px,(100% - 1320px)/2);bottom:36px;background:none;margin:0}
+@media(max-width:900px){#hero .sln{left:20px;right:20px;bottom:24px;padding-right:40px}#hero .sln>div{margin-right:12px;gap:6px}#hero #dur{right:12px;bottom:24px}}
 </style></head><body class="ev">
 <header>
 <div class="ust" id="menu"><button id="mac" aria-label="Konu ağacını aç">Konular</button></div>
@@ -1011,12 +1019,15 @@ const SLY=[
  ['loc2019694493','Gazze ve Kudüs','Gazze ve Kudüs',[['Gazze sayfasını aç','data-gz="1"']],'50% 60%']];
 const nokt=(l,ad)=>`<div class="sln"><button class="yv" data-mn="-1" aria-label="Önceki ${ad}">${OKS}</button><div>${l.map((x,i)=>`<button class="nkt" data-mi="${i}"${Array.isArray(x)?`>${x[1]}`:` aria-label="${i+1}. ${ad}">`}</button>`).join('')}</div><button class="yv sg" data-mn="1" aria-label="Sonraki ${ad}">${OKS}</button></div>`;
 const res2=(b,o='')=>`<img src="img/b_${b}.webp" srcset="img/o_${b}.webp 1000w, img/b_${b}.webp 2200w" alt="" decoding="async" ${o}>`;
-$('hero').innerHTML=`<div class="mnt">${SLY.map(([g,,b,c,p],i)=>`<article aria-label="${i+1} / ${SLY.length}" style="--p:${p}">${res2(g,`sizes="100vw"${i?' loading="lazy"':' fetchpriority="high"'}`)}<div>${i?'<h2>':'<h1>'}${b}${i?'</h2>':'</h1>'}<div class="hap">${c.map(([t,d],k)=>`<button class="pl ${k?'cz':'bz'}" ${d}>${t}</button>`).join('')}</div></div></article>`).join('')}</div>${nokt(SLY,'manşet')}<button id="dur" aria-label="Kendiliğinden geçişi durdur"></button>`;
+$('hero').innerHTML=`<div class="mnt">${SLY.map(([g,,b,c,p],i)=>`<article aria-label="${i+1} / ${SLY.length}" style="--p:${p}">${res2(g,`sizes="100vw"${i?' loading="lazy"':' fetchpriority="high"'}`)}<div>${i?'<h2>':'<h1>'}${b}${i?'</h2>':'</h1>'}<div class="hap">${c.map(([t,d],k)=>`<button class="pl ${k?'cz':'bz'}" ${d}>${t}</button>`).join('')}</div></div></article>`).join('')}</div>${nokt(SLY,'görsel').replace(/(class="nkt" data-mi="\d")>([^<]+)/g,'$1 aria-label="$2">')}<button id="dur" aria-label="Kendiliğinden geçişi durdur"></button>`;
 const krs=(id,ic,ad)=>{$(id).innerHTML=`<div class="krs">${ic}</div><button class="kro yv" data-kr="-1" aria-label="${ad}: önceki">${OKS}</button><button class="kro yv sg" data-kr="1" aria-label="${ad}: sonraki">${OKS}</button>`;const k=$(id).firstChild,[a,b]=$(id).querySelectorAll('.kro'),f=()=>{a.disabled=k.scrollLeft<4;b.disabled=k.scrollLeft+k.clientWidth>k.scrollWidth-4};k.addEventListener('scroll',f,{passive:true});new ResizeObserver(f).observe(k)};
 /* durdurulabilen kendiliğinden geçiş */
 let hdur=az.matches,hust=false;const hyaz=()=>{$('dur').textContent=hdur?'▶':'❚❚';$('dur').setAttribute('aria-label',hdur?'Kendiliğinden geçişi başlat':'Kendiliğinden geçişi durdur')};hyaz();
-for(const[a,b]of[['pointerenter',1],['focusin',1],['pointerleave',0],['focusout',0]])for(const x of document.querySelectorAll('#hero :is(.hap,.sln)'))x.addEventListener(a,()=>hust=!!b);
-setInterval(()=>{if(!hdur&&!hust&&!document.hidden&&st.gor==='ev'&&$('ev').scrollTop<400&&!document.querySelector('dialog[open]'))mnGit($('hero'),$('hero').i+1)},7000);
+for(const x of document.querySelectorAll('#hero :is(.hap,.sln)')){x.addEventListener('pointerenter',v=>{if(v.pointerType==='mouse')hust=true});x.addEventListener('pointerleave',()=>hust=false)}
+/* her görsel 5 saniye; alttaki çizgi kalan süreyi gösterir */
+let hsn=0,hsi=0,hon=performance.now();setInterval(()=>{const m=$('hero'),s=performance.now(),f=Math.min(s-hon,400);hon=s;if(m.i!==hsi){hsi=m.i;hsn=0}
+ if(!hdur&&!hust&&!document.hidden&&st.gor==='ev'&&$('ev').scrollTop<400&&!document.querySelector('dialog[open]')&&!m.querySelector(':focus-visible'))hsn+=f;
+ m.style.setProperty('--sn',hdur?1:Math.min(hsn/5000,1));if(hsn>=5000){hsn=0;mnGit(m,m.i+1)}},100);
 let GLR=[];
 const KTB=[['hanefi-maturidi','Kitâbü’t-Tevhîd','met447017'],['ehli-sunnet','el-Milel ve’n-nihal','met454662'],['ehli-sunnet','Makālâtü’l-İslâmiyyîn','met449137'],['esarilik','Tehâfütü’l-felâsife','met446285'],['mutezile','el-Keşşâf','met455271'],['zahirilik','Tavku’l-hamâme','cle138787']];
 const HBA=[['hanefi-maturidi',3,'hanefi-maturidi',0],['malikilik',0,'malikilik',2],['alevilik-bektasilik',0,'alevilik-bektasilik',0],['safiilik',0,'safiilik',0],['yezidilik',1,'yezidilik',2],['mutezile',0,'mutezile',0]];
