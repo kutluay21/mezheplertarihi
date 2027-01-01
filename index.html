@@ -565,6 +565,12 @@ body.ev header:not(.kay){border-color:#ffffff4d!important}
 .hkl{margin:0 auto;max-width:1040px}.hkl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:10px 48px;padding:30px 0;border-top:1px solid var(--ciz)}.hkl dt{font:400 28px/1.2 var(--ser)}.hkl dd{margin:0;font-size:19px;line-height:1.6;color:#4b4040}
 #mz .ilt{background:var(--tas)!important;text-align:center}#mz .ilt>p{margin:0 auto 22px;color:#4b4040!important}.ilt a{font:400 clamp(25px,3.5vw,50px)/1.2 var(--ser);color:var(--mur);text-decoration-thickness:1px;text-underline-offset:.2em;overflow-wrap:anywhere}.ilt a:hover{color:var(--vur)}
 @media(max-width:700px){.hkl div{grid-template-columns:minmax(0,1fr);padding:24px 0}}
+
+/* kitap bağlantıları */
+.lit li{padding:0}.lit li a{display:grid;padding:15px 34px 15px 0;color:inherit;text-decoration:none;position:relative}.lit li a::after{content:"";position:absolute;right:8px;top:24px;width:9px;height:9px;border:solid var(--mur);border-width:1.5px 1.5px 0 0;rotate:45deg;transition:translate .25s}
+.lit li i{font:600 14.5px/1.4 "Alegreya Sans",sans-serif;font-style:normal;margin-top:5px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.lit li a:hover b,.lit li a:hover i{color:var(--nar)}.lit li a:hover::after{translate:4px 0;border-color:var(--nar)}.lit li a:focus-visible{outline:2px solid var(--nar);outline-offset:3px}
+.kds{display:flex;flex-wrap:wrap;gap:12px}.kds a{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.kds{margin-top:32px}.kds .pl,#ktbl .kds .pl{margin:0}
 </style></head><body class="ev">
 <header>
 <div class="ust" id="menu"><button id="mac" aria-label="Konu ağacını aç">Konular</button></div>
@@ -880,7 +886,7 @@ function sayfa(s){const m=SF.get(s);st.mz=s;st.hs='mz-'+s;GA=m.gorsel;const g=m.
 <section class="bol acik" id="s-tani"><div class="mdd"><div class="mdm">${m.ozet.map(x=>`<h2>${e(x[0])}</h2><p>${e(x[1])}</p>`).join('')}<p class="kay2">Bu özet şu maddeler esas alınarak yazıldı: ${m.dia.map(kyn).join('; ')}. Ayrıntı ve alıntı için maddenin kendisini açın.</p></div>
 <aside class="mdy"><div><h3>${m.nufus.every(n=>n[1]==='h')?'Bugüne ne kaldı?':'Bugün'}</h3><p>${e(m.bugun[0])}</p>${m.bugun[1].length?`<p class="kay2">Karşılaştırılan kaynaklar: ${m.bugun[1].map(x=>`<a href="${e(x[1])}" target="_blank" rel="noopener">${e(x[0])}</a>`).join('; ')}.</p>`:''}</div></aside></div></section>
 ${kl.length?`<section class="bol" id="s-kis"><h2>Önemli şahsiyetler</h2><p>Birine dokunun: hayatı, eserleri ve hakkındaki makaleler.</p><div class="kss">${kl.map(kisiKart).join('')}</div></section>`:''}
-<section class="bol acik" id="s-lit"><h2>Literatür</h2><p>${e(m.ad)} üzerine okumaya buradan başlayın. Önce mezhebin kendi kitapları, sonra dışarıdan yapılan araştırmalar.</p><div class="lit">${m.lit.map(b=>`<div><h3>${e(b[0])}</h3><ol>${b[1].map(x=>`<li><b>${e(x[1])}</b><span>${e(x[0])}</span>${x[2]?`<small>${e(x[2])}</small>`:''}</li>`).join('')}</ol></div>`).join('')}</div></section>
+<section class="bol acik" id="s-lit"><h2>Literatür</h2><p>${e(m.ad)} üzerine okumaya buradan başlayın. Önce mezhebin kendi kitapları, sonra dışarıdan yapılan araştırmalar. Bir kitaba dokununca onu anlatan sayfa yeni sekmede açılır.</p><div class="lit">${m.lit.map(b=>`<div><h3>${e(b[0])}</h3><ol>${b[1].map(kitL).join('')}</ol></div>`).join('')}</div></section>
 <div class="srt" aria-hidden="true"></div>
 <section class="bol"><h2>Dönüm noktaları</h2><ol class="cizgi" style="--n:${m.tarih.length};margin-top:30px">${m.tarih.map(x=>`<li><b>${e(x[0])}</b>${e(x[1])}</li>`).join('')}</ol></section>
 <section class="bol hk" id="s-har"><h2>${m.nufus.every(n=>n[1]==='h')?'Tarihte nerede yaşadı?':'Dünyada nerede?'}</h2><p>Haritayı sürükleyin, yakınlaştırın, bir ülkeye dokunun.</p><div id="hsy"></div></section>
@@ -1001,6 +1007,7 @@ const KTB=[['hanefi-maturidi','Kitâbü’t-Tevhîd','met447017'],['ehli-sunnet'
 const HBA=[['hanefi-maturidi',3,'hanefi-maturidi',0],['malikilik',0,'malikilik',2],['alevilik-bektasilik',0,'alevilik-bektasilik',0],['safiilik',0,'safiilik',0],['yezidilik',1,'yezidilik',2],['mutezile',0,'mutezile',0]];
 const VDA=[['hanefi-maturidi','Yckg2OqKWxo'],['malikilik','fsbBC1dgUbo'],['mutezile','sAxWF_W6Q9w'],['hanefi-maturidi','mMV97Uyp7jo'],['gazze','VpTUc8RFhfM'],['safiilik','9PQxiZojEsc'],['alevilik-bektasilik','gICkC6MtaVM']];
 const MZA=['ehli-sunnet','hanefi-maturidi','imamiyye','alevilik-bektasilik','malikilik','esarilik','zahirilik','yezidilik'];
+const kitL=x=>`<li><a href="${e(x[3])}" target="_blank" rel="noopener"><b>${e(x[1])}</b><span>${e(x[0])}</span>${x[2]?`<small>${e(x[2])}</small>`:''}<i>${e(x[4])}</i></a></li>`;
 const kitB=(s,t)=>{for(const b of SF.get(s).lit)for(const x of b[1])if(x[1]===t)return x};
 let anaOk=0;function anaKur(){if(anaOk||!V.M.length||!E.S.length)return;anaOk=1;
  $('mzk').innerHTML=MZA.map(x=>SF.get(x)).map(m=>`<button class="mzd" data-sf="${m.slug}"><span><img src="img/${m.gorsel[0][0]}" alt="" loading="lazy" decoding="async"></span><b>${e(m.ad.replace(/ \(.*/,''))}</b></button>`).join('');
@@ -1009,13 +1016,13 @@ let anaOk=0;function anaKur(){if(anaOk||!V.M.length||!E.S.length)return;anaOk=1;
  $('gunm').innerHTML=HBA.map(([s,i,g,k])=>[hl(s)[i],gorB(g,0,k),s]).map(([h,g,s])=>`<a href="${e(h[2])}" target="_blank" rel="noopener"><img src="img/${g[0]}" alt="" loading="lazy" decoding="async"><span><small>${e(kmAd(s))}</small><b dir="auto">${e(h[0])}</b><small>${e(h[1])}</small></span></a>`).join('');
  const VB=VDA.map(([s,i])=>[...vl(s).find(v=>v[0]===i),s]);
  $('gunv').innerHTML=`<div class="sld" role="group" aria-roledescription="kaydırmalı manşet" aria-label="Öne çıkan videolar"><div class="mnt">${VB.map(x=>`<article>${kapak(x,1)}<h3 dir="auto">${e(x[1])}</h3><p>${e(x[2])}, ${e(x[3])}</p></article>`).join('')}</div>${nokt(VB.map(()=>0),'video')}</div>`;
- $('ktbl').innerHTML=`<div class="sld" role="group" aria-roledescription="kaydırmalı manşet" aria-label="Öne çıkan kitaplar"><div class="mnt">${KTB.map(([s,t,g])=>{const x=kitB(s,t);return `<article><img src="img/${g}.jpg" alt="" loading="lazy" decoding="async"><div><p>${e(x[0])}</p><h3>${e(t)}</h3><p>${e(x[2])}. ${e(kmAd(s))} literatüründen.</p><button class="pl cz" data-lt="${s}">Literatürü görün</button></div></article>`}).join('')}</div>${nokt(KTB.map(()=>0),'kitap')}</div>`;
+ $('ktbl').innerHTML=`<div class="sld" role="group" aria-roledescription="kaydırmalı manşet" aria-label="Öne çıkan kitaplar"><div class="mnt">${KTB.map(([s,t,g])=>{const x=kitB(s,t);return `<article><img src="img/${g}.jpg" alt="" loading="lazy" decoding="async"><div><p>${e(x[0])}</p><h3>${e(t)}</h3><p>${e(x[2])}. ${e(kmAd(s))} literatüründen.</p><div class="kds"><a class="pl cz" href="${e(x[3])}" target="_blank" rel="noopener">Kitabı tanıyın</a><button class="pl cz" data-lt="${s}">Literatürü görün</button></div></div></article>`}).join('')}</div>${nokt(KTB.map(()=>0),'kitap')}</div>`;
  const t=new Set;GLR=[];for(let k=0;k<5;k++)for(const m of V.M){const g=m.gorsel?.[k];if(g&&!t.has(g[0])){t.add(g[0]);GLR.push(g)}}for(const g of E.G.gorsel)if(!t.has(g[0])){t.add(g[0]);GLR.push(g)}
  const gl=(f,b)=>{const i=GLR.findIndex(g=>g[0]===f+'.jpg');return `<button class="gld" data-gh="${i}">${b?res2(f,'sizes="(max-width:900px) 92vw, 720px" loading="lazy"'):`<img src="img/${f}.jpg" alt="" loading="lazy" decoding="async">`}<b>${e(GLR[i][1])}</b></button>`};
  $('gl1').innerHTML=gl('loc2003653113');$('gl2').innerHTML=gl('loc2004668145',1);$('gl3').innerHTML=gl('met449537')+gl('loc2017660390');
  mnKur($('ev'))}
 /* listelerin tamamı: mezhepler, şahsiyetler, kitaplar, görseller */
-const KTL={hakkinda:1,mezhepler:['Mezhepler','Birine dokunun. Sayfasında özet, eserler, âlimler, görseller, harita, haberler ve makaleler var.'],sahsiyetler:['Şahsiyetler','Birine dokunun: hayatı, eserleri ve hakkındaki makaleler açılır.'],kitaplar:['Kitaplar','Her mezhebin kendi klasikleri ve dışarıdan yapılan araştırmalar. Tanınmış eserlerden seçmedir.'],galeri:['Galeri','Eski fotoğraflar ve müze eserleri. Büyütmek için dokunun.']};
+const KTL={hakkinda:1,mezhepler:['Mezhepler','Birine dokunun. Sayfasında özet, eserler, âlimler, görseller, harita, haberler ve makaleler var.'],sahsiyetler:['Şahsiyetler','Birine dokunun: hayatı, eserleri ve hakkındaki makaleler açılır.'],kitaplar:['Kitaplar','Her mezhebin kendi klasikleri ve dışarıdan yapılan araştırmalar. Bir kitaba dokunun: onu anlatan ansiklopedi maddesi, makale veya tanıtım sayfası açılır.'],galeri:['Galeri','Eski fotoğraflar ve müze eserleri. Büyütmek için dokunun.']};
 const MEK='<a href="mailto:mirkutluay35@icloud.com">mirkutluay35@icloud.com</a>';
 const HKB=[['Makaleler','14.247 makale, 15 dil. Alandaki bütün makaleler değil, açık kaynaklarda bulunabilenlerdir. Künyeler DergiPark, OpenAlex ve Crossref’ten geldi. İSAM otomatik erişime kapalı olduğu için oradan kayıt alınmadı. Noormags, Magiran, JSTOR ve benzerleri taranmadı.'],
 ['Mezhep ve şahsiyet bilgileri','Bilgiler TDV İslâm Ansiklopedisi’nden (DİA) alındı. İlgili maddenin bağlantısı sayfasında yer alır.'],
@@ -1030,7 +1037,7 @@ function katalog(t){st.hs=t;if(t==='hakkinda'){$('mz').innerHTML=`<section class
  const ciz=()=>{const w=N(q).split(' ').filter(Boolean),u=s=>w.every(z=>N(s).includes(z));let h='';
   if(t==='mezhepler')h=`<div class="sfl">${V.M.map(kapi).join('')}</div>`;
   else if(t==='sahsiyetler'){const l=E.S.filter(x=>(!sc||x.mz.includes(sc))&&u([x.ad,x.un,x.yer].join(' ')));h=l.length?`<div class="kss">${l.map(kisiKart).join('')}</div>`:''}
-  else if(t==='kitaplar')h=V.M.filter(m=>!sc||m.slug===sc).map(m=>[m,m.lit.map(b=>[b[0],b[1].filter(x=>u(x.join(' ')+' '+m.ad))]).filter(b=>b[1].length)]).filter(x=>x[1].length).map(([m,l])=>`<div class="tmk"><button data-sf="${m.slug}"><img src="img/k_${m.gorsel[0][0]}" alt="" loading="lazy" decoding="async"><b>${e(m.ad)}</b></button><div class="lit">${l.map(b=>`<div><h3>${e(b[0])}</h3><ol>${b[1].map(x=>`<li><b>${e(x[1])}</b><span>${e(x[0])}</span>${x[2]?`<small>${e(x[2])}</small>`:''}</li>`).join('')}</ol></div>`).join('')}</div></div>`).join('');
+  else if(t==='kitaplar')h=V.M.filter(m=>!sc||m.slug===sc).map(m=>[m,m.lit.map(b=>[b[0],b[1].filter(x=>u(x.slice(0,3).join(' ')+' '+m.ad))]).filter(b=>b[1].length)]).filter(x=>x[1].length).map(([m,l])=>`<div class="tmk"><button data-sf="${m.slug}"><img src="img/k_${m.gorsel[0][0]}" alt="" loading="lazy" decoding="async"><b>${e(m.ad)}</b></button><div class="lit">${l.map(b=>`<div><h3>${e(b[0])}</h3><ol>${b[1].map(x=>`${kitL(x)}`).join('')}</ol></div>`).join('')}</div></div>`).join('');
   else{GA=sc?SF.get(sc).gorsel:GLR;h=gal(GA,'gr')}
   $('tmi').innerHTML=h||yok};
  if($('tmz'))$('tmz').onchange=v=>{sc=v.target.value;ciz()};if($('tma'))$('tma').oninput=v=>{q=v.target.value;ciz()};ciz();$('mz').scrollTop=0}
