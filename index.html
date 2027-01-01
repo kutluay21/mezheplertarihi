@@ -983,7 +983,7 @@ let df;function yakin(r){
  const b=N(bas(r)),l=[];for(const x of R){if(x===r)continue;let p=0;for(const w of r.w)if(x.w.has(w))p+=Math.log(R.length/df.get(w));if(p<4)continue;p=p/Math.sqrt(x.w.size+2)*(x[S]===r[S]?1.35:1);l.push([p,x])}
  const g=new Set([b]);return l.sort((x,y)=>y[0]-x[0]).map(x=>x[1]).filter(x=>{const n=N(bas(x));return!g.has(n)&&g.add(n)}).slice(0,4)}
 let topD=new Map;
-const mzY=Promise.all(['mezhep.json','harita.json','ek.json'].map(u=>fetch(u).then(c=>{if(!c.ok)throw 0;return c.json()}))).then(([v,h,x])=>{V=v;H=h;E=x;for(const m of V.M)SF.set(m.slug,m);for(const p of E.S)SH.set(p.id,p)}).catch(()=>{});
+const mzY=Promise.all(['mezhep.json?s=d444154d','harita.json','ek.json'].map(u=>fetch(u).then(c=>{if(!c.ok)throw 0;return c.json()}))).then(([v,h,x])=>{V=v;H=h;E=x;for(const m of V.M)SF.set(m.slug,m);for(const p of E.S)SH.set(p.id,p)}).catch(()=>{});
 /* ---- ana sayfa akışı ---- */
 const OKS='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg>';
 const ARM={'ehli-sunnet':'أهل السنة','hanefi-maturidi':'الحنفية','safiilik':'الشافعية','malikilik':'المالكية','hanbelilik':'الحنابلة','esarilik':'الأشعرية','selefilik-vehhabilik':'السلفية','zahirilik':'الظاهرية','mutezile':'المعتزلة','murcie-kerramiyye':'المرجئة','ibazilik':'الإباضية','imamiyye':'الإمامية','zeydilik':'الزيدية','ismaililik':'الإسماعيلية','durzilik':'الدروز','nusayrilik':'النصيرية','alevilik-bektasilik':'البكتاشية','bahailik':'البهائية','kadiyanilik':'القاديانية','yezidilik':'اليزيدية'};
